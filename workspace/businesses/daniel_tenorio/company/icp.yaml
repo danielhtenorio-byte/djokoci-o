@@ -1,0 +1,87 @@
+---
+# ICP.YAML — Daniel Tenorio (Telemedicina USA)
+# ETL Deep Pass (v1) — perfil + call vendas
+# NOTA: Este ICP mapeia o CLIENTE da marca de telemedicina (B2C USA)
+metadata:
+  version: "2.0"
+  company_name: "Marca de Telemedicina USA"
+  status: "IN_PROGRESS"
+  last_updated: "2026-03-14"
+  source: "ETL Deep Pass — perfil + call vendas"
+  product_name: "daniel_tenorio"
+  completeness_percentage: 50
+  etl_pass: 1
+
+core_icp:
+  one_sentence_definition: FILL_THIS # A PREENCHER NA IMERSAO — quem e o paciente ideal?
+  icp_name: FILL_THIS # A PREENCHER NA IMERSAO
+  client_type: "Consumidor B2C nos EUA — busca tratamento de saude via telemedicina"
+  average_ticket: FILL_THIS # Preco do medicamento + consulta — A PREENCHER
+
+demographics:
+  age:
+    primary_range: FILL_THIS # A PREENCHER NA IMERSAO
+  gender:
+    split: FILL_THIS # A PREENCHER NA IMERSAO
+  income:
+    range: FILL_THIS # A PREENCHER NA IMERSAO
+  geography:
+    primary_market: "Estados Unidos (nationwide — telemedicina)"
+    note: "Daniel ja opera 100% no mercado americano — consumidor final USA"
+
+psychographics:
+  central_pain:
+    what_they_say: "Quero emagrecer / melhorar minha saude"
+    what_they_mean: "Quero acesso rapido e conveniente a tratamento sem burocracia medica"
+    what_they_fear: FILL_THIS # A PREENCHER NA IMERSAO
+  lifestyle:
+    - "Busca conveniencia — prefere telemedicina a ir presencialmente"
+    - "Comportamento mudou pos-pandemia — acostumado a servicos digitais de saude"
+    - "Influenciado por conteudo sobre Ozempic/Monjaro/emagrecimento"
+    - "Consome conteudo de saude e wellness online"
+
+pain_stack:
+  consumer_pains:
+    pain_1: "Acesso a medico e demorado e caro (sistema de saude americano)"
+    pain_2: "Quer tratamento para emagrecimento mas nao sabe por onde comecar"
+    pain_3: "Medo de usar medicamentos sem orientacao medica adequada"
+  business_pains_internal:
+    pain_1: "Precisa de plataforma para integracao com rede de medicos e farmacias"
+    pain_2: "Depende de plataformas terceiras (paga fee) — sem plataforma propria, sem equity"
+    pain_3: "Precisa ativar areas novas (social media, blog, atendimento)"
+    pain_4: "Time atual e de aquisicao (native ads) — precisa expandir para novas areas"
+
+archetypes:
+  archetype_1:
+    name: FILL_THIS # A PREENCHER NA IMERSAO
+    percentage: FILL_THIS
+    core_issue: FILL_THIS
+  note: |
+    Archetypes do consumidor de telemedicina USA — a definir na imersao.
+    Possibilidades inferidas:
+    - O Conveniente: quer resolver rapido, sem ir ao medico
+    - O Desesperado: ja tentou tudo para emagrecer, quer Ozempic
+    - O Preventivo: quer cuidar da saude de forma proativa
+    - O Informado: pesquisou Monjaro/Ozempic, sabe o que quer
+
+motivations:
+  action_triggers:
+    - "Conteudo sobre Ozempic/Monjaro/emagrecimento"
+    - "Anuncios (native ads — core competency de Daniel)"
+    - "Recomendacao de amigos/familia que usam telemedicina"
+    - "Frustacao com sistema de saude tradicional (caro, demorado)"
+  paralysis_triggers:
+    - "Medo de legitimidade da prescricao online"
+    - "Preco do medicamento"
+    - "Duvida se funciona de verdade"
+
+acquisition_channels:
+  primary: "Native ads (core competency — R$100M investidos em 2024)"
+  secondary: "Social media, blog, outras midias (a construir)"
+  model: "Quiz de qualificacao → compra → consulta → prescricao → entrega"
+
+flags:
+  red_flags:
+    - FILL_THIS # A PREENCHER NA IMERSAO
+  green_flags:
+    - FILL_THIS # A PREENCHER NA IMERSAO

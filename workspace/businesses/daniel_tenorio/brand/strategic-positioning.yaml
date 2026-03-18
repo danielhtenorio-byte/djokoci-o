@@ -1,0 +1,58 @@
+---
+# STRATEGIC-POSITIONING.YAML — Daniel Tenorio (Telemedicina USA)
+# ETL Deep Pass (v1)
+# Status: 60% Complete
+metadata:
+  schema: "daniel_tenorio.strategic_positioning"
+  version: "1.0"
+  status: "IN_PROGRESS"
+  updated_at: "2026-03-14"
+  source: "ETL Deep Pass — call vendas + perfil"
+
+category:
+  name: "D2C Telehealth"
+  definition: "Marca de telemedicina direta ao consumidor — quiz, consulta medica, prescricao e entrega de medicamento"
+
+positioning:
+  for: "Consumidores nos EUA que buscam tratamento medico acessivel e conveniente"
+  problem: "Sistema de saude americano e caro, demorado e burocratico para tratamentos comuns"
+  solution: "Telemedicina simplificada — quiz de qualificacao, consulta com medico, prescricao e entrega de medicamento"
+  onlyness: FILL_THIS # A PREENCHER NA IMERSAO — diferencial competitivo especifico
+
+differentiation:
+  vs_traditional_healthcare:
+    competitor: "Sistema de saude tradicional (medico presencial)"
+    their_approach: "Consulta presencial, tempo de espera, custo alto"
+    our_approach: "Telemedicina rapida — quiz + consulta + prescricao + entrega"
+    proof: FILL_THIS # Marca em construcao
+
+  vs_hims_and_hers:
+    competitor: "Hims & Hers (referencia — listada em bolsa)"
+    their_approach: "Marca estabelecida com ampla gama de tratamentos"
+    our_approach: FILL_THIS # A PREENCHER NA IMERSAO — diferencial vs Hims
+    proof: FILL_THIS
+
+competitive_moat:
+  moat_1: "Expertise em aquisicao de clientes — ~R$100M investidos em native ads"
+  moat_2: "Conhecimento profundo do consumidor americano (anos operando nos EUA)"
+  moat_3: "Caixa forte para investir (90-95% em USD)"
+  moat_4: "Construindo com IA desde o dia zero (operacao enxuta)"
+  moat_5: "Plataforma propria (em construcao — equity real)"
+
+design_principle:
+  approach: FILL_THIS # A PREENCHER NA IMERSAO
+  rationale: "Healthcare requer confianca, profissionalismo e clareza"
+  ethos: "Saude acessivel via tecnologia"
+
+message_hierarchy:
+  level_1_why: "Todos merecem acesso rapido e acessivel a tratamento medico"
+  level_2_how: "Telemedicina simplificada com quiz + consulta + prescricao + entrega"
+  level_3_what: "Marca de telehealth nos EUA com plataforma propria"
+
+daniel_tenorio_quotes:
+  on_pivot: "Se eu desligo os anuncios, nao tenho nada."
+  on_equity: "Construir algo de fato ali, poder vender uma marca daqui a 4, 5 anos."
+  on_ai: "Nao faz sentido sair contratando loucamente."
+  on_timing: "Os proximos 2-3 anos vao ser completamente diferentes."
+  on_processes: "Todos os nossos processos sao 100% replicaveis."
+  on_market: "Esse mercado da telemedicina me brilhou os olhos."

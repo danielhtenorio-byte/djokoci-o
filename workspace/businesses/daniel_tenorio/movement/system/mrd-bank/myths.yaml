@@ -1,0 +1,21 @@
+---
+# MYTHS.YAML — Daniel Tenorio
+# Status: SKELETON
+metadata:
+  version: "1.0"
+  status: "SKELETON"
+  updated_at: "2026-03-14"
+
+origin_myth:
+  title: "Do funil de email ao telehealth"
+  narrative: |
+    Daniel comecou no digital na epoca dos funis de email (2019, Funileiros do Alan Nicolas).
+    Construiu operacao com 30-40 pessoas no Brasil.
+    Migrou para EUA, enxugou operacao, focou em native ads.
+    Investiu ~R$100M em ads, se tornou um dos maiores players globais.
+    Mas percebeu que afiliacao nao constroi nada duradouro.
+    Agora constroi marca propria de telemedicina — com IA desde o dia zero.
+  moral: "Escala sem equity e areia movediça. Construa algo que possa vender."
+
+brand_myths:
+  note: "Marca em construcao. Mitos de marca a definir."

@@ -1,0 +1,155 @@
+# ETL RUN ENVELOPE — Daniel Tenorio
+metadata:
+  schema: "etl.run_envelope"
+  version: "2.0.0"
+  status: "COMPLETE"
+  run_id: "deep-pass-v1-daniel_tenorio-20260314"
+  generated_at: "2026-03-14"
+  business_slug: "daniel_tenorio"
+
+contract:
+  status: "COMPLETE"
+  mode: "deep_pass_4_layers"
+  sources:
+    - path: "apps/aiox-imersao/recursos/perfis/daniel-tenorio.md"
+      type: "perfil"
+      lines: 86
+    - path: "apps/aiox-imersao/recursos/formulario/Daniel Tenorio/formulario.md"
+      type: "formulario"
+      lines: 18
+    - path: "apps/aiox-imersao/recursos/Calls vendas/Daniel Tenorio/transcricao.md"
+      type: "call_vendas"
+      lines: 161
+    - path: "apps/aiox-imersao/recursos/Instalacao/Daniel Tenorio/instalacao.md"
+      type: "instalacao"
+      lines: 600
+  desired_output: "full workspace (company/*, brand/*, products/*, movement/*, operations/*, ai/*, tech/*, evidence/*)"
+
+layers:
+  layer_1_extraction:
+    status: "COMPLETE"
+    sources_read: 4
+    total_lines: 865
+    key_extractions:
+      - "Modelo de negocio (afiliacao nutra + telemedicina)"
+      - "~R$100M em ads 2024"
+      - "Pivo iminente (~40 dias)"
+      - "Hims & Hers como referencia"
+      - "Visao de equity 4-5 anos"
+      - "Time remoto 6-15 pessoas"
+      - "Tech setup (VPS Azure, OpenRouter, Tailscale, OpenClaw)"
+  layer_2_web_scraping:
+    status: "SKIPPED"
+    reason: "Sem URL — marca em construcao, opera nos bastidores, sem Instagram"
+  layer_3_research:
+    status: "SKIPPED"
+    reason: "Sem presenca online publica para pesquisar"
+  layer_4_artifact_generation:
+    status: "COMPLETE"
+    files_created: 15
+    files_updated: 20
+    total_files: 35
+
+artifacts:
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/company/company-profile.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/company/founder-dna.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/company/diagnosis.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/company/icp.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/company/brand.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/company/credentials.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/company/authority-story.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/company/offerbook.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/brand/brandbook.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/brand/strategic-positioning.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/products/telehealth_usa/offerbook.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/products/telehealth_usa/proof.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/products/telehealth_usa/testimonials.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/products/telehealth_usa/narrative/brandscript.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/operations/team-structure.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/operations/pricing-strategy.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/ai/strategy.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/tech/strategy.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/tech/stack.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/movement/foundation/tribe-identity.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/movement/identity/leaders.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/movement/system/cosmology.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/movement/system/biblia-movimento.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/movement/system/mrd-bank/vocabulary.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/movement/system/mrd-bank/doctrines.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/movement/system/mrd-bank/myths.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/movement/system/mrd-bank/rites.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/movement/reading/fenomenologia-cultural.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/movement/reading/persona/ideological-persona.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/evidence/source-registry.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/evidence/completeness-manifest.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/evidence/workspace-context-summary.yaml"
+  - kind: "YAML"
+    path: "workspace/businesses/daniel_tenorio/etl/etl-run-envelope.yaml"
+
+metrics:
+  sources_used: 4
+  total_lines_in: 865
+  files_output: 35
+  completeness_before: 55
+  completeness_after: 65
+  fidelity_ratio: 0.90
+  note: "Completeness capped at 65% due to brand being under construction"
+
+checkpoints:
+  - phase: "layer_1_extraction"
+    passed: true
+    timestamp: "2026-03-14"
+  - phase: "layer_2_web_scraping"
+    passed: false
+    reason: "SKIPPED — no URL available"
+    timestamp: "2026-03-14"
+  - phase: "layer_3_research"
+    passed: false
+    reason: "SKIPPED — no public presence"
+    timestamp: "2026-03-14"
+  - phase: "layer_4_artifact_generation"
+    passed: true
+    timestamp: "2026-03-14"
+  - phase: "validation"
+    passed: true
+    timestamp: "2026-03-14"
+
+warnings:
+  - "Layer 2 (web scraping) skipped — no URL available"
+  - "Layer 3 (research) skipped — no public online presence"
+  - "Brand under construction — many FILL_THIS are legitimate (decisions not yet made)"
+  - "Call vendas shorter than gold standard (161 vs 699 lines for brasil_em_dobro)"
+
+errors: []

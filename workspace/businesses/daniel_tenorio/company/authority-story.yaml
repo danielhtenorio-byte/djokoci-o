@@ -1,0 +1,130 @@
+---
+# AUTHORITY-STORY.YAML — Daniel Tenorio
+# ETL Deep Pass (v1) — call vendas + perfil
+# Status: 70% Complete — autoridade baseada em execucao (backstage), nao presenca publica
+metadata:
+  version: "2.0"
+  company_name: "Marca de Telemedicina USA"
+  founder_name: "Daniel Tenorio"
+  status: "IN_PROGRESS"
+  last_updated: "2026-03-14"
+  owner: "Daniel Tenorio"
+  source: "ETL Deep Pass — call vendas + perfil"
+  product_name: "daniel_tenorio"
+  etl_pass: 1
+  notes: |
+    Autoridade de Daniel e baseada em EXECUCAO, nao presenca publica.
+    Nao tem Instagram, nao tem midia, opera nos bastidores.
+    Credibilidade vem de: R$100M em ads, player global de native, caixa em USD.
+
+the_problem:
+  market_problem: |
+    Pos-pandemia, mercado de telemedicina nos EUA explodiu.
+    Ozempic e Monjaro criaram demanda massiva por tratamento de emagrecimento via telehealth.
+    Marcas como Hims & Hers ja sao listadas em bolsa.
+    Mas construir uma marca de telemedicina requer: plataforma, rede de medicos,
+    farmacia, atendimento, social media, blog — muitas areas simultaneas.
+    Para um empreendedor pivotando, a barreira de entrada e o time necessario.
+
+  founder_frustration: |
+    Daniel investiu ~R$100M em native ads em 2024. E um dos maiores players globais.
+    Mas como afiliado, nao tem nada para mostrar: sem marca, sem equity, sem ativo vendavel.
+    'Se eu desligo os anuncios, nao tenho nada.'
+    'O produtor pode simplesmente desligar o produto e acabou minha operacao.'
+    Maturidade financeira mostrou que precisa construir algo de valor duradouro.
+
+obsession_phase:
+  the_realization: |
+    Pesquisando fora do Brasil, visitando eventos internacionais, Daniel viu o mercado
+    de telemedicina explodir. Hims & Hers listada em bolsa. Ozempic como fenomeno global.
+    Percebeu que podia usar sua maior habilidade (compra de midia/aquisicao) para construir
+    uma marca D2C de telehealth com equity real.
+    'Pensando em 4-5 anos: construir marca, criar equity, vender.'
+
+  decision_to_master_it: |
+    Daniel nao esta aprendendo — esta pivotando. Ja tem o caixa (~90-95% em USD),
+    ja tem o time de aquisicao, ja conhece o consumidor americano.
+    Falta: novas areas (social media, blog, atendimento), plataforma propria,
+    e eficiencia (IA ao inves de 15-20 contratacoes).
+    Decidiu entrar na imersao AIOX (R$100K) para construir desde o inicio com IA.
+
+  the_sacrifice: |
+    - Enxugou de 30-40 pessoas no Brasil para time menor e focado
+    - Vai desligar operacao de afiliacao lucrativa para construir algo novo
+    - Investiu R$100K na imersao AIOX (wire transfer em USD)
+    - Tempo: ~40 dias para bater meta e pivotar — sem plano B
+
+testing_phase:
+  first_experiment: |
+    A operacao de afiliacao nutra USA foi o campo de teste:
+    - Provou que sabe comprar midia em escala (~R$100M)
+    - Provou que entende o consumidor americano
+    - Provou que consegue gerar resultado financeiro massivo
+    - Mas tambem provou que afiliacao nao constroi equity
+
+  validation_from_market: |
+    - Hims & Hers: prova que telehealth D2C funciona e escala (listada em bolsa)
+    - Ozempic/Monjaro: prova que demanda por tratamento de emagrecimento e massiva
+    - Comportamento pos-pandemia: consumidores acostumados com telemedicina
+    - 'Revolucao nessa industria, tanto no Brasil quanto a nivel mundial'
+
+authority_stack:
+  layer_1_practitioner:
+    description: "Prova que EXECUTA"
+    your_evidence: |
+      ~R$100M investidos em native ads em 2024.
+      Um dos maiores players globais de native ads.
+      Opera 100% no mercado americano.
+      Faturamento acima de R$5M/ano.
+      90-95% do caixa em USD.
+      No mercado digital desde 2019.
+  layer_2_teacher:
+    description: "Prova que pode ENSINAR"
+    your_evidence: FILL_THIS # Opera nos bastidores — nao ensina publicamente
+  layer_3_author:
+    description: "Publicacoes"
+    your_evidence: FILL_THIS # A PREENCHER NA IMERSAO
+  layer_4_speaker:
+    description: "Palestras"
+    your_evidence: FILL_THIS # A PREENCHER NA IMERSAO
+  layer_5_results_proof:
+    description: "Resultados comprováveis"
+    your_evidence: |
+      - ~R$100M em ads investidos em 2024 (compravel via plataformas)
+      - Operacao lucrativa por anos
+      - Caixa forte em conta nos EUA (Chase Bank)
+      - Time de 30-40 pessoas gerenciado (depois enxugou por opcao)
+  layer_6_media:
+    description: "Cobertura de midia"
+    your_evidence: FILL_THIS # Opera nos bastidores — sem cobertura identificada
+  layer_7_recognition:
+    description: "Reconhecimento de pares"
+    your_evidence: |
+      - Reconhecido pela equipe da imersao AIOX como perfil relevante
+      - Vendedor: 'Cara grande como voce tocando operacao ai, bem interessante'
+      - Setup profissional observado na call (camera, telas)
+
+one_page_story:
+  version_30_seconds: |
+    Daniel Tenorio investiu R$100M em native ads em 2024 como um dos maiores
+    players globais. Percebeu que afiliacao nao constroi equity. Agora pivota
+    para marca propria de telemedicina nos EUA — quer construir com IA desde
+    o dia zero, sem contratar 15-20 pessoas.
+  version_60_seconds: |
+    Desde 2019 no digital, Daniel construiu operacao de afiliacao nutra nos EUA
+    que investiu ~R$100M em native ads em 2024. Um dos maiores players globais.
+    Mas como afiliado, nao tinha equity: 'Se desligo os anuncios, nao tenho nada.'
+    Pesquisando fora do Brasil, viu telemedicina explodir (Hims & Hers, Ozempic).
+    Decidiu pivotar: construir marca propria de telehealth com equity vendavel em 4-5 anos.
+    Diferencial: quer iniciar com IA desde o dia zero. 'Nao faz sentido sair contratando
+    loucamente se daqui 2 anos tudo muda.' Time enxuto + AIOX = operacao eficiente.
+
+completion_checklist:
+  - "[x] The problem documented"
+  - "[x] Obsession phase documented"
+  - "[x] Testing phase (afiliacao como proof of concept)"
+  - "[x] Authority stack (7 layers, 4 preenchidos)"
+  - "[x] One-page story (30s e 60s)"
+  - "[ ] Public emergence — opera nos bastidores"
+  - "[ ] Movement building — marca em construcao"
+  - "[ ] Media coverage — nenhuma identificada"

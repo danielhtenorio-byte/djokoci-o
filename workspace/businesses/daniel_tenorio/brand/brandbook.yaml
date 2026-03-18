@@ -1,0 +1,579 @@
+---
+# BRANDBOOK.YAML — Daniel Tenorio (Telemedicina USA)
+# Guardian: CMO / Daniel Tenorio
+# Sources: call vendas (161 linhas) + instalacao (108 mins) + perfil + formulario
+#          + strategic-positioning.yaml + company-profile.yaml + founder-dna.yaml + credentials.yaml
+# Status: 65% Complete — marca em construcao (nome em registro de PI)
+# NOTA: Muitos campos de visual identity e brand name pendentes por PI em andamento.
+#       Campos inferidos marcados com "# INFERIDO — validar com founder"
+
+metadata:
+  schema: "daniel_tenorio.brandbook"
+  version: "2.0"
+  status: "IN_PROGRESS"
+  owner_role: "cmo"
+  last_updated: "2026-03-15"
+  source: "ETL Deep Pass v2 — call vendas + instalacao + perfil + formulario + todos os YAMLs do workspace"
+  completeness: 65
+  note: |
+    Marca de telemedicina em construcao. Nome em registro de propriedade intelectual.
+    Daniel e um dos maiores global players de native ads (R$100M investidos em 2024),
+    pivotando para D2C telehealth nos EUA — modelo inspirado em Hims & Hers (IPO).
+    Construindo com IA desde o dia zero para substituir 15-20 contratacoes.
+
+# ============================================================================
+# IDENTITY
+# ============================================================================
+
+identity:
+  brand_name: "Em registro de propriedade intelectual"
+  # source: perfil.md — "Registrando propriedade intelectual do projeto de telemedicina"
+  # source: call vendas — "cerca de 40 dias... já estou em fase de registro de propriedade intelectual desse projeto"
+  slug: "daniel_tenorio" # placeholder ate nome oficial registrado
+  legal_name: "Em registro" # PENDENTE — registro de PI em andamento
+  abbreviation: "PENDENTE"
+  tagline: "PENDENTE — A PREENCHER APOS REGISTRO DA MARCA"
+  category: "D2C Telehealth (Telemedicina)"
+  instagram_brand: "PENDENTE — marca em construcao"
+  instagram_founder: "@eudanieltenorio (conteudo de day trade)"
+  # source: credentials.yaml
+  site: "PENDENTE — marca em construcao"
+  founded: 2025 # Ano do pivot — marca nova
+  headquarters: "Maceio, AL (time remoto: Salvador, SP, Fortaleza)"
+  # source: call vendas — "Cara, eu sou de Maceió, Nordeste."
+  market: "Estados Unidos (B2C — consumidor final)"
+
+# ============================================================================
+# CORE
+# ============================================================================
+
+core:
+  purpose: "PENDENTE — A PREENCHER NA IMERSAO"
+  # INFERIDO — validar com founder: "Democratizar o acesso a tratamento medico
+  # de qualidade nos EUA, eliminando a burocracia do sistema de saude tradicional"
+  essence: "Telemedicina simplificada — do quiz ao medicamento em um fluxo unico"
+  # source: company-profile.yaml — "Democratizar acesso a saude via telemedicina — quiz, consulta e medicamento em fluxo unico"
+  trueline_primary: "PENDENTE — A PREENCHER APOS REGISTRO DA MARCA"
+  # INFERIDO — validar com founder: "Healthcare that comes to you"
+  # (mercado americano exige comunicacao em ingles)
+  category: "D2C Telehealth (Telemedicina)"
+  owned_word: "PENDENTE"
+  # INFERIDO — validar com founder: candidatos sao "CONVENIENCE" ou "ACCESS"
+  # (telemedicina americana compete em acesso e conveniencia)
+
+  vision: >-
+    Construir marca propria de telemedicina nos EUA com plataforma propria,
+    criar equity real e vender em 4-5 anos — seguindo o modelo Hims & Hers (IPO).
+  # source: call vendas — "construir algo de fato ali, poder vender uma marca daqui a 4, 5 anos"
+  # source: perfil.md — "Foco: construir equity para vender em 4-5 anos"
+
+  origin_myth: >-
+    Daniel investiu ~R$100M em native ads em 2024 — um dos maiores global players.
+    Resultado: zero equity. "Se eu desligo os anuncios, nao tenho nada."
+    Pesquisando fora do Brasil, o mercado de telemedicina "brilhou os olhos".
+    Hims & Hers listada em bolsa. Ozempic/Monjaro em explosao. Percebeu:
+    pode construir algo com equity vendavel. Decidiu pivotar — bater a meta
+    na afiliacao e desligar tudo. Registrar a marca. Construir do zero com IA.
+  # source: call vendas — falas diretas do Daniel Tenorio
+
+# ============================================================================
+# POSITIONING
+# ============================================================================
+
+positioning:
+  primary_audience: "Consumidores nos EUA que buscam tratamento medico acessivel e conveniente (emagrecimento, saude geral)"
+  # source: icp.yaml — "Consumidor B2C nos EUA — busca tratamento de saude via telemedicina"
+  audience_filter: >-
+    Nao e para todos. E para quem quer tratamento medico AGORA — sem esperar
+    semanas para consulta presencial, sem burocracia do sistema de saude
+    tradicional americano. Alguem que pesquisou Ozempic ou Monjaro online
+    e quer acesso rapido e legitimado.
+  # INFERIDO — validar com founder
+
+  enemy_core: "A burocracia e o custo do sistema de saude americano que impedem acesso rapido a tratamento"
+  # source: brand.yaml — "THE_real_enemy: A burocracia e o custo que impedem acesso rapido a tratamento"
+  # source: company-profile.yaml — "pain_1: Acesso a medico e demorado e caro (sistema de saude americano)"
+
+  value_claim: "Quiz + consulta medica + prescricao + medicamento entregue — tudo em um fluxo unico, sem burocracia"
+  # source: company-profile.yaml — "Acesso simplificado a consulta medica e medicamento via quiz + telemedicina"
+
+  onlyness: "PENDENTE — diferencial competitivo especifico vs Hims & Hers a definir na imersao"
+  # INFERIDO — validar com founder: vantagem competitiva sera expertise massiva em aquisicao de
+  # clientes via native ads (R$100M em 2024) + plataforma propria (equity real vs fee de terceiros)
+
+  message_hierarchy:
+    level_1_why: "Todos merecem acesso rapido e sem burocracia a tratamento medico de qualidade"
+    level_2_how: "Telemedicina simplificada — quiz de qualificacao, consulta com medico, prescricao e entrega"
+    level_3_what: "Plataforma D2C de telehealth nos EUA com fluxo completo de atendimento"
+  # source: strategic-positioning.yaml — message_hierarchy
+
+  b2c_promise: "Do quiz ao medicamento — tratamento medico rapido, legitimo e entregue na sua porta"
+  # INFERIDO — validar com founder
+
+  market_timing:
+    why_now: >-
+      Comportamento de consumo de saude mudou pos-pandemia. Ozempic/Monjaro
+      explodiram o mercado de emagrecimento via telemedicina. Hims & Hers
+      validou o modelo (listada em bolsa). Varios outros tipos de tratamento
+      surgindo. Daniel: "Os proximos 2-3 anos vao ser completamente diferentes."
+    # source: call vendas — "esse mercado da telemedicina me brilhou os olhos"
+    # source: call vendas — "os próximos dois, três anos vão ser completamente diferentes"
+    reference_brands:
+      - name: "Hims & Hers"
+        role: "Referencia principal — marca pioneira listada em bolsa, mesmo modelo de negocio"
+      - name: "Noom"
+        role: "Referencia em health tech / emagrecimento"
+
+# ============================================================================
+# ARCHETYPE MIX
+# ============================================================================
+
+archetype_mix:
+  rationale: >-
+    Caregiver lidera — telemedicina e cuidado. O mercado americano de telehealth
+    exige empatia, confianca e sensacao de que a marca se importa com a saude
+    do paciente. "Esse mercado da telemedicina me brilhou os olhos" revela
+    que Daniel entende que nao e so trafego — e uma relacao de cuidado.
+    Sage entra como segundo: credibilidade medica e fundamental em healthcare.
+    O quiz, a prescricao com medico real, o medicamento enviado — sao evidencias
+    de que ha ciencia e competencia por tras. O paciente precisa CONFIAR.
+    Everyman como terceiro: acessibilidade e o diferencial vs sistema de saude
+    tradicional americano. "Todos merecem acesso" — telemedicina democratiza.
+    Daniel mira o consumidor medio americano que nao tem acesso facil ao sistema.
+  # INFERIDO — validar com founder (marca em construcao, archetypes nao declarados)
+
+  caregiver:
+    weight: 45
+    role: "Arquetipo primario — cuidado, empatia, saude como prioridade"
+    core_desire: "Cuidar. Proteger a saude. Garantir acesso ao tratamento certo."
+    behavioral_evidence:
+      - "Fluxo projetado: quiz de saude -> consulta -> prescricao -> entrega — todo o fluxo e cuidado"
+      - "Quiz com perguntas sobre condicoes de saude, historico, objetivos — empatia estruturada"
+      - "Parceria com rede de medicos reais para prescricao — legitimidade clinica"
+      - "Daniel: 'esse mercado da telemedicina me brilhou os olhos' — visao alem do profit"
+      - "Referencia Hims & Hers — marca de cuidado com saude masculina/feminina"
+    # source: call vendas + icp.yaml + company-profile.yaml
+    when_to_activate:
+      - "Comunicacao sobre processo de consulta e prescricao"
+      - "Conteudo educacional sobre saude (emagrecimento, Ozempic, etc.)"
+      - "Atendimento ao cliente e suporte pos-consulta"
+      - "Paginas de quiz e qualificacao de leads"
+    voice_guidelines:
+      tone: "Empático, seguro, acolhedor — o paciente esta em boas maos"
+      phrases:
+        - "Your health, simplified"
+        - "Real doctors, real prescriptions"
+        - "Healthcare that comes to you"
+        - "Start with a simple quiz"
+        - "We take care of the rest"
+
+  sage:
+    weight: 35
+    role: "Arquetipo secundario — credibilidade medica, confianca, competencia clinica"
+    core_desire: "Saber. Confiar. Ter certeza de que o tratamento e correto e seguro."
+    behavioral_evidence:
+      - "Medicos reais para prescricao — nao e app de automedicacao"
+      - "Parceria com farmacias licenciadas para entrega de medicamento"
+      - "Quiz de qualificacao — so avanca quem tem perfil adequado"
+      - "Ozempic/Monjaro: medicamentos que exigem prescricao medica — expertise clinica obrigatoria"
+      - "Daniel vai a eventos internacionais para pesquisar o mercado de telehealth"
+    # source: company-profile.yaml + icp.yaml + call vendas
+    when_to_activate:
+      - "Conteudo sobre seguranca dos medicamentos"
+      - "Apresentacao dos medicos parceiros"
+      - "FAQs sobre prescricao e processo clinico"
+      - "Copy sobre legitimidade e regulamentacao"
+    voice_guidelines:
+      tone: "Confiante, tecnico acessivel, transparente sobre o processo"
+      phrases:
+        - "Licensed physicians"
+        - "FDA-approved treatments"
+        - "Clinically reviewed"
+        - "Medical-grade care"
+        - "Evidence-based"
+
+  everyman:
+    weight: 20
+    role: "Arquetipo terciario — acessibilidade, democratizacao, sem burocracia"
+    core_desire: "Pertencer. Ter acesso ao que todos merecem. Nao ser excluido por custo ou burocracia."
+    behavioral_evidence:
+      - "Enemy core: burocracia e custo do sistema de saude americano"
+      - "Quiz como porta de entrada simples — nao precisa de plano de saude caro"
+      - "Telemedicina como alternativa democratica ao sistema tradicional"
+      - "Entrega de medicamento em casa — elimina barreira fisica"
+      - "Consumidor comum americano que pesquisou Ozempic mas nao consegue acesso"
+    # source: icp.yaml + strategic-positioning.yaml
+    when_to_activate:
+      - "Ads de aquisicao (native, social) — chamada para o quiz"
+      - "Landing pages de conversao"
+      - "Comunicacao sobre preco e acessibilidade"
+      - "Copy de anuncios nativos (core competency de Daniel)"
+    voice_guidelines:
+      tone: "Direto, simples, sem jargao medico — qualquer pessoa entende"
+      phrases:
+        - "Simple. Fast. Delivered."
+        - "No insurance needed"
+        - "Get started in minutes"
+        - "Thousands already have"
+        - "It's easier than you think"
+
+# ============================================================================
+# VOICE
+# ============================================================================
+
+voice:
+  personality:
+    warmth: { level: 4, desc: "Healthcare exige empatia — o paciente precisa sentir cuidado genuino" }
+    directness: { level: 4, desc: "Americanos valorizam clareza — processo explicado sem enrolacao" }
+    formality: { level: 3, desc: "Semi-formal — medico mas nao frio. Acessivel, nao clinico demais" }
+    confidence: { level: 5, desc: "Total — 'a gente e um dos maiores players de native ads do mundo'" }
+  # source: brand.yaml (personality levels) + inferencia do posicionamento
+
+  founder_voice_mirror: >-
+    Daniel e pragmatico, direto e analitico — ele nao compra hype.
+    "Pelo tempo que estou no mercado, pouca coisa brilha meus olhos, mas isso chamou atencao."
+    A marca de telehealth deve ser igual: sem exagero, sem promessa que nao entrega.
+    Copy que vai ao ponto. Processo que funciona. Resultado que aparece.
+    O DNA do fundador e a anti-hype: credibilidade antes de glamour.
+  # source: call vendas — citacao direta + filosofia do founder
+
+  always_use:
+    - "telemedicine" # palavra central do negocio
+    - "licensed physician" # credibilidade clinica
+    - "prescription" # diferencial vs automedicacao
+    - "delivered" # conveniencia — medicamento em casa
+    - "qualified" # o quiz qualifica — nao e para todos, o que aumenta conversao
+    - "simple" # enemy principal e complexidade do sistema
+    - "fast" # urgencia — contrasta com espera do sistema tradicional
+    - "quiz" # a porta de entrada do funil
+  # INFERIDO — validar com founder (marca em construcao, linguagem nao definida)
+
+  avoid_use:
+    - "cheap" # healthcare nao pode ser percebido como barato — gera desconfianca
+    - "instant" # medico real leva tempo — nao prometer o que nao entrega
+    - "cure" # termo regulatoriamente proibido em healthcare nos EUA
+    - "guaranteed" # nao usar em contexto medico — compliance
+    - "easy" # trivializa a saude do paciente
+  # INFERIDO — validar com founder (compliance healthcare USA)
+
+  forbidden_words:
+    - "Magico" # proibido — AIOX brand standard
+    - "Revolucionario" # proibido — AIOX brand standard
+    - "Game-changer" # proibido — AIOX brand standard
+    - "Disrupcao" # proibido — AIOX brand standard
+    - "Cure" # proibido regulatoriamente nos EUA para marketing de healthcare
+    - "Guaranteed results" # proibido em healthcare marketing nos EUA
+    - "FDA-approved" # usar com cuidado — muitos medicamentos sao off-label
+  # source: AIOX forbidden words standard + compliance healthcare EUA (INFERIDO)
+
+  signature_phrases:
+    - "Se eu desligo os anuncios, nao tenho nada"
+    # source: call vendas — frase que define o pivot. Uso interno/marketing do founder
+    - "Construir algo de fato ali, poder vender uma marca daqui a 4, 5 anos"
+    # source: call vendas — visao de equity
+    - "Esse mercado da telemedicina me brilhou os olhos"
+    # source: call vendas
+    - "Os proximos 2-3 anos vao ser completamente diferentes"
+    # source: call vendas
+    - "Nao faz sentido sair contratando loucamente"
+    # source: perfil.md + founder-dna.yaml
+    - "Todos os nossos processos sao 100% replicaveis"
+    # source: call vendas
+    - "Parece que a gente parou no tempo, parece que a gente ta na pre-historia"
+    # source: perfil.md
+    - "Pelo tempo que estou no mercado, pouca coisa brilha meus olhos, mas isso chamou atencao"
+    # source: call vendas
+    - "Quando voce elimina o fator grana por necessidade, comeca a enxergar por outra visao"
+    # source: call vendas — filosofia de tomada de decisao
+  # NOTA: frases acima sao do fundador (uso em marketing de fundador)
+  # Phrases para a MARCA de telemedicina em si sao PENDENTES — registro ainda em andamento
+
+  real_founder_quotes:
+    # Citacoes diretas da call de vendas — usar em marketing do fundador / narrativa de marca
+    on_pivot: "Se eu desligo os anuncios, nao tenho nada."
+    on_equity: "Construir algo de fato ali, poder vender uma marca daqui a 4, 5 anos, quem sabe, construir equity de fato."
+    on_telehealth: "Esse mercado da telemedicina me brilhou os olhos e a gente realmente tem visto uma revolução nessa industria."
+    on_ai_decision: "Sera que faz sentido eu sair contratando loucamente, entendendo cada um desses pontos ali? Enfim, bater a cabeca, construir time para, quando eu estiver com isso bem formatado, a velocidade das coisas ser implementadas por outra via — eu vou estar alguns anos atras ja."
+    on_processes: "Todos os nossos processos hoje sao replicaveis, sao repetitivos. E fazer Spy, e subir campanha, e substituir de campanha, e fazer pagina, e clonar pagina, e minerar anuncio. Sao processos 100% replicaveis."
+    on_vision: "Pelos proximos dois, tres anos vao ser completamente diferentes."
+    on_maturity: "Com a maturidade que a gente tem hoje e tambem ja eliminando o fator grana por grana, por necessidade. Quando voce elimina isso, ai voce comeca a enxergar por uma outra visao."
+    on_platform: "Se eu nao tiver a plataforma propria eu nao vou ter o equity."
+    on_ai_cto: "Se eu tiver um diretor de tecnologia aqui, alguns agentes, talvez ele consiga mapear essa plataforma para eu criar a nossa."
+    on_market_timing: "Os proximos 2-3 anos vao ser completamente diferentes."
+    # source: call vendas — citacoes literais
+
+# ============================================================================
+# BRAND PILLARS
+# ============================================================================
+
+brand_pillars:
+  pillar_1:
+    name: "Acesso Simplificado"
+    description: "Quiz inteligente que qualifica o paciente e abre caminho para consulta e tratamento — sem burocracia, sem espera"
+    proof: "Fluxo projetado: lead -> quiz -> compra -> consulta -> prescricao -> entrega"
+    # source: call vendas — "tem um quiz com algumas perguntas sobre questão de saúde e tal, se ele teve condição..."
+
+  pillar_2:
+    name: "Credibilidade Clinica"
+    description: "Medicos licenciados reais fazem a prescricao — nao e app de automedicacao, e telemedicina de verdade"
+    proof: "Parceria com rede de medicos + integracao com farmacias licenciadas"
+    # source: company-profile.yaml + call vendas — "agenda qual o médico para poder receber a prescrição"
+
+  pillar_3:
+    name: "Equity de Plataforma"
+    description: "Plataforma propria — nao pagar fee para terceiros. Construir ativo vendavel em 4-5 anos"
+    proof: "Visao declarada de criar plataforma propria para integrar medicos, farmacias e pagamento"
+    # source: call vendas — "se eu não tiver a plataforma própria eu não vou ter o equity"
+    note: "Este pilar e interno/estrategico — comunicacao externa foca em Acesso e Credibilidade"
+
+  pillar_4:
+    name: "Expertise em Aquisicao"
+    description: "~R$100M investidos em native ads em 2024 — saber levar o paciente certo ao quiz e core competency"
+    proof: "Um dos maiores global players de native ads no mundo"
+    # source: call vendas — "Hoje, globalmente, a gente é um dos maiores players de native ads"
+    note: "Este pilar e interno/estrategico — core competency que poucos concorrentes igualam"
+
+# ============================================================================
+# VALUES
+# ============================================================================
+
+values:
+  value_1:
+    name: "Visao de Longo Prazo"
+    principle: "Construir equity real, nao apenas receita — o que vale daqui a 5 anos, nao so hoje"
+    # source: call vendas — "construir equity de fato... poder vender uma marca daqui a 4, 5 anos"
+
+  value_2:
+    name: "Pragmatismo sem Ego"
+    principle: "Reconhecer quando um modelo nao funciona e pivotar — sem apego ao que ja funcionou antes"
+    # source: founder-dna.yaml — "Nao tem ego sobre modelo atual — reconhece que afiliacao nao e sustentavel"
+    # source: call vendas — "eu nao tenho como falar mal, foi o modelo que nos trouxe ate aqui, mas..."
+
+  value_3:
+    name: "Qualidade Clinica"
+    principle: "Saude nao e produto — e responsabilidade. Medicos reais, prescricoes reais, medicamentos legitimos"
+    # INFERIDO — validar com founder (imperativo do mercado healthcare)
+
+  value_4:
+    name: "Inteligencia antes de Escala"
+    principle: "Usar IA e tecnologia para construir mais com menos — nao contratar para depois substituir"
+    # source: call vendas — "Sera que faz sentido eu sair contratando loucamente?"
+    # source: perfil.md — "Pivotar sem contratar 15-20 pessoas — fazer com IA"
+
+  value_5:
+    name: "Acesso como Missao"
+    principle: "Telemedicina democratiza saude — o consumidor americano merece acesso facil ao que precisa"
+    # INFERIDO — validar com founder (posicionamento vs sistema de saude tradicional)
+
+# ============================================================================
+# DESIGN PRINCIPLE
+# ============================================================================
+
+design_principle:
+  approach: "PENDENTE — A PREENCHER NA IMERSAO"
+  # INFERIDO — validar com founder: candidatos sao "Trust First" ou "Clarity First"
+  # Healthcare exige que o paciente confie antes de agir. Design deve transmitir
+  # credibilidade clinica + simplicidade de processo em cada elemento visual.
+  rationale: >-
+    Healthcare requer confianca, profissionalismo e clareza.
+    A referencia (Hims & Hers) usa design clean, moderno, sem jargao medico pesado.
+    Para o consumidor americano, o visual deve dizer: "isso e serio, e facil, eu consigo".
+  # source: strategic-positioning.yaml
+  visual_anchor: "PENDENTE — depende do nome e registro da marca"
+  ethos: "Saude acessivel via tecnologia — sem burocracia, sem espera"
+  # source: strategic-positioning.yaml — "Saude acessivel via tecnologia"
+  reference_visual:
+    hims_and_hers: "Design clean, direto, moderno — sem ambiente hospitalar frio"
+    note: "PENDENTE — definir identidade propria apos registro da marca"
+
+# ============================================================================
+# VISUAL IDENTITY
+# ============================================================================
+
+visual_identity:
+  note: "PENDENTE — marca em construcao. Nome em registro de propriedade intelectual. Visual identity a definir apos registro."
+  # source: perfil.md — "Registrando propriedade intelectual do projeto de telemedicina"
+  typography:
+    note: "PENDENTE — a definir apos registro da marca"
+    # INFERIDO — validar com founder: healthcare americano usa sans-serif moderna (confianca + legibilidade)
+    # Referencia: Hims & Hers usa tipografia clean e moderna
+  color_palette:
+    note: "PENDENTE — a definir apos registro da marca"
+    # INFERIDO — validar com founder: paleta de telehealth americana tende a
+    # combinar azul (confianca clinica) + verde ou roxo moderno (diferenciar de hospital frio)
+    # Hims & Hers usa preto/branco/bege com acento colorido por produto
+  logo:
+    note: "PENDENTE — a definir apos registro da marca"
+  channels:
+    acquisition_primary: "Native ads (core competency — R$100M investidos em 2024)"
+    # source: perfil.md + call vendas
+    acquisition_secondary: "Social media, blog, outras midias (a construir no pivot)"
+    # source: perfil.md — "Social media, blog, atendimento, outras midias (a construir)"
+    funnel_entry: "Advertorials (native) + social -> quiz -> compra -> consulta -> entrega"
+    # source: call vendas — "um lead para ou rede social, ou através de advertais, de anúncios para a nossa página"
+
+# ============================================================================
+# SOCIAL PROOF
+# ============================================================================
+
+social_proof:
+  founder_numbers:
+    # Prova do fundador — base para credibilidade enquanto a marca cresce
+    ad_spend_2024: "~R$100M em native ads"
+    # source: call vendas — "investimos perto de 100 milhões de reais"
+    market_position: "Um dos maiores players globais de native ads"
+    # source: call vendas
+    cash_position: "90-95% em USD (Chase Bank)"
+    # source: perfil.md
+    time_in_market: "No mercado digital desde 2019 (Funileiros — Alan Nicolas)"
+    # source: call vendas + credentials.yaml
+    previous_team: "30-40 pessoas no Brasil (enxugou para operar com 6-15 remotos)"
+    # source: call vendas
+
+  brand_numbers:
+    # Marca de telemedicina em construcao — metricas proprias a construir
+    note: "Marca em construcao — metricas proprias serao desenvolvidas a partir de 2026"
+    reference_model: "Hims & Hers (listada em bolsa) — modelo de equity para o mercado"
+
+  note: |
+    Social proof atual e 100% do fundador — expertise em aquisicao de clientes
+    e operacao no mercado americano. Social proof da marca de telemedicina
+    sera construido a partir do primeiro paciente servido.
+
+# ============================================================================
+# COMPETITIVE DIFFERENTIATION
+# ============================================================================
+
+differentiation:
+  vs_traditional_healthcare:
+    competitor: "Sistema de saude americano tradicional (consulta presencial)"
+    their_approach: "Esperar semanas, pagar alto, burocracia de seguro, deslocamento fisico"
+    our_approach: "Quiz + consulta online + prescricao + medicamento em casa — tudo em dias, nao semanas"
+    proof: "Telemedicina pos-pandemia — comportamento de consumo ja mudou"
+    # source: call vendas — "desde a fase da pandemia ali, o comportamento geral mudou"
+
+  vs_hims_and_hers:
+    competitor: "Hims & Hers (referencia — listada em bolsa, marca estabelecida)"
+    their_approach: "Marca estabelecida com ampla gama de tratamentos — mas americana, sem expertise em media comprada"
+    our_approach: "PENDENTE — diferencial especifico a definir na imersao"
+    # INFERIDO — validar com founder: possivel angulo e expertise massiva em
+    # aquisicao via native ads (R$100M) + plataforma propria (menor dependencia de terceiros)
+    note: "Hims & Hers e referencia de modelo, nao necessariamente concorrente direto no inicio"
+
+  vs_self_medication:
+    competitor: "Automedicacao (comprar Ozempic sem receita, fontes nao regulamentadas)"
+    their_approach: "Sem consulta medica, medicamento de origem duvidosa, risco para saude"
+    our_approach: "Prescricao medica real + medicamento de farmacia licenciada — seguro e legal"
+    proof: "PENDENTE — a construir com dados de seguranca clinica"
+
+  competitive_moat:
+    moat_1: "Expertise em aquisicao de clientes — ~R$100M investidos em native ads em 2024"
+    # source: call vendas
+    moat_2: "Conhecimento profundo do consumidor americano (anos operando nos EUA)"
+    # source: credentials.yaml
+    moat_3: "Caixa forte para investir (90-95% em USD, Chase Bank)"
+    # source: perfil.md
+    moat_4: "Construindo com IA desde o dia zero — operacao enxuta, escala sem headcount"
+    # source: call vendas — "Será que faz sentido eu sair contratando loucamente?"
+    moat_5: "Visao de plataforma propria para ter equity (vs pagar fee para terceiros)"
+    # source: call vendas — "se eu não tiver a plataforma própria eu não vou ter o equity"
+  # source: strategic-positioning.yaml — competitive_moat
+
+# ============================================================================
+# FOUNDER NARRATIVE (para marketing)
+# ============================================================================
+
+founder_narrative:
+  one_liner: >-
+    Um dos maiores global players de native ads — R$100M investidos em 2024.
+    Percebeu que dinheiro sem equity nao e patrimonio. Decidiu pivotar
+    para telemedicina nos EUA com IA desde o dia zero.
+  # source: call vendas + founder-dna.yaml
+
+  hook: >-
+    "Se eu desligo os anuncios, nao tenho nada." — Daniel Tenorio,
+    depois de investir ~R$100M em native ads.
+  # source: call vendas — citacao literal
+
+  insight: >-
+    Trafego gera receita. Marca gera patrimonio. O proximo ativo
+    nao e mais campanha — e equity vendavel em 4-5 anos.
+  # INFERIDO — sintetiza a filosofia do fundador
+
+  proof: >-
+    Um dos maiores global players de native ads. 90-95% do caixa em USD.
+    Marca de telemedicina em construcao — propriedade intelectual em registro.
+    Construindo com AIOX como "CTO virtual" — sem contratar 15-20 pessoas.
+  # source: call vendas + credentials.yaml
+
+  contrast_statement: >-
+    Enquanto outros afiliados dobram a aposta em volume de trafego,
+    Daniel esta desligando a maquina mais lucrativa da sua vida
+    para construir algo que realmente possa vender.
+  # source: founder-dna.yaml — contrarian_view
+
+# ============================================================================
+# BRAND EVOLUTION (contexto atual)
+# ============================================================================
+
+brand_evolution:
+  current_chapter: "Zero to One — construindo marca do zero"
+  context: >-
+    Daniel esta em fase de pivot iminente (~40 dias para bater meta na afiliacao
+    e desligar tudo). Marca de telemedicina em construcao — propriedade intelectual
+    em registro. Construindo com AIOX como "CTO virtual" desde o dia zero.
+    Visao clara de exit em 4-5 anos seguindo modelo Hims & Hers (IPO).
+  # source: perfil.md + call vendas
+
+  ai_positioning_angle:
+    direction: "Telehealth AI-first — construir toda a operacao com IA desde o primeiro dia"
+    daniel_vision: "Ativar todas as areas (social media, blog, atendimento, native) sem contratar 15-20 pessoas"
+    implication_for_brand: "A marca de telemedicina sera uma das primeiras deste segmento construida 100% com IA"
+    # source: call vendas — "Será que faz sentido eu sair contratando loucamente?"
+
+  platform_vision:
+    goal: "Criar plataforma propria de integracao com rede de medicos e farmacias"
+    rationale: "Hoje paga fee para plataformas terceiras — sem plataforma propria, sem equity real"
+    timeline: "2026 (pos-imersao, com AIOX como CTO virtual)"
+    # source: call vendas — "se eu não tiver a plataforma própria eu não vou ter o equity"
+
+  pivot_timeline:
+    phase_1: "Bater meta na afiliacao nutra (~40 dias a partir de fev/2026)"
+    phase_2: "Registro de propriedade intelectual da marca de telemedicina"
+    phase_3: "Ativar equipe de aquisicao existente no novo modelo"
+    phase_4: "Construir plataforma propria — quiz, medicos, farmacias, entrega"
+    exit_vision: "Vender a marca em 4-5 anos (modelo Hims & Hers)"
+    # source: call vendas + perfil.md
+
+# ============================================================================
+# COMPLETENESS CHECKLIST
+# ============================================================================
+
+completion_checklist:
+  - "[x] Identity — slug, category, market, headquarters, instagram_founder"
+  - "[x] Core — essence, vision, origin_myth"
+  - "[x] Positioning — audience, enemy, value_claim, message_hierarchy, market_timing"
+  - "[x] Archetype mix — Caregiver/Sage/Everyman com rationale e evidencia"
+  - "[x] Voice — personality levels, founder_voice_mirror"
+  - "[x] Signature phrases — citacoes literais da call de vendas (9 frases)"
+  - "[x] Real founder quotes — 10 citacoes literais extraidas da transcricao"
+  - "[x] Brand pillars — 4 pilares com proof e source"
+  - "[x] Values — 5 valores com principios e source"
+  - "[x] Social proof — numeros do fundador documentados"
+  - "[x] Differentiation — 3 vs. concorrentes + competitive moat (5 pontos)"
+  - "[x] Founder narrative — hook, insight, proof, contrast statement"
+  - "[x] Brand evolution — contexto de pivot, AI, plataforma propria"
+  - "[ ] brand_name — AGUARDANDO REGISTRO DE PROPRIEDADE INTELECTUAL"
+  - "[ ] tagline — PENDENTE (depende do nome da marca)"
+  - "[ ] trueline_primary — PENDENTE (depende do nome da marca)"
+  - "[ ] owned_word — PENDENTE"
+  - "[ ] purpose — REQUIRES FOUNDER INPUT"
+  - "[ ] onlyness — REQUIRES FOUNDER INPUT (diferencial vs Hims)"
+  - "[ ] design_principle approach — REQUIRES FOUNDER INPUT"
+  - "[ ] visual_identity — PENDENTE (nome em registro, visual nao existe ainda)"
+  - "[ ] always_use / avoid_use — confirmar com founder (compliance healthcare USA)"
+  - "[ ] forbidden_words — confirmar com founder e advogado de compliance"
+  - "[ ] value_3 e value_5 — INFERIDOS, confirmar com founder"
+  - "[ ] ICP detalhado — demographics, psychographics — REQUIRES FOUNDER INPUT"
+  - "[ ] Ticket medio — preco do produto de telemedicina — REQUIRES FOUNDER INPUT"
+  - "[ ] Metricas de negocio — a construir a partir do primeiro cliente"

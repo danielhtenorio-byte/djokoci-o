@@ -1,0 +1,30 @@
+---
+# VOCABULARY.YAML — Daniel Tenorio (Telemedicina USA)
+# Status: SKELETON
+metadata:
+  version: "1.0"
+  status: "SKELETON"
+  updated_at: "2026-03-14"
+
+founder_vocabulary:
+  # Termos e expressoes que Daniel usa (extraidos da call)
+  terms:
+    - term: "equity"
+      usage: "Construir equity para vender em 4-5 anos"
+      frequency: "Alta"
+    - term: "pivotar"
+      usage: "Pivotar o negocio de afiliacao para telemedicina"
+      frequency: "Alta"
+    - term: "native ads"
+      usage: "100% focado em native ads"
+      frequency: "Alta"
+    - term: "replicavel"
+      usage: "Todos os processos sao 100% replicaveis"
+      frequency: "Media"
+    - term: "brilhou os olhos"
+      usage: "Pouca coisa brilha meus olhos, mas isso chamou atencao"
+      frequency: "Media"
+
+brand_vocabulary:
+  note: "Marca em construcao. Vocabulario de marca a definir na imersao."
+  terms: FILL_THIS

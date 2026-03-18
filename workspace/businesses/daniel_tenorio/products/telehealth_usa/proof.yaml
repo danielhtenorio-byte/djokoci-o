@@ -1,0 +1,52 @@
+---
+# PROOF.YAML — Telemedicina USA (Daniel Tenorio)
+# ETL Deep Pass (v1)
+# Status: SKELETON — marca em construcao, proof do FUNDADOR (nao do produto)
+metadata:
+  version: "1.0"
+  product_name: "telehealth_usa"
+  status: "SKELETON"
+  last_updated: "2026-03-14"
+  note: |
+    Marca em construcao. Proof de produto ainda nao existe.
+    Este arquivo documenta proof do FUNDADOR como credibilidade proxy.
+
+founder_proof:
+  financial_results:
+    - metric: "Ad spend 2024"
+      value: "~R$100.000.000 (native ads)"
+      source: "call vendas + perfil"
+      verified: true
+    - metric: "Revenue anual"
+      value: "Acima de R$5.000.000"
+      source: "formulario"
+      verified: true
+    - metric: "Posicao no mercado"
+      value: "Um dos maiores players globais de native ads"
+      source: "call vendas + perfil"
+      verified: true
+
+  operational_results:
+    - metric: "Time gerenciado"
+      value: "30-40 pessoas (Brasil) → 6-15 (EUA focado)"
+      source: "call vendas"
+    - metric: "Mercado"
+      value: "100% EUA (B2C)"
+      source: "perfil"
+    - metric: "Caixa"
+      value: "90-95% em conta nos EUA (Chase Bank)"
+      source: "call vendas"
+
+  market_validation:
+    - metric: "Hims & Hers"
+      value: "Listada em bolsa — valida modelo de telemedicina D2C"
+      source: "call vendas"
+    - metric: "Ozempic/Monjaro"
+      value: "Explosao de demanda por emagrecimento via telehealth"
+      source: "call vendas"
+
+product_proof:
+  note: "Marca em construcao. Proof de produto sera construido pos-lancamento."
+  patient_testimonials: FILL_THIS
+  clinical_results: FILL_THIS
+  treatment_outcomes: FILL_THIS

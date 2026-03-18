@@ -1,0 +1,26 @@
+---
+# DOCTRINES.YAML — Daniel Tenorio
+# Status: SKELETON
+metadata:
+  version: "1.0"
+  status: "SKELETON"
+  updated_at: "2026-03-14"
+
+founder_doctrines:
+  doctrine_1:
+    name: "IA First"
+    statement: "Iniciar negocio novo ja com IA, nao contratar para depois substituir"
+    source: "Call vendas — 'nao faz sentido sair contratando loucamente'"
+
+  doctrine_2:
+    name: "Equity ou nada"
+    statement: "So construir algo que gere equity vendavel — sem ativo, sem sentido"
+    source: "Call vendas — 'se desligo os anuncios, nao tenho nada'"
+
+  doctrine_3:
+    name: "Pragmatismo sobre emocao"
+    statement: "Eliminar fator emocional das decisoes de negocio"
+    source: "Call vendas — 'quando elimina fator grana, comeca a enxergar por outra visao'"
+
+brand_doctrines:
+  note: "Marca em construcao. Doctrinas de marca a definir."

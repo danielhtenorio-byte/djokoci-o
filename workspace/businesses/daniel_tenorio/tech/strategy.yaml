@@ -1,0 +1,79 @@
+---
+# TECH/STRATEGY.YAML — Daniel Tenorio (Telemedicina USA)
+# ETL Deep Pass (v1) — call vendas + instalacao
+metadata:
+  version: "2.0"
+  company_name: "Marca de Telemedicina USA"
+  product_name: "daniel_tenorio"
+  status: "IN_PROGRESS"
+  last_updated: "2026-03-14"
+  owner: "Daniel Tenorio (CEO)"
+  notes: |
+    Daniel e leigo em programacao ('eu tambem sou leigo').
+    Quer usar IA como CTO virtual para mapear e construir plataforma.
+    Infraestrutura basica ja configurada na instalacao.
+
+strategy_context:
+  product_core: "D2C Telehealth — app/web com quiz + consulta + prescricao + entrega"
+  current_scale:
+    users: "0 (marca em construcao)"
+    note: "Pivo — ainda nao lancou telemedicina"
+  projected_scale_24m:
+    users: FILL_THIS # A PREENCHER
+  key_constraints:
+    budget: "Alto — 90-95% caixa em USD"
+    timeline: "~40 dias para bater meta afiliacao e pivotar"
+    team_capacity: "Sem CTO — quer CTO virtual via IA"
+    founder_tech_level: "Leigo em programacao"
+
+platform_decisions:
+  current_dependencies:
+    - "Plataformas terceiras para integracao com rede de medicos (paga fee)"
+    - "Plataformas terceiras para integracao com farmacia (paga fee)"
+  vision: |
+    Criar plataforma PROPRIA para nao depender de terceiros.
+    Sem plataforma propria = sem equity = nao pode vender em 4-5 anos.
+    Daniel: 'Se eu nao tiver a plataforma propria eu nao vou ter o equity.'
+
+infrastructure_installed:
+  # Configurado na sessao de instalacao (108 mins)
+  vps:
+    provider: "Azure (migrada de Hetzner — problemas de rede)"
+    specs: "4-8GB RAM"
+    status: "CONFIGURED"
+  ai_api:
+    provider: "OpenRouter"
+    plan: "Basico (~$10/mes)"
+    status: "CONFIGURED"
+  vpn:
+    provider: "Tailscale"
+    status: "CONFIGURED"
+    connection: "Mac local ↔ VPS Azure"
+  cloud_code:
+    status: "Instalado, plano pago, conectado"
+    note: "Instalou no PC, nao no MacBook antigo (SO incompativel)"
+  chatbot:
+    provider: "OpenClaw (open source)"
+    domain: "bot.grupodigital (placeholder — DNS nao apontado)"
+    port: 19888
+    status: "INSTALLED"
+
+roadmap:
+  now_0_3m:
+    - "Pivotar de afiliacao para telemedicina"
+    - "Implementar AIOX pos-imersao"
+    - "Mapear plataforma propria com CTO virtual"
+  next_3_6m:
+    - "Construir/integrar plataforma de telemedicina"
+    - "Lancar marca"
+    - "Ativar aquisicao (native ads + novas midias)"
+  later_6_12m:
+    - "Escalar operacao com IA"
+    - "Expandir tipos de tratamento"
+    - "Construir equity para venda futura"
+
+cross_references:
+  related_templates:
+    - "tech/stack.yaml"
+    - "ai/strategy.yaml"
+    - "operations/team-structure.yaml"

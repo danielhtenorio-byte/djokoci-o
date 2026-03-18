@@ -1,0 +1,23 @@
+---
+# LEADERS.YAML — Daniel Tenorio (Telemedicina USA)
+# Status: SKELETON
+metadata:
+  version: "1.0"
+  status: "SKELETON"
+  updated_at: "2026-03-14"
+
+leaders:
+  founder:
+    name: "Daniel Tenorio"
+    role: "Fundador / CEO"
+    archetype: "The Strategist / The Pragmatist"
+    authority: |
+      - Um dos maiores players globais de native ads
+      - ~R$100M em ads em 2024
+      - No mercado digital desde 2019
+      - Opera 100% no mercado americano
+    note: "Opera nos bastidores — autoridade vem de execucao, nao presenca publica"
+
+  medical_partners:
+    note: "A definir — rede de medicos parceiros para consultas"
+    status: FILL_THIS

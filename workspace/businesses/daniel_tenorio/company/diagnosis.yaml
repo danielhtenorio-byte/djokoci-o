@@ -1,0 +1,69 @@
+# COMPANY DIAGNOSIS — Daniel Tenorio
+# ETL Deep Pass (v1) — perfil + formulario + call vendas + instalacao
+# Status: COMPLETE
+metadata:
+  name: "Company Diagnosis"
+  version: "2.0"
+  template_type: "company-level"
+  description: "Eugene Schwartz 5-level framework x 5 sophistication stages"
+  required_for_governance: true
+  guardian: "CMO"
+  status: "COMPLETE"
+  created: "2026-03-14"
+  last_updated: "2026-03-14"
+  product_name: "daniel_tenorio"
+  source: "ETL Deep Pass v1 — all 4 sources"
+  etl_pass: 1
+
+# NOTA: Daniel opera em DOIS mercados distintos:
+# 1. Afiliacao nutra USA (sunsetting) — mercado sofisticado
+# 2. Telemedicina USA (building) — mercado em explosao
+
+market_awareness_level:
+  identified_level: 3
+  confidence_in_assessment: 75
+  reasoning: |
+    Mercado de telemedicina USA:
+    - Consumidores ja conhecem telemedicina (pos-pandemia)
+    - Ja existem solucoes estabelecidas (Hims & Hers, listada em bolsa)
+    - Ozempic/Monjaro tornaram emagrecimento via telehealth mainstream
+    - Level 3: Solution-Aware — conhecem opcoes, precisam ser convencidos que ESTA marca e melhor
+  status: "COMPLETE"
+
+market_sophistication_stage:
+  identified_stage: 4
+  confidence_in_assessment: 70
+  reasoning: |
+    - Mercado de telehealth USA e sofisticado (Hims & Hers, Noom, multiplos players)
+    - Consumidores comparam opcoes ativamente
+    - Diferenciacao via experiencia, conveniencia e confianca
+    - Daniel como OPERADOR: extremamente sofisticado (R$100M em ads, veterano)
+  status: "COMPLETE"
+
+strategic_implications:
+  awareness_level_selected: 3
+  sophistication_stage_selected: 4
+  messaging_strategy: |
+    Solution-aware + mercado sofisticado = foco em DIFERENCIACAO.
+    Nao precisa educar sobre telemedicina (ja sabem).
+    Precisa mostrar por que ESTA marca e melhor/mais confiavel.
+  headline_approach: "Mecanismo unico — o que diferencia esta marca das demais"
+  body_copy_approach: "Comparacao implicita com concorrentes + social proof + conveniencia"
+  proof_requirements: "Resultados de pacientes, velocidade do processo, qualidade dos medicos"
+  objection_handling: "Seguranca, legitimidade da prescricao, qualidade do medicamento"
+  pricing_positioning: "Competitivo com mercado — transparencia no preco"
+  status: "COMPLETE"
+
+validation:
+  required_decisions:
+    - "identified_level (1-5)"
+    - "identified_stage (1-5)"
+  status: "COMPLETE"
+
+metadata_final:
+  last_updated: "2026-03-14"
+  updated_by: "ETL-Deep-Pass-v1"
+  completeness_percentage: 90
+  required_fields: 2
+  completed_fields: 2
+  status: "COMPLETE"

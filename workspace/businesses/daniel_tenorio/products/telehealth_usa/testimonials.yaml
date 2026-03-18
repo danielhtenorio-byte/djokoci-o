@@ -1,0 +1,26 @@
+---
+# TESTIMONIALS.YAML — Telemedicina USA (Daniel Tenorio)
+# Status: SKELETON — marca em construcao, sem testimonials ainda
+metadata:
+  version: "1.0"
+  product_name: "telehealth_usa"
+  status: "SKELETON"
+  last_updated: "2026-03-14"
+  note: "Marca em construcao. Testimonials serao coletados pos-lancamento."
+
+patient_testimonials:
+  note: "FILL_THIS — coletar apos lancamento da marca"
+
+market_validation_quotes:
+  daniel_on_market: |
+    'Esse mercado da telemedicina me brilhou os olhos e a gente realmente tem visto
+    uma revolucao nessa industria, tanto no Brasil quanto a nivel mundial.'
+    — Daniel Tenorio (call vendas)
+  daniel_on_brands: |
+    'Surgiram algumas marcas que estao ate listadas em bolsa la no mercado americano,
+    como por exemplo o Hims & Hers, que e a marca pioneira nisso.'
+    — Daniel Tenorio (call vendas)
+  daniel_on_growth: |
+    'Voce ve muito avanco nas entregas para esse mercado, muito avanco na propria
+    medicina ali, quando tem essas solucoes voltadas ai para emagrecimento.'
+    — Daniel Tenorio (call vendas)

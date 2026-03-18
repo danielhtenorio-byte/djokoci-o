@@ -1,0 +1,244 @@
+# COMPLETENESS MANIFEST — Daniel Tenorio
+# ETL Deep Pass v1 — All 4 Sources Extracted
+metadata:
+  business_slug: "daniel_tenorio"
+  company_name: "Marca de Telemedicina USA (em construcao)"
+  generated_at: "2026-03-14"
+  etl_pass: 1
+  overall_completeness: 65
+  previous_completeness: 55
+  web_scraping_pass: false
+  web_scraping_reason: "No website — marca em construcao, opera nos bastidores"
+  structure_hardened: true
+
+# ============================================================================
+# SQUAD READINESS STATUS
+# ============================================================================
+squad_readiness:
+  copy:
+    status: "PARTIAL"
+    required_files:
+      icp: { exists: true, completeness: 50, path: "company/icp.yaml" }
+      brand: { exists: true, completeness: 40, path: "company/brand.yaml" }
+      brandbook: { exists: true, completeness: 25, path: "brand/brandbook.yaml" }
+      strategic_positioning: { exists: true, completeness: 60, path: "brand/strategic-positioning.yaml" }
+      offerbook: { exists: true, completeness: 35, path: "products/telehealth_usa/offerbook.yaml" }
+      proof: { exists: true, completeness: 30, path: "products/telehealth_usa/proof.yaml" }
+      testimonials: { exists: true, completeness: 15, path: "products/telehealth_usa/testimonials.yaml" }
+    note: "Marca em construcao. Arquivos existem mas completeness baixa. Precisa input do fundador na imersao."
+  traffic_masters:
+    status: "PARTIAL"
+    note: "ICP e brand parciais. Canais de aquisicao definidos (native ads + novas midias)."
+  design:
+    status: "NOT_STARTED"
+    note: "Marca em construcao. Visual identity nao definida."
+
+# ============================================================================
+# TEMPLATES COMPLETENESS
+# ============================================================================
+templates:
+  # Company Level
+  diagnosis:
+    file: "company/diagnosis.yaml"
+    completeness: 90
+    status: "COMPLETE"
+    note: "Level 3, Stage 4. Strategic implications preenchidas."
+  company_profile:
+    file: "company/company-profile.yaml"
+    completeness: 80
+    status: "NEAR_COMPLETE"
+    note: "2 produtos, 5 dores, 4 prioridades. Pendente: legal name, mission/vision."
+  founder_dna:
+    file: "company/founder-dna.yaml"
+    completeness: 85
+    status: "NEAR_COMPLETE"
+    note: "4 atos, 7 signature phrases, 2 core beliefs, tech readiness. Pendente: age."
+  icp:
+    file: "company/icp.yaml"
+    completeness: 50
+    status: "IN_PROGRESS"
+    note: "ICP de telemedicina inferido. Pendente: demographics, archetypes reais."
+  brand:
+    file: "company/brand.yaml"
+    completeness: 40
+    status: "IN_PROGRESS"
+    note: "Marca em construcao. Pendente: brand name, visual, voice."
+  credentials:
+    file: "company/credentials.yaml"
+    completeness: 60
+    status: "IN_PROGRESS"
+    note: "Credenciais do fundador. Opera nos bastidores — sem presenca publica."
+  authority_story:
+    file: "company/authority-story.yaml"
+    completeness: 70
+    status: "IN_PROGRESS"
+    note: "Autoridade baseada em execucao. 30s e 60s stories escritos."
+  offerbook_index:
+    file: "company/offerbook.yaml"
+    completeness: 100
+    status: "INDEX"
+    note: "Aponta para products/telehealth_usa/offerbook.yaml"
+
+  # Brand Level
+  brandbook:
+    file: "brand/brandbook.yaml"
+    completeness: 25
+    status: "SKELETON"
+    note: "Marca em construcao. Apenas estrutura e contexto de mercado."
+  strategic_positioning:
+    file: "brand/strategic-positioning.yaml"
+    completeness: 60
+    status: "IN_PROGRESS"
+    note: "Categoria, moat (5), message hierarchy, quotes do fundador (6)."
+
+  # Product Level
+  offerbook_product:
+    file: "products/telehealth_usa/offerbook.yaml"
+    completeness: 35
+    status: "SKELETON"
+    note: "Fluxo do produto definido. Pricing e USP pendentes."
+  proof:
+    file: "products/telehealth_usa/proof.yaml"
+    completeness: 30
+    status: "SKELETON"
+    note: "Proof do fundador como proxy. Proof do produto a construir."
+  testimonials:
+    file: "products/telehealth_usa/testimonials.yaml"
+    completeness: 15
+    status: "SKELETON"
+    note: "Apenas quotes do fundador sobre o mercado. Testimonials de pacientes a coletar."
+  brandscript:
+    file: "products/telehealth_usa/narrative/brandscript.yaml"
+    completeness: 60
+    status: "IN_PROGRESS"
+    note: "StoryBrand framework preenchido com dados do mercado."
+
+  # Operations Level
+  team_structure:
+    file: "operations/team-structure.yaml"
+    completeness: 65
+    status: "IN_PROGRESS"
+    note: "Time atual + areas a ativar + tools instalados."
+  pricing_strategy:
+    file: "operations/pricing-strategy.yaml"
+    completeness: 25
+    status: "SKELETON"
+    note: "Marca em construcao. Pricing nao definido."
+  kpi_scorecards:
+    file: "operations/kpi-scorecards.yaml"
+    completeness: 5
+    status: "TEMPLATE"
+  commission_design:
+    file: "operations/commission-design.yaml"
+    completeness: 5
+    status: "TEMPLATE"
+
+  # AI / Tech Level
+  ai_strategy:
+    file: "ai/strategy.yaml"
+    completeness: 70
+    status: "IN_PROGRESS"
+    note: "4 use cases definidos. CTO virtual, enriquecimento quiz, automacoes."
+  tech_strategy:
+    file: "tech/strategy.yaml"
+    completeness: 60
+    status: "IN_PROGRESS"
+    note: "Infraestrutura instalada documentada. Plataforma propria a construir."
+  tech_stack:
+    file: "tech/stack.yaml"
+    completeness: 50
+    status: "IN_PROGRESS"
+    note: "Stack AIOX instalado. Stack telehealth a definir."
+
+  # Movement Level
+  tribe_identity:
+    file: "movement/foundation/tribe-identity.yaml"
+    completeness: 40
+    status: "SKELETON"
+    note: "4 archetypes inferidos do mercado de telehealth USA."
+  leaders:
+    file: "movement/identity/leaders.yaml"
+    completeness: 30
+    status: "SKELETON"
+  cosmology:
+    file: "movement/system/cosmology.yaml"
+    completeness: 35
+    status: "SKELETON"
+  biblia_movimento:
+    file: "movement/system/biblia-movimento.yaml"
+    completeness: 25
+    status: "SKELETON"
+  vocabulary:
+    file: "movement/system/mrd-bank/vocabulary.yaml"
+    completeness: 40
+    status: "SKELETON"
+    note: "5 termos do fundador extraidos da call."
+  doctrines:
+    file: "movement/system/mrd-bank/doctrines.yaml"
+    completeness: 50
+    status: "SKELETON"
+    note: "3 doctrinas do fundador extraidas."
+  myths:
+    file: "movement/system/mrd-bank/myths.yaml"
+    completeness: 35
+    status: "SKELETON"
+  rites:
+    file: "movement/system/mrd-bank/rites.yaml"
+    completeness: 10
+    status: "SKELETON"
+  fenomenologia:
+    file: "movement/reading/fenomenologia-cultural.yaml"
+    completeness: 40
+    status: "SKELETON"
+  ideological_persona:
+    file: "movement/reading/persona/ideological-persona.yaml"
+    completeness: 40
+    status: "SKELETON"
+
+  # Evidence Level
+  analytics:
+    file: "company/analytics.yaml"
+    completeness: 5
+    status: "TEMPLATE"
+  source_registry:
+    file: "evidence/source-registry.yaml"
+    completeness: 100
+    status: "COMPLETE"
+  workspace_context:
+    file: "evidence/workspace-context-summary.yaml"
+    completeness: 90
+    status: "COMPLETE"
+
+# ============================================================================
+# DELTA REPORT
+# ============================================================================
+delta_report:
+  initial_completeness: 55
+  current_completeness: 65
+  improvement: "+10pp"
+  files_total: 35
+  files_new_created: 15
+  files_updated: 20
+  sources_used:
+    local:
+      - "perfis/daniel-tenorio.md (86 linhas)"
+      - "formulario/Daniel Tenorio/formulario.md (18 linhas)"
+      - "Calls vendas/Daniel Tenorio/transcricao.md (161 linhas)"
+      - "Instalacao/Daniel Tenorio/instalacao.md (~600 linhas)"
+    web:
+      - "NENHUMA — marca em construcao, sem site/Instagram"
+  fields_remaining_for_immersion: 25
+  remaining_fields:
+    - "company-profile: legal name, trade name, mission, vision, values"
+    - "icp: demographics, archetypes reais"
+    - "brand: brand name, visual identity, voice DNA"
+    - "brandbook: identidade visual completa"
+    - "offerbook: pricing, USP especifica"
+    - "testimonials: depoimentos de pacientes (pos-lancamento)"
+  note: |
+    Completeness limitada a 65% porque:
+    1. Marca em CONSTRUCAO — muitos campos dependem de decisoes futuras
+    2. Sem URL para web scraping (Layer 2 impossivel)
+    3. Opera nos bastidores — sem presenca publica para pesquisar
+    4. Fonte principal de dados e a call de vendas (161 linhas — mais curta que brasil_em_dobro 699)
+    Dado o contexto (marca nao lancada), 65% e o maximo possivel sem input do fundador.
