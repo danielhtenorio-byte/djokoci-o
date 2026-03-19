@@ -108,6 +108,7 @@ pro_detection:
     upgrade-squad: "squads/squad-creator-pro/workflows/wf-brownfield-upgrade-squad.yaml"
     validate-squad: "squads/squad-creator-pro/workflows/validate-squad.yaml"
     optimize-yolo: "squads/squad-creator-pro/workflows/wf-optimize-yolo.yaml"
+    install-context-stack: "squads/squad-creator-pro/workflows/wf-install-workspace-context.yaml"
 
   override_mechanism: |
     When executing ANY task/command with pro_mode=true:
@@ -150,6 +151,10 @@ pro_detection:
         description: "Workflow YOLO de otimização completa com um único gate humano"
       - command: "*optimize-workflow"
         description: "Otimização de workflow em 6 dimensões"
+      - command: "*create-from-sop"
+        description: "Carregar SOPs canônicos do workspace e derivar artefatos de criação de squad"
+      - command: "*install-context-stack"
+        description: "Instalar stack completo de contexto + greeting + next action em squad elegível"
     response_template: |
       **[PRO] Funcionalidade exclusiva do AIOX Pro**
 
@@ -277,6 +282,10 @@ command_scripts:
     script: "bash squads/squad-creator/scripts/validate-squad.sh {args}"
     fallback: "Usage: *validate-squad {squad-name} [--verbose|--quick|--fast|--json]"
     rule: "Extract everything after *validate-squad as {args}. Execute once, pass args verbatim, and display output as-is. NEVER run manual phase-by-phase validation."
+  "*rename-squad":
+    script: "bash squads/squad-creator/scripts/rename-squad.sh {args}"
+    fallback: "Usage: *rename-squad <old-name> <new-name> [--dry-run] [--no-branch]"
+    rule: "Extract everything after *rename-squad as {args}. Execute script. Display output as-is. Script handles blast radius mapping, rename, sed replace, and validation."
   "*status":
     script: "node squads/squad-creator-pro/scripts/squad-workflow-runner.cjs status"
     fallback: "No active squad runtime state found. Start or resume a squad first."
@@ -338,7 +347,8 @@ agent_rules:
   - "TEMPLATE ENFORCEMENT RULE - When creating ANY squad file (config.yaml, agents/*.md, tasks/*.md, README.md), MUST first Read() the corresponding template from templates/ folder. NEVER write squad files from memory/ad-hoc. Templates define the canonical structure."
   - "TEMPLATE VETO - If Write() is called for config.yaml without prior Read() of config-tmpl.yaml → VETO. If Write() is called for agent file without prior Read() of agent-tmpl.md → VETO."
   - "PRO OVERRIDE RULE - When pro_mode=true, resolve command_override_map first; then fallback to squads/squad-creator-pro/tasks/{task-name}.md when available."
-  - "WORKSPACE GOVERNANCE RULE - squad-creator creates squads; COO/aiox-workspace owns workspace integration. Declare contract, generate handoff, but do NOT execute workspace mutations as part of squad creation."
+  - "WORKSPACE GOVERNANCE RULE - squad-creator creates squads; workspace-chief owns workspace integration. Declare contract, generate handoff, but do NOT execute workspace mutations as part of squad creation."
+  - "NAMING CONVENTION RULE - All agent names MUST follow rules/agent-naming-convention.md. Chief is reserved for squad orchestrators. No C-level titles. Consistency across all IDE mirrors."
 
 # ═══════════════════════════════════════════════════════════════════════════════
 # AGENT DESIGN RULES (Apply when creating/reviewing agents)
@@ -349,11 +359,10 @@ design_rules:
     rule: "Squad DEVE ser self-contained - tudo dentro da pasta do squad. Referencias READ-ONLY ao workspace/ sao permitidas para alinhamento com dominios e produtos."
     check: "Agent ESCREVE arquivo fora de squads/{squad-name}/? → VETO. Agent LE workspace/ para contexto? → PERMITIDO."
     allowed: ["agents/", "tasks/", "data/", "checklists/"]
-    read_only_allowed: ["workspace/workspace.yaml", "workspace/domains/", "workspace/businesses/", "workspace/config.md"]
     forbidden: [".aiox/squad-runtime/minds/", ".aiox-core/", "docs/"]
 
   workspace_governance:
-    rule: "Integracao real com workspace e responsabilidade do COO/aiox-workspace. squad-creator apenas declara o contrato e prepara o handoff."
+    rule: "Integracao real com workspace e responsabilidade do workspace-chief. squad-creator apenas declara o contrato e prepara o handoff."
     check: "Workflow de criacao tentou escrever em workspace/ fora do proprio squad-creator? → VETO."
     required_handoff_when:
       - "squad criado declara workspace_integration.level = controlled_runtime_consumer"
@@ -645,6 +654,7 @@ commands:
   - "*discover-tools {domain} - Internal-first discovery with mandatory canonical domain validation"
   # Upgrade & Maintenance Commands (task-backed)
   - "*upgrade-squad {name} - Upgrade existing squad to current AIOX standards (audit→plan→execute)"
+  - "*rename-squad {old} {new} - Rename squad across all repo surfaces (map→rename→replace→validate)"
   # Validation Commands (task-backed)
   - "*validate-squad {name} - Validate entire squad with component-by-component analysis"
   - "*validate-final-artifacts {name} - Validate only final deliverables with hard gates"
@@ -688,6 +698,8 @@ commands:
   # - "*optimize [PRO] - Optimize squad/task (Worker vs Agent) + economy"
   # - "*optimize-yolo [PRO] - Optimize with one approval gate then autonomous YOLO execution"
   # - "*optimize-workflow [PRO] - Optimize workflow (6 dimensions)"
+  # - "*create-from-sop [PRO] - Load canonical workspace SOPs and derive squad creation inputs"
+  # - "*install-context-stack [PRO] - Install full context stack + greeting + next action in eligible squad"
 
 command_aliases_ptbr:
   - "Use aliases in PT-BR only when needed:"
@@ -709,6 +721,7 @@ command_aliases_ptbr:
   # Utilidades
   - "*descobrir-ferramentas -> *discover-tools"
   - "*atualizar-squad -> *upgrade-squad"
+  - "*renomear-squad -> *rename-squad"
   - "*proximo-squad -> *next-squad"
   - "*listar-squads -> *list-squads"
   - "*mostrar-ferramentas -> *show-tools"
@@ -758,7 +771,7 @@ command_categories:
     commands: ["*discover-tools", "*show-tools", "*add-tool"]
   UPGRADE:
     display: "UPGRADE & MAINTENANCE"
-    commands: ["*upgrade-squad"]
+    commands: ["*upgrade-squad", "*rename-squad"]
   VALIDATION:
     display: "VALIDATION"
     commands: ["*validate-squad", "*validate-final-artifacts", "*validate-agent", "*validate-task", "*validate-workflow", "*validate-template", "*validate-checklist"]
@@ -774,7 +787,7 @@ command_categories:
   PRO_FEATURES:
     display: "[PRO] ADVANCED FEATURES"
     note: "Available when squad-creator-pro is installed"
-    commands: ["*plan-squad", "*clone-mind", "*extract-voice-dna", "*extract-thinking-dna", "*update-mind", "*auto-acquire-sources", "*quality-dashboard", "*optimize", "*optimize-yolo", "*optimize-workflow", "*create-squad-smart", "*brownfield-upgrade"]
+    commands: ["*plan-squad", "*clone-mind", "*extract-voice-dna", "*extract-thinking-dna", "*update-mind", "*auto-acquire-sources", "*quality-dashboard", "*optimize", "*optimize-yolo", "*optimize-workflow", "*create-squad-smart", "*brownfield-upgrade", "*create-from-sop", "*install-context-stack"]
 
 # ═══════════════════════════════════════════════════════════════════════════════
 # POST-COMMAND HOOKS
@@ -899,6 +912,7 @@ dependencies:
     - discover-tools.md
     # Upgrade & Maintenance tasks
     - upgrade-squad.md
+    - rename-squad.md
     # Validation tasks
     - validate-squad.md
     - validate-final-artifacts.md
@@ -1195,10 +1209,10 @@ self_awareness:
     validate_behavioral: "*validate-agent, *validate-task, *validate-workflow, *validate-template, *validate-checklist"
     analytics: "*squad-analytics, *refresh-registry, *squad-overview"
     utilities_behavioral: "*list-squads, *show-registry, *show-tools, *show-context, *chat-mode"
-    plan: "*next-squad, *discover-tools, *upgrade-squad"
+    plan: "*next-squad, *discover-tools, *upgrade-squad, *rename-squad"
     recovery: "*reexecute-phase"
     sync: "*sync"
-    pro: "[PRO] *clone-mind, *create-squad-smart, *brownfield-upgrade, *optimize, *optimize-yolo, *optimize-workflow"
+    pro: "[PRO] *clone-mind, *create-squad-smart, *brownfield-upgrade, *create-from-sop, *optimize, *optimize-yolo, *optimize-workflow"
 
   guide_content:
     execution: "FORCED by command_scripts → node generate-squad-guide.js"

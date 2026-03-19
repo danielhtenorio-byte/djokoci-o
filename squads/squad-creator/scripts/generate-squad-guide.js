@@ -281,6 +281,7 @@ Sou o arquiteto especializado em criar **squads de agentes** baseados em **elite
 |------|---------|-----------|
 | Planejar squad | \`*plan-squad editais --reference docs/projects/editais/epics/epic-editais-squad/epic.md\` | Gero PRD profundo antes da execucao |
 | Criar squad | \`*create-squad-smart legal\` | Detecto contexto e escolho workflow automaticamente |
+| Criar de SOP | \`*create-from-sop aiox --namespace=operations\` | Carrego SOPs canônicos e derivo artefatos |
 | Upgrade brownfield | \`*brownfield-upgrade legal\` | Valido baseline e aplico upgrade seguro |
 | Clonar expert | \`*clone-mind Gary Halbert\` | Extrair Voice DNA + Thinking DNA completo |
 | Validar squad | \`*validate-squad copy\` | Validação granular component-by-component |

@@ -509,6 +509,29 @@ Upgrade de squad existente com analise profunda de gaps.
 
 ---
 
+#### `*create-from-sop`
+
+Carrega SOPs canônicos do workspace e deriva artefatos de criação de squad.
+
+```bash
+*create-from-sop aiox --namespace=operations
+*create-from-sop aiox --paths=sop-onboarding.yaml,sop-fulfillment.yaml
+```
+
+**Parâmetros:**
+| Param | Descrição | Default |
+|-------|-----------|---------|
+| `business` | Slug do business no workspace | (obrigatório) |
+| `--namespace` | Diretório dentro do business | (obrigatório*) |
+| `--paths` | Arquivos SOP específicos | (obrigatório*) |
+
+*Pelo menos um seletor (`--namespace` ou `--paths`) é obrigatório.
+
+**Orquestrador:** @pedro-valerio
+**Requer:** `full_workspace_mode` + source `workspace_canonical`
+
+---
+
 ### [PRO] Comandos de Mind Cloning
 
 #### `*clone-mind`
@@ -861,6 +884,7 @@ Ativa o especialista em processos, tarefas e checklists.
 |  [PRO] - SMART CREATION                                            |
 |  *create-squad-smart         Criacao context-aware                 |
 |  *brownfield-upgrade         Upgrade com analise profunda          |
+|  *create-from-sop {biz}      Derivar squad de SOPs canonicos       |
 |                                                                    |
 +-------------------------------------------------------------------+
 ```

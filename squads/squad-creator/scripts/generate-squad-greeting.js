@@ -61,7 +61,7 @@ try {
 const SQUADS_PATH = './squads';
 const REGISTRY_PATH_ENV = 'AIOX_ECOSYSTEM_REGISTRY_PATH';
 const DEFAULT_REGISTRY_REL_PATH = path.join('.aiox', 'squad-runtime', 'ecosystem-registry.yaml');
-const DEFAULT_TIMEOUT_MS = 500;
+const DEFAULT_TIMEOUT_MS = 5000;
 const TIMEOUT_ENV = 'AIOX_SQUAD_GREETING_TIMEOUT_MS';
 const TIMEOUT_MS = (() => {
   const raw = process.env[TIMEOUT_ENV];
@@ -1010,6 +1010,7 @@ function buildProCommandsSection(detection) {
    - \`*create-pipeline\` — Generate pipeline code scaffolding
    - \`*create-squad-smart\` — Create squad with context detection (greenfield/resume routing)
    - \`*brownfield-upgrade\` — Upgrade existing squad with safe brownfield workflow
+   - \`*create-from-sop {business}\` — Load canonical workspace SOPs and derive squad creation inputs
 
   **Mind Cloning (Pro Only)**
    - \`*clone-mind\` — Clone expert mind (Voice DNA + Thinking DNA)
@@ -1059,6 +1060,10 @@ function generateFallbackGreeting(squadName, agentName) {
 Type \`*help\` to see available commands.`;
 }
 
+function isGreetingTimeoutError(error) {
+  return error instanceof Error && error.message === 'Greeting timeout';
+}
+
 // CLI interface
 if (require.main === module) {
   const squadName = process.argv[2];
@@ -1083,6 +1088,11 @@ if (require.main === module) {
       process.exit(0);
     })
     .catch(error => {
+      if (isGreetingTimeoutError(error)) {
+        console.log(generateFallbackGreeting(squadName, agentName));
+        process.exit(0);
+      }
+
       console.error('Error:', error.message);
       console.log(generateFallbackGreeting(squadName, agentName));
       process.exit(1);
