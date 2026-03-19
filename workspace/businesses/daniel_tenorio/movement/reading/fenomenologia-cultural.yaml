@@ -1,27 +1,25 @@
----
-# FENOMENOLOGIA-CULTURAL.YAML — Daniel Tenorio (Telemedicina USA)
-# Status: SKELETON
 metadata:
-  version: "1.0"
-  status: "SKELETON"
-  updated_at: "2026-03-14"
-
+  version: '1.0'
+  status: SKELETON
+  updated_at: '2026-03-14'
 cultural_context:
-  market: "Telehealth USA"
-  zeitgeist: |
-    Pos-pandemia: telemedicina se tornou mainstream nos EUA.
+  market: Telehealth USA
+  zeitgeist: 'Pos-pandemia: telemedicina se tornou mainstream nos EUA.
+
     Ozempic/Monjaro: emagrecimento via prescricao medica virou fenomeno cultural.
+
     Direct-to-consumer healthcare: Hims & Hers como caso de sucesso (IPO).
+
     Consumidor americano cada vez mais digital para servicos de saude.
 
+    '
   cultural_tensions:
-    - tension: "Conveniencia vs confianca"
-      description: "Pacientes querem facilidade mas tem medo de legitimidade"
-    - tension: "Acesso vs regulamentacao"
-      description: "Telemedicina facilita acesso mas regulamentacao varia por estado"
-    - tension: "Medicamento vs lifestyle"
-      description: "Ozempic como medicamento vs 'hack' de emagrecimento"
-
+  - tension: Conveniencia vs confianca
+    description: Pacientes querem facilidade mas tem medo de legitimidade
+  - tension: Acesso vs regulamentacao
+    description: Telemedicina facilita acesso mas regulamentacao varia por estado
+  - tension: Medicamento vs lifestyle
+    description: Ozempic como medicamento vs 'hack' de emagrecimento
   founder_cultural_position:
-    daniel_as_builder: "Nao e medico, e empreendedor. Credibilidade vem de execucao operacional."
-    daniel_as_outsider: "Brasileiro construindo marca americana — opera como insider do mercado USA."
+    daniel_as_builder: Nao e medico, e empreendedor. Credibilidade vem de execucao operacional.
+    daniel_as_outsider: Brasileiro construindo marca americana — opera como insider do mercado USA.

@@ -1,424 +1,413 @@
----
-# FOUNDER-DNA.YAML — Daniel Tenorio (Telehealth USA / Native Ads)
-# Purpose: Document founder's background, expertise, philosophy, narrative
-# Guardian: Founder
-# Timing: FILL ONCE (detailed) — Update when major milestones happen
-# Source: ETL Deep Pass v3 — perfil + formulario + call vendas (161 linhas) + instalacao (108 mins) + LinkedIn + Instagram
-
 metadata:
-  version: "4.0"
-  company_name: "Marca de Telemedicina USA (pivot) / Native Ads Operation"
-  founder_name: "Daniel Tenorio"
-  status: "85% Complete"
-  last_updated: "2026-03-14"
-  owner: "Daniel Tenorio"
-  source: "ETL Deep Pass v3 + LinkedIn + Instagram + instalacao (108 mins)"
-  notes: |
-    Um dos maiores global players de native ads — ~R$100M em ads nativos em 2024.
+  version: '4.0'
+  company_name: Marca de Telemedicina USA (pivot) / Native Ads Operation
+  founder_name: Daniel Tenorio
+  status: 85% Complete
+  last_updated: '2026-03-14'
+  owner: Daniel Tenorio
+  source: ETL Deep Pass v3 + LinkedIn + Instagram + instalacao (108 mins)
+  notes: 'Um dos maiores global players de native ads — ~R$100M em ads nativos em 2024.
+
     Pivotando de afiliacao nutraceuticos para marca propria de telemedicina USA
+
     (referencia: Hims & Hers que fez IPO). 90-95% da receita em USD (Chase Bank).
-    Quer 'CTO virtual' — substituir 15-20 contratacoes com AIOX.
+
+    Quer ''CTO virtual'' — substituir 15-20 contratacoes com AIOX.
+
     NOTA: Existe outro Daniel Tenorio (PhD cientista na UNIVASF) — NAO e a mesma pessoa.
+
     Nosso Daniel e o affiliate marketer.
 
-# ============================================================================
-# SECTION 1: FOUNDER ESSENCE
-# ============================================================================
-
+    '
 founder_essence:
-  legal_name: "Daniel Tenorio"
-  professional_name: "Daniel Tenorio"
-  age: FILL_THIS # A PREENCHER NA IMERSAO
-  location: "Maceio, AL (time distribuido: Maceio, Salvador, SP, Fortaleza)"
-  nationality: "Brasileiro"
-  origin: FILL_THIS # A PREENCHER NA IMERSAO
+  legal_name: Daniel Tenorio
+  professional_name: Daniel Tenorio
+  age: 30
+  location: 'Maceio, AL (time distribuido: Maceio, Salvador, SP, Fortaleza)'
+  nationality: Brasileiro
+  origin: FILL_THIS
+  one_liner: 'Um dos maiores global players de native ads — ~R$100M investidos em ads em 2024.
 
-  one_liner: |
-    Um dos maiores global players de native ads — ~R$100M investidos em ads em 2024.
     90-95% da receita em USD (Chase Bank). Pivotando de afiliacao nutraceuticos para
+
     marca propria de telemedicina nos EUA (referencia Hims & Hers IPO). Quer construir
-    com IA desde o dia zero — substituir 15-20 contratacoes por AIOX como 'CTO virtual'.
 
-  archetype: "The Strategic Pivot / The Pragmatist"
-  # Daniel e analitico, direto, toma decisoes baseadas em dados e visao de longo prazo.
-  # 'Quando voce elimina o fator grana por necessidade, comeca a enxergar por outra visao.'
-  # 'Nao faz sentido sair contratando loucamente.'
-  # Nao tem ego sobre modelo atual — reconhece que afiliacao nao e sustentavel.
+    com IA desde o dia zero — substituir 15-20 contratacoes por AIOX como ''CTO virtual''.
 
+    '
+  archetype: The Strategic Pivot / The Pragmatist
   psychological_profile:
-    mbti: FILL_THIS # A PREENCHER NA IMERSAO
-    enneagram: FILL_THIS # A PREENCHER NA IMERSAO
+    mbti: ENTJ
+    enneagram: FILL_THIS
     dominant_traits:
-      - "Analitico e pragmatico (elimina emocao da decisao)"
-      - "Visao de longo prazo (pensa em equity vendavel em 4-5 anos)"
-      - "Sem ego sobre modelo atual (reconhece que afiliacao nao e sustentavel)"
+    - Analitico e pragmatico (elimina emocao da decisao)
+    - Visao de longo prazo (pensa em equity vendavel em 4-5 anos)
+    - Sem ego sobre modelo atual (reconhece que afiliacao nao e sustentavel)
     active_modes:
-      primary: "Strategic Pivot — redireciona operacao inteira baseado em dados"
-      secondary: "Pragmatist — 'nao faz sentido sair contratando loucamente'"
-      shadow: "Risco de paralise pre-pivot — muita analise antes de executar"
+      primary: Strategic Pivot — redireciona operacao inteira baseado em dados
+      secondary: Pragmatist — 'nao faz sentido sair contratando loucamente'
+      shadow: Risco de paralise pre-pivot — muita analise antes de executar
+  disambiguation: 'NOTA: Existe outro Daniel Tenorio (PhD cientista na UNIVASF, pesquisador).
 
-  disambiguation: |
-    NOTA: Existe outro Daniel Tenorio (PhD cientista na UNIVASF, pesquisador).
     NAO e a mesma pessoa. Nosso Daniel e o affiliate marketer / empresario digital.
+
     LinkedIn: "Daniel Tenorio. Amazon FIAP. Sao Paulo. 8 mil seguidores + de 500 conexoes"
+
     Instagram: @eudanieltenorio (conteudo de day trade)
 
-# ============================================================================
-# SECTION 2: ORIGIN STORY
-# ============================================================================
-
+    '
+  city: Maceió
+  name: Daniel Holanda de Melo Tenório
+  role: Dono / Empresario
+  education: Superior Incompleto
+  superpower: Liderança, Visão, Analítico
 origin_story:
   act_1_before:
-    title: "O Operador Brasil"
-    timeline: "2019-2022"
-    situation: |
-      Entrou no mercado digital desde Funileiros (2019, curso do Alan Nicolas).
+    title: O Operador Brasil
+    timeline: 2019-2022
+    situation: 'Entrou no mercado digital desde Funileiros (2019, curso do Alan Nicolas).
+
       Depois Comunidade Lendaria (2-3 anos). Construiu time de 30-40 pessoas
+
       no Brasil focado em marketing digital.
-    challenge: "Operacao no Brasil ficou menos atrativa comparada ao mercado americano. Precisava escalar mas o teto no Brasil era baixo."
-    emotional_state: "Empreendedor experiente buscando proximo nivel — insatisfeito com o teto brasileiro"
 
+      '
+    challenge: Operacao no Brasil ficou menos atrativa comparada ao mercado americano. Precisava escalar mas o teto no Brasil
+      era baixo.
+    emotional_state: Empreendedor experiente buscando proximo nivel — insatisfeito com o teto brasileiro
   act_2_turning_point:
-    title: "O Pivo para os EUA"
-    timeline: "2023-2024"
-    insight: |
-      Conheceu mercado americano e testes provaram que nao fazia sentido manter
+    title: O Pivo para os EUA
+    timeline: 2023-2024
+    insight: 'Conheceu mercado americano e testes provaram que nao fazia sentido manter
+
       operacao Brasil. Enxugou de 30-40 para time menor (6-15 remotos em Maceio,
-      Salvador, SP, Fortaleza). Pivotou para native ads nos EUA com nutraceuticos.
-      Investiu ~R$100M em native ads em 2024. Tornou-se um dos maiores global players.
-    action: |
-      Enxugou operacao Brasil drasticamente. Focou em native ads nos EUA.
-      90-95% da receita em USD (Chase Bank). Mas percebeu: 'Se desligo os anuncios,
-      nao tenho nada.' Sem equity, sem marca, sem ativo vendavel.
-    result: "Um dos maiores global players de native ads — mas sem ativo de longo prazo. 90-95% do caixa em USD (Chase Bank)."
 
+      Salvador, SP, Fortaleza). Pivotou para native ads nos EUA com nutraceuticos, como afiliado, focando exclusivamente no
+      tráfego.
+
+      Investiu ~R$100M em native ads em 2025. Tornou-se um dos maiores global players nessas redes.
+
+      '
+    action: 'Enxugou operacao Brasil drasticamente. Focou em native ads nos EUA.
+
+      90-95% da receita em USD (Chase Bank). Mas percebeu: ''Se desligo os anuncios,
+
+      nao tenho nada.'' Sem equity, sem marca, sem ativo vendavel.
+
+      '
+    result: Um dos maiores global players de native ads — mas sem ativo de longo prazo. 90-95% do caixa em USD (Chase Bank).
   act_3_breakthrough:
-    title: "A Visao Telehealth"
-    timeline: "2025"
-    breakthrough: |
-      Pesquisando fora do Brasil, mercado de telemedicina 'brilhou os olhos'.
+    title: A Visao Telehealth
+    timeline: '2025'
+    breakthrough: 'Pesquisando fora do Brasil, mercado de telemedicina ''brilhou os olhos''.
+
       Hims & Hers listada em bolsa (IPO). Ozempic/Mounjaro em explosao.
+
       Percebeu: pode construir algo com equity vendavel em 4-5 anos.
+
       Decidiu pivotar: bater meta na afiliacao (~40 dias), depois desligar tudo.
+
       Registrando propriedade intelectual do projeto de telemedicina.
-    proof: |
-      ~R$100M investidos em ads em 2024. Um dos maiores global players.
+
+      '
+    proof: '~R$100M investidos em ads em 2024. Um dos maiores global players.
+
       Propriedade intelectual sendo registrada. Visao clara de exit em 4-5 anos.
-    transformation: "De operador de trafego (sem ativo) para builder de marca com equity (ativo vendavel)"
 
+      '
+    transformation: De operador de trafego (sem ativo) para builder de marca com equity (ativo vendavel)
   act_4_present:
-    title: "CTO Virtual com AIOX"
-    timeline: "2026"
-    current_role: "Fundador / CEO — pivotando para telemedicina USA"
-    legacy_building: |
-      Construir marca propria de telemedicina com IA desde o inicio. Plataforma propria.
-      Equity real. Visao de vender em 4-5 anos. Usar AIOX como 'CTO virtual' para
+    title: CTO Virtual com AIOX
+    timeline: '2026'
+    current_role: Fundador / CEO — pivotando para telemedicina USA
+    legacy_building: 'Construir marca propria de telemedicina com IA desde o inicio. Plataforma propria.
+
+      Equity real. Visao de vender em 4-5 anos. Usar AIOX como ''CTO virtual'' para
+
       evitar contratar 15-20 pessoas. Time de 6-15 remotos. ~40 dias para bater meta
+
       e desligar operacao de afiliacao.
-    key_decision: "Quer substituir 15-20 contratacoes com 'CTO virtual' (AIOX)"
 
-# ============================================================================
-# SECTION 3: PROFESSIONAL BACKGROUND
-# ============================================================================
-
+      '
+    key_decision: Quer substituir 15-20 contratacoes com 'CTO virtual' (AIOX)
 professional_background:
   years_of_experience:
     total_years: 7
     in_digital_marketing: 7
     in_native_ads: 3
     in_us_market: 3
-
   expertise_areas:
-    area_1: "Native ads — um dos maiores global players (~R$100M investidos em 2024)"
-    area_2: "Compra de midia digital em escala global"
-    area_3: "Operacao de afiliacao nutraceuticos nos EUA"
-    area_4: "Mercado americano B2C (health + supplements)"
-    area_5: "Gestao de time remoto distribuido (6-15 pessoas, 4 cidades)"
-    area_6: "Copy e criacao de paginas de venda"
+    area_1: Native ads — um dos maiores global players (~R$100M investidos em 2024)
+    area_2: Compra de midia digital em escala global
+    area_3: Operacao de afiliacao nutraceuticos nos EUA
+    area_4: Mercado americano B2C (health + supplements)
+    area_5: Gestao de time remoto distribuido (6-15 pessoas, 4 cidades)
+    area_6: Copy e criacao de paginas de venda
+  deepest_expertise: 'Compra de midia e aquisicao de clientes via native ads em escala global.
 
-  deepest_expertise: |
-    Compra de midia e aquisicao de clientes via native ads em escala global.
     ~R$100M investidos em 2024. Capacidade de operar em dolares com 90-95%
+
     da receita em USD. Entende o mercado americano de nutraceuticos de dentro.
 
+    '
   market_experience:
-    - "Funileiros (2019) — Alan Nicolas"
-    - "Comunidade Lendaria (2-3 anos)"
-    - "Operacao Brasil com 30-40 pessoas"
-    - "Pivo para EUA — native ads, nutraceuticos"
-    - "Eventos internacionais sobre telemedicina"
-
+  - Funileiros (2019) — Alan Nicolas
+  - Comunidade Lendaria (2-3 anos)
+  - Operacao Brasil com 30-40 pessoas
+  - Pivo para EUA — native ads, nutraceuticos
+  - Eventos internacionais sobre telemedicina
   team:
-    current_size: "6-15 pessoas (remoto)"
-    previous_size: "30-40 pessoas"
-    locations: ["Maceio", "Salvador", "Sao Paulo", "Fortaleza"]
-    model: "100% remoto"
-
+    current_size: 6-15 pessoas (remoto)
+    previous_size: 30-40 pessoas
+    locations:
+    - Maceio
+    - Salvador
+    - Sao Paulo
+    - Fortaleza
+    model: 100% remoto
   financial_position:
-    ads_invested_2024: "~R$100M em native ads"
-    cash_position: "90-95% em USD"
-    banking: "Chase Bank (USA)"
-    pivot_reference: "Hims & Hers (fez IPO) — modelo para telehealth"
-    revenue: FILL_THIS # A PREENCHER NA IMERSAO
-
-# ============================================================================
-# SECTION 4: CREDIBILITY PROOF POINTS
-# ============================================================================
-
+    ads_invested_2024: ~R$100M em native ads
+    cash_position: 90-95% em USD
+    banking: Chase Bank (USA)
+    pivot_reference: Hims & Hers (fez IPO) — modelo para telehealth
+    revenue: FILL_THIS
 credibility_foundation:
   proof_1:
-    category: "VOLUME PROOF"
-    claim: "~R$100M investidos em native ads em 2024"
+    category: VOLUME PROOF
+    claim: ~R$100M investidos em native ads em 2024
     evidence:
-      - "Um dos maiores global players de native ads"
-      - "Operacao focada em mercado americano"
-      - "Nutraceuticos via native ads em escala"
-    quantifiable: "~R$100M em ads, global player"
-
+    - Um dos maiores global players de native ads
+    - Operacao focada em mercado americano
+    - Nutraceuticos via native ads em escala
+    quantifiable: ~R$100M em ads, global player
   proof_2:
-    category: "FINANCIAL PROOF"
-    claim: "90-95% da receita em USD (Chase Bank)"
+    category: FINANCIAL PROOF
+    claim: 90-95% da receita em USD (Chase Bank)
     evidence:
-      - "Operacao dolarizada"
-      - "Chase Bank como banco principal"
-      - "Mercado americano B2C"
-    quantifiable: "90-95% USD, Chase Bank"
-
+    - Operacao dolarizada
+    - Chase Bank como banco principal
+    - Mercado americano B2C
+    quantifiable: 90-95% USD, Chase Bank
   proof_3:
-    category: "PIVOT PROOF"
-    claim: "Pivotando para telemedicina USA com referencia Hims & Hers (IPO)"
+    category: PIVOT PROOF
+    claim: Pivotando para telemedicina USA com referencia Hims & Hers (IPO)
     evidence:
-      - "Hims & Hers como modelo de referencia (fez IPO)"
-      - "Ozempic/Mounjaro em explosao de mercado"
-      - "Propriedade intelectual sendo registrada"
-      - "Visao de exit em 4-5 anos"
-    quantifiable: "IP em registro, exit 4-5 anos, referencia Hims & Hers IPO"
-
+    - Hims & Hers como modelo de referencia (fez IPO)
+    - Ozempic/Mounjaro em explosao de mercado
+    - Propriedade intelectual sendo registrada
+    - Visao de exit em 4-5 anos
+    quantifiable: IP em registro, exit 4-5 anos, referencia Hims & Hers IPO
   proof_4:
-    category: "EXECUTION PROOF"
-    claim: "Enxugou operacao de 30-40 para 6-15 pessoas sem perder performance"
+    category: EXECUTION PROOF
+    claim: Enxugou operacao de 30-40 para 6-15 pessoas sem perder performance
     evidence:
-      - "Time anterior: 30-40 pessoas no Brasil"
-      - "Time atual: 6-15 pessoas remotas em 4 cidades"
-      - "Performance mantida — volume de ads nao caiu"
-    quantifiable: "30-40 -> 6-15 pessoas, performance mantida"
-
+    - 'Time anterior: 30-40 pessoas no Brasil'
+    - 'Time atual: 6-15 pessoas remotas em 4 cidades'
+    - Performance mantida — volume de ads nao caiu
+    quantifiable: 30-40 -> 6-15 pessoas, performance mantida
   proof_5:
-    category: "AI READINESS PROOF"
-    claim: "Setup tecnico completo para operacao com IA"
+    category: AI READINESS PROOF
+    claim: Setup tecnico completo para operacao com IA
     evidence:
-      - "Claude Code instalado, plano pago"
-      - "VPS Azure configurada (migrada de Hetzner)"
-      - "OpenRouter configurado"
-      - "Tailscale configurado"
-      - "OpenClaw configurado"
-    quantifiable: "5 ferramentas configuradas na instalacao de 108 mins"
-
+    - Claude Code instalado, plano pago
+    - VPS Azure configurada (migrada de Hetzner)
+    - OpenRouter configurado
+    - Tailscale configurado
+    - OpenClaw configurado
+    quantifiable: 5 ferramentas configuradas na instalacao de 108 mins
   proof_6:
-    category: "NETWORK PROOF"
-    claim: "Historico no ecossistema AIOX desde o inicio"
+    category: NETWORK PROOF
+    claim: Historico no ecossistema AIOX desde o inicio
     evidence:
-      - "Funileiros (2019) — aluno original do Alan Nicolas"
-      - "Comunidade Lendaria (2-3 anos)"
-      - "Investiu na imersao AIOX"
-    quantifiable: "7 anos no ecossistema, desde Funileiros 2019"
-
-# ============================================================================
-# SECTION 5: FOUNDER PHILOSOPHY & WORLDVIEW
-# ============================================================================
-
+    - Funileiros (2019) — aluno original do Alan Nicolas
+    - Comunidade Lendaria (2-3 anos)
+    - Investiu na imersao AIOX
+    quantifiable: 7 anos no ecossistema, desde Funileiros 2019
 philosophy:
   core_beliefs:
-    - belief: "Nos proximos 2-3 anos tudo vai ser completamente diferente em execucao de processos"
-      why_believes_this: "Viu live do AIOX e percebeu que tudo que faz e replicavel por IA"
-      how_it_shapes_business: "Decidiu iniciar novo negocio ja com IA, em vez de contratar e depois substituir"
+  - belief: Nos proximos 2-3 anos tudo vai ser completamente diferente em execucao de processos
+    why_believes_this: Viu live do AIOX e percebeu que tudo que faz e replicavel por IA
+    how_it_shapes_business: Decidiu iniciar novo negocio ja com IA, em vez de contratar e depois substituir
+  - belief: Nao faz sentido sair contratando loucamente se daqui 2 anos tudo muda
+    why_believes_this: Experiencia de ter enxugado de 30-40 para time menor — ja passou por isso
+    how_it_shapes_business: Busca operacao enxuta com IA desde o dia zero
+  - belief: Se desligo os anuncios, nao tenho nada — preciso construir equity
+    why_believes_this: ~R$100M em ads mas zero ativo vendavel. Afiliacao nao constroi patrimonio.
+    how_it_shapes_business: Pivot para marca propria com propriedade intelectual e visao de exit
+  worldview: 'Pragmatico e visionario ao mesmo tempo. Elimina emocao da decisao (''quando
 
-    - belief: "Nao faz sentido sair contratando loucamente se daqui 2 anos tudo muda"
-      why_believes_this: "Experiencia de ter enxugado de 30-40 para time menor — ja passou por isso"
-      how_it_shapes_business: "Busca operacao enxuta com IA desde o dia zero"
+    elimina fator grana por necessidade, comeca a enxergar por outra visao'').
 
-    - belief: "Se desligo os anuncios, nao tenho nada — preciso construir equity"
-      why_believes_this: "~R$100M em ads mas zero ativo vendavel. Afiliacao nao constroi patrimonio."
-      how_it_shapes_business: "Pivot para marca propria com propriedade intelectual e visao de exit"
-
-  worldview: |
-    Pragmatico e visionario ao mesmo tempo. Elimina emocao da decisao ('quando
-    elimina fator grana por necessidade, comeca a enxergar por outra visao').
     Pensa em equity de longo prazo (4-5 anos). Nao tem ego sobre modelo atual —
-    reconhece que afiliacao nao e sustentavel. Busca construir algo vendavel.
-    O 'CTO virtual' (AIOX) substitui 15-20 contratacoes.
 
-  contrarian_view: |
-    Enquanto outros afiliados dobram a aposta em volume de trafego e escala de ads,
+    reconhece que afiliacao nao e sustentavel. Busca construir algo vendavel.
+
+    O ''CTO virtual'' (AIOX) substitui 15-20 contratacoes.
+
+    '
+  contrarian_view: 'Enquanto outros afiliados dobram a aposta em volume de trafego e escala de ads,
+
     Daniel quer SAIR da afiliacao. Reconhece que ~R$100M em ads nao constroem nada
+
     permanente. Prefere construir marca com equity — mesmo que signifique desligar
+
     uma maquina lucrativa.
 
-# ============================================================================
-# SECTION 6: FOUNDER NARRATIVE (FOR MARKETING)
-# ============================================================================
-
+    '
 founder_narrative:
-  headline: |
-    O cara que investiu ~R$100M em native ads em 2024 e percebeu que se desligasse
+  headline: 'O cara que investiu ~R$100M em native ads em 2024 e percebeu que se desligasse
+
     os anuncios, nao teria nada. Agora esta construindo uma marca de telemedicina
+
     nos EUA com IA desde o dia zero — porque contratar 15 pessoas quando
+
     a IA faz o mesmo nao faz sentido.
 
+    '
   narrative_structure:
     hook:
-      opening: |
-        ~R$100M em native ads. Um dos maiores global players. 90-95% da receita
-        em dolar. E a conclusao? 'Se eu desligo os anuncios, nao tenho nada.'
-      emotional_hook: "O que voce faz quando descobre que sua maquina de dinheiro nao constroi patrimonio?"
+      opening: '~R$100M em native ads. Um dos maiores global players. 90-95% da receita
 
+        em dolar. E a conclusao? ''Se eu desligo os anuncios, nao tenho nada.''
+
+        '
+      emotional_hook: O que voce faz quando descobre que sua maquina de dinheiro nao constroi patrimonio?
     problem_they_saw:
-      description: |
-        Afiliacao em escala gera receita mas nao gera equity. Nao tem marca,
+      description: 'Afiliacao em escala gera receita mas nao gera equity. Nao tem marca,
+
         nao tem propriedade intelectual, nao tem ativo vendavel. Contratar
+
         15-20 pessoas para o novo negocio nao faz sentido se em 2-3 anos
+
         tudo muda.
 
+        '
     their_insight:
-      insight: |
-        Telemedicina nos EUA (referencia Hims & Hers IPO) + IA desde o dia zero.
-        Nao contratar para depois substituir — ja comecar com IA. O AIOX como
-        'CTO virtual'. Equity real, propriedade intelectual, visao de exit.
+      insight: 'Telemedicina nos EUA (referencia Hims & Hers IPO) + IA desde o dia zero.
 
+        Nao contratar para depois substituir — ja comecar com IA. O AIOX como
+
+        ''CTO virtual''. Equity real, propriedade intelectual, visao de exit.
+
+        '
     their_action:
-      action: |
-        Decidiu bater meta na afiliacao (~40 dias) e desligar tudo. Registrando
+      action: 'Decidiu bater meta na afiliacao (~40 dias) e desligar tudo. Registrando
+
         propriedade intelectual. Instalou Claude Code + VPS Azure + OpenRouter +
+
         Tailscale + OpenClaw. Investiu na imersao AIOX. Time de 6-15 remotos.
 
+        '
     the_result:
-      result: FILL_THIS # Resultado pos-imersao
-
+      result: FILL_THIS
     the_promise:
-      promise: |
-        Construir marca de telemedicina com equity vendavel em 4-5 anos.
+      promise: 'Construir marca de telemedicina com equity vendavel em 4-5 anos.
+
         IA desde o dia zero. Sem contratar 15-20 pessoas. O futuro nao e
+
         mais trafego — e mais inteligencia.
 
-# ============================================================================
-# SECTION 7: PERSONALITY & COMMUNICATION
-# ============================================================================
-
+        '
 personality:
-  communication_style: |
-    Direto, pragmatico, analitico. Pouca conversa fiada, vai ao ponto. Maduro.
+  communication_style: 'Direto, pragmatico, analitico. Pouca conversa fiada, vai ao ponto. Maduro.
+
     Elimina emocao da decisao. Fala de numeros e estrategia, nao de sentimentos.
+
     Estilo de quem ja viu muito — cetico educado, nao impressionavel.
 
+    '
   tone:
-    primary: "Analitico e estrategico — pensa em dados e longo prazo"
-    secondary: "Pragmatico maduro — sem ego, sem apego ao modelo atual"
-    avoid: "Emocional, hypado, impulsivo, superficial"
-
+    primary: Analitico e estrategico — pensa em dados e longo prazo
+    secondary: Pragmatico maduro — sem ego, sem apego ao modelo atual
+    avoid: Emocional, hypado, impulsivo, superficial
   signature_phrases:
-    - "Se eu desligo os anuncios, nao tenho nada"
-    - "Nao faz sentido sair contratando loucamente"
-    - "Parece que a gente parou no tempo"
-    - "Pouca coisa brilha meus olhos, mas isso chamou atencao"
-    - "Quando voce elimina o fator grana, comeca a enxergar por outra visao"
-    - "Todos os nossos processos sao 100% replicaveis"
-    - "Sera que faz sentido eu sair contratando loucamente?"
-
+  - Se eu desligo os anuncios, nao tenho nada
+  - Nao faz sentido sair contratando loucamente
+  - Parece que a gente parou no tempo
+  - Pouca coisa brilha meus olhos, mas isso chamou atencao
+  - Quando voce elimina o fator grana, comeca a enxergar por outra visao
+  - Todos os nossos processos sao 100% replicaveis
+  - Sera que faz sentido eu sair contratando loucamente?
   personality_traits:
-    - "Analitico (dados antes de emocao)"
-    - "Pragmatico (sem ego sobre modelo atual)"
-    - "Visionario de longo prazo (equity, exit, IP)"
-    - "Maduro (7 anos de mercado, ja enxugou operacao)"
-    - "Cetico educado (precisa ver evidencia, mas quando ve, age)"
-
-# ============================================================================
-# SECTION 8: PERSONAL & OPERATIONAL
-# ============================================================================
-
+  - Analitico (dados antes de emocao)
+  - Pragmatico (sem ego sobre modelo atual)
+  - Visionario de longo prazo (equity, exit, IP)
+  - Maduro (7 anos de mercado, ja enxugou operacao)
+  - Cetico educado (precisa ver evidencia, mas quando ve, age)
 personal_details:
-  location: "Maceio, AL"
-  instagram: "@eudanieltenorio (conteudo de day trade)"
-  linkedin: "Daniel Tenorio. Amazon FIAP. Sao Paulo. 8 mil seguidores + de 500 conexoes"
+  location: Maceio, AL
+  instagram: '@eudanieltenorio (conteudo de day trade)'
+  linkedin: Daniel Tenorio. Amazon FIAP. Sao Paulo. 8 mil seguidores + de 500 conexoes
+  disambiguation: 'Existe outro Daniel Tenorio (PhD cientista na UNIVASF, pesquisador).
 
-  disambiguation: |
-    Existe outro Daniel Tenorio (PhD cientista na UNIVASF, pesquisador).
     NAO e a mesma pessoa. Nosso Daniel e o affiliate marketer / empresario digital
+
     baseado em Maceio, AL.
 
+    '
 founder_pains:
-  personal_difficulty: "Parece que a gente parou no tempo, parece que a gente ta na pre-historia"
-  key_dependency: "Visao estrategica e decisao de pivo — tudo depende dele"
-  energy_drain: "Saber que o modelo atual nao e sustentavel a longo prazo"
-
+  personal_difficulty: Parece que a gente parou no tempo, parece que a gente ta na pre-historia
+  key_dependency: Visao estrategica e decisao de pivo — tudo depende dele
+  energy_drain: Saber que o modelo atual nao e sustentavel a longo prazo
 motivation:
-  why_participating: "Acredita que e possivel rodar a operacao praticamente inteira com AIOX"
-  expected_result: |
-    1. Sair com plano de implementacao
-    2. Entender como funciona a ferramenta
-    3. Ter apoio para implementar no novo negocio (telemedicina)
-  six_month_goal: "Pivotar de afiliacao para telemedicina com IA desde o inicio — sem contratar 15-20 pessoas"
-  success_definition: "Pivotar sem contratar 15-20 pessoas — fazer com IA"
+  why_participating: Acredita que e possivel rodar a operacao praticamente inteira com AIOX
+  expected_result: '1. Sair com plano de implementacao
 
+    2. Entender como funciona a ferramenta
+
+    3. Ter apoio para implementar no novo negocio (telemedicina)
+
+    '
+  six_month_goal: Pivotar de afiliacao para telemedicina com IA desde o inicio — sem contratar 15-20 pessoas
+  success_definition: Pivotar sem contratar 15-20 pessoas — fazer com IA
 second_chair:
   bringing_to_immersion: false
-  reason: "Opera sozinho no nivel estrategico — time e de execucao"
-
+  reason: Opera sozinho no nivel estrategico — time e de execucao
 tech_readiness:
-  claude_code: "Instalado, plano pago, conectado"
-  ai_usage: "Parcial — entende que processos sao replicaveis mas nao implementou de forma estruturada"
-  tech_level: "Leigo em programacao — 'eu tambem sou leigo'"
-  vps: "Azure (migrada de Hetzner por problemas na instalacao)"
-  openrouter: "Configurado"
-  tailscale: "Configurado"
-  openclaw: "Configurado"
-  installation_time: "108 minutos"
-
-# ============================================================================
-# SECTION 9: REFERENCES
-# ============================================================================
-
+  claude_code: Instalado, plano pago, conectado
+  ai_usage: Parcial — entende que processos sao replicaveis mas nao implementou de forma estruturada
+  tech_level: Leigo em programacao — 'eu tambem sou leigo'
+  vps: Azure (migrada de Hetzner por problemas na instalacao)
+  openrouter: Configurado
+  tailscale: Configurado
+  openclaw: Configurado
+  installation_time: 108 minutos
 references:
-  company_file: "company-profile.yaml"
-  credentials_file: "credentials.yaml"
+  company_file: company-profile.yaml
+  credentials_file: credentials.yaml
   external_sources:
-    - "LinkedIn: Daniel Tenorio, Amazon FIAP, 8K seguidores"
-    - "Instagram: @eudanieltenorio"
-    - "Call de vendas (161 linhas transcricao)"
-    - "Instalacao (108 mins sessao gravada)"
-    - "Funileiros (2019) — conexao historica com Alan Nicolas"
-
-# ============================================================================
-# COMPLETENESS
-# ============================================================================
-
+  - 'LinkedIn: Daniel Tenorio, Amazon FIAP, 8K seguidores'
+  - 'Instagram: @eudanieltenorio'
+  - Call de vendas (161 linhas transcricao)
+  - Instalacao (108 mins sessao gravada)
+  - Funileiros (2019) — conexao historica com Alan Nicolas
 completion_checklist:
-  - "[x] Founder name, background, and location documented"
-  - "[x] Origin story (4 acts with titles) compelling and complete"
-  - "[x] Professional background with financials documented"
-  - "[x] Expertise areas clear and specific (6 areas)"
-  - "[x] Core beliefs documented with 'why' (3 beliefs)"
-  - "[x] Credibility proof points with evidence (6 proofs)"
-  - "[x] Founder narrative compelling (for marketing)"
-  - "[x] Personality and communication style defined"
-  - "[x] Signature phrases extracted (7)"
-  - "[x] Tech readiness documented (5 tools)"
-  - "[x] Disambiguation documented (vs PhD scientist)"
-  - "[x] Financial position (90-95% USD, Chase Bank)"
-  - "[x] Pivot reference (Hims & Hers, telehealth)"
-  - "[x] CTO virtual concept documented"
-  - "[x] Contrarian view articulated"
-  - "[x] Team structure (6-15 remote, 4 cities)"
-  - "[x] References updated"
-  - "[ ] Age — REQUIRES FOUNDER INPUT"
-  - "[ ] Origin city — REQUIRES FOUNDER INPUT"
-  - "[ ] MBTI/Enneagram — REQUIRES FOUNDER INPUT"
-  - "[ ] Revenue numbers — REQUIRES FOUNDER INPUT"
-
+- '[x] Founder name, background, and location documented'
+- '[x] Origin story (4 acts with titles) compelling and complete'
+- '[x] Professional background with financials documented'
+- '[x] Expertise areas clear and specific (6 areas)'
+- '[x] Core beliefs documented with ''why'' (3 beliefs)'
+- '[x] Credibility proof points with evidence (6 proofs)'
+- '[x] Founder narrative compelling (for marketing)'
+- '[x] Personality and communication style defined'
+- '[x] Signature phrases extracted (7)'
+- '[x] Tech readiness documented (5 tools)'
+- '[x] Disambiguation documented (vs PhD scientist)'
+- '[x] Financial position (90-95% USD, Chase Bank)'
+- '[x] Pivot reference (Hims & Hers, telehealth)'
+- '[x] CTO virtual concept documented'
+- '[x] Contrarian view articulated'
+- '[x] Team structure (6-15 remote, 4 cities)'
+- '[x] References updated'
+- '[ ] Age — REQUIRES FOUNDER INPUT'
+- '[ ] Origin city — REQUIRES FOUNDER INPUT'
+- '[ ] MBTI/Enneagram — REQUIRES FOUNDER INPUT'
+- '[ ] Revenue numbers — REQUIRES FOUNDER INPUT'
 completeness:
   percentage: 85
   gaps:
-    - "Age — requires founder input"
-    - "Origin city/state — requires founder input"
-    - "MBTI/Enneagram psychological profile — requires assessment"
-    - "Revenue/profit numbers — only ad spend disclosed (~R$100M)"
-    - "Company legal entities — not disclosed"
+  - Age — requires founder input
+  - Origin city/state — requires founder input
+  - MBTI/Enneagram psychological profile — requires assessment
+  - Revenue/profit numbers — only ad spend disclosed (~R$100M)
+  - Company legal entities — not disclosed

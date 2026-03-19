@@ -1,46 +1,51 @@
-# SOURCE REGISTRY — Daniel Tenorio
-# Documents where workspace data was extracted from
 metadata:
-  business_slug: "daniel_tenorio"
-  generated_at: "2026-03-14"
-  generated_by: "ETL-Deep-Pass-v1"
-
+  business_slug: daniel_tenorio
+  generated_at: '2026-03-14'
+  generated_by: ETL-Deep-Pass-v1
 sources:
-  - source: "perfil"
-    path: "apps/aiox-imersao/recursos/perfis/daniel-tenorio.md"
-    lines: 86
-    status: "EXTRACTED"
-    key_data: "Informacoes basicas, modelo de negocio, dores, objetivos, momento"
+- path: apps/aiox-imersao/recursos/perfis/daniel-tenorio.md
+  lines: 86
+  source: perfil
+  status: EXTRACTED
+  key_data: Informacoes basicas, modelo de negocio, dores, objetivos, momento
+- path: apps/aiox-imersao/recursos/formulario/Daniel Tenorio/formulario.md
+  lines: 18
+  source: formulario
+  status: EXTRACTED
+  key_data: Contato, categoria, faturamento, colaboradores, modelo de negocio
+- path: apps/aiox-imersao/recursos/Calls vendas/Daniel Tenorio/transcricao.md
+  lines: 161
+  source: call_vendas
+  status: EXTRACTED
+  key_data: 'Background completo, pivo de afiliacao para telemedicina, visao de equity,
 
-  - source: "formulario"
-    path: "apps/aiox-imersao/recursos/formulario/Daniel Tenorio/formulario.md"
-    lines: 18
-    status: "EXTRACTED"
-    key_data: "Contato, categoria, faturamento, colaboradores, modelo de negocio"
+    ~R$100M em ads, Hims & Hers como referencia, Comunidade Lendaria,
 
-  - source: "call_vendas"
-    path: "apps/aiox-imersao/recursos/Calls vendas/Daniel Tenorio/transcricao.md"
-    lines: 161
-    status: "EXTRACTED"
-    key_data: |
-      Background completo, pivo de afiliacao para telemedicina, visao de equity,
-      ~R$100M em ads, Hims & Hers como referencia, Comunidade Lendaria,
-      Funileiros 2019, time remoto, metas, pagamento R$100K wire transfer
+    Funileiros 2019, time remoto, metas, pagamento R$100K wire transfer
 
-  - source: "instalacao"
-    path: "apps/aiox-imersao/recursos/Instalacao/Daniel Tenorio/instalacao.md"
-    lines: 600
-    status: "EXTRACTED"
-    key_data: |
-      Tech setup: VPS (Azure), OpenRouter, Tailscale, OpenClaw.
-      Cloud Code ja instalado. Leigo em programacao.
-      Confirmou: operacao de telemedicina, time de aquisicao,
-      integracao com rede de medicos e farmacias, plataforma propria.
+    '
+- path: apps/aiox-imersao/recursos/Instalacao/Daniel Tenorio/instalacao.md
+  lines: 600
+  source: instalacao
+  status: EXTRACTED
+  key_data: 'Tech setup: VPS (Azure), OpenRouter, Tailscale, OpenClaw.
 
+    Cloud Code ja instalado. Leigo em programacao.
+
+    Confirmou: operacao de telemedicina, time de aquisicao,
+
+    integracao com rede de medicos e farmacias, plataforma propria.
+
+    '
 web_sources:
-  note: |
-    Layer 2 (web scraping) NAO EXECUTADA:
+  note: 'Layer 2 (web scraping) NAO EXECUTADA:
+
     - Daniel nao tem site (marca em construcao)
+
     - Daniel nao tem Instagram
+
     - Opera nos bastidores como afiliado
+
     Nao ha URL para scrape.
+
+    '
