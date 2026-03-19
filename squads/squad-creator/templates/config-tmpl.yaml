@@ -26,7 +26,7 @@ sections:
       - Entry agent (orchestrator id, e.g., 'legal-chief')
       - Slash prefix (camelCase for commands, e.g., 'legalAssistant')
       - Workspace integration level (`none|read_only|controlled_runtime_consumer|workspace_first`)
-      - If `controlled_runtime_consumer` or `workspace_first`, only use these levels when `squads/c-level/` exists and document COO/c-level handoff instead of direct workspace mutation during squad creation
+      - If `controlled_runtime_consumer` or `workspace_first`, only use these levels when `squads/aiox-workspace/` exists and document COO/aiox-workspace handoff instead of direct workspace mutation during squad creation
 
       Output file location: `squads/{{squad_name}}/config.yaml`
 
@@ -71,13 +71,13 @@ sections:
           slashPrefix: legalAssistant
         workspace_integration:
           level: read_only
-          rationale: "Reads legal context from workspace for alignment; write integration is handed off to COO/c-level"
+          rationale: "Reads legal context from workspace for alignment; write integration is handed off to COO/aiox-workspace"
           read_paths:
             - workspace/businesses/{brand}/company/
             - workspace/businesses/{brand}/operations/
           write_paths: []
           template_namespace: legal
-          owner: c-level/coo
+          owner: aiox-workspace
           execution_mode: handoff_only
 
   - id: pattern-library

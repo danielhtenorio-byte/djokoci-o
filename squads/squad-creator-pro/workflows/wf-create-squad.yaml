@@ -472,7 +472,7 @@ inputs:
         - controlled_runtime_consumer
         - workspace_first
       default: read_only
-      description: Override workspace integration level for generated squad (advanced levels require squads/c-level present)
+      description: Override workspace integration level for generated squad (advanced levels require squads/aiox-workspace present)
 preconditions:
   system:
     - squad-chief agent is active

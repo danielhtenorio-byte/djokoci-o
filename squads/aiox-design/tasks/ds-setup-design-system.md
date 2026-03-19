@@ -12,6 +12,8 @@
 
 Initialize design system structure for greenfield or brownfield projects. Loads tokens from Brad's .state.yaml or prompts for manual setup. Creates directory structure, validates tokens, prepares for component generation. **v4.0: Supports agentic-ready setup (machine-readable infrastructure for AI consumption) and W3C DTCG v1.0 token format by default.**
 
+If the target is specifically `apps/aiox-design-starter` or a standalone copy exported from it, do **not** use this task as the primary entrypoint. Use `ds-bootstrap-starter` first, because the starter already has an opinionated runtime, contract layout, variant system, and export flow.
+
 ## Output Schema
 - **produces:** `outputs/design-system/{project}/setup/`
 - **format:** Directory structure with token config, framework scaffolding, and .state.yaml

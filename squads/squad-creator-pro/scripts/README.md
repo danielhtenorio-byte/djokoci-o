@@ -81,7 +81,7 @@ node wave-loop.cjs <slug> --dry-run
 
 Wave loop operator doc:
 
-- [WAVE-LOOP.md](/Users/alan/Code/aiox-stage/squads/squad-creator-pro/scripts/WAVE-LOOP.md)
+- [WAVE-LOOP.md](./WAVE-LOOP.md)
 
 ---
 

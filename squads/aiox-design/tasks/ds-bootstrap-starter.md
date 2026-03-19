@@ -1,123 +1,227 @@
-# Bootstrap Design Starter
+# Bootstrap AIOX Design Starter
 
 > Task ID: ds-bootstrap-starter
 > Agent: Design Chief (Orchestrator)
-> Version: 1.0.0
-> **Execution Type:** `Automated`
-> **Human Checkpoint:** Verify the starter runs with `npm run doctor` before delivery
-> **Dependencies:** depends_on: `[]` · enables: `[ds-build-component]` · workflow: `standalone`
+> Version: 2.0.0
+> **Execution Type:** `Hybrid`
+> **Human Checkpoint:** Confirm whether the request is only technical boilerplate configuration or also requires brand strategy/logo creation
+> **Dependencies:** depends_on: `[]` · enables: `[ds-build-component, ds-theme-multi-brand, ds-integrate-workspace]` · workflow: `starter-runtime`
 
 ## Description
 
-Bootstrap the standalone `aiox-design-starter` repo for a new client or environment. Clones the repo, runs setup, optionally configures a variant, and validates everything works. The starter is a self-contained Next.js 16 brandbook/design-system with 60+ components, Tailwind CSS v4, and white-label variant support.
+Bootstrap, harden, or export the real `apps/aiox-design-starter` runtime.
+
+This task is specifically for the current starter architecture that lives inside this monorepo. It covers:
+
+- local-first brandbook/design-system runtime setup
+- starter contracts in `starter/`
+- variants and presets
+- token sync and runtime generated files
+- standalone export to another repository
+
+This task does **not** own brand strategy, naming, logo creation, or positioning. If the user needs to invent or redefine the brand itself, hand off to `brand` and return here after the identity inputs exist.
+
+## Canonical Context
+
+Before executing, read:
+
+- `apps/aiox-design-starter/README.md`
+- `apps/aiox-design-starter/package.json`
+- `apps/aiox-design-starter/starter/site.config.yaml`
+- `apps/aiox-design-starter/starter/design-system.config.yaml`
+
+Treat those files as the canonical contract of the current starter.
 
 ## Output Schema
-- **produces:** Functional local instance of `aiox-design-starter`
-- **format:** Running Next.js app with all checks green
-- **consumed_by:** Client/user for brandbook customization
+
+- **produces:** a configured or hardened `aiox-design-starter` source app, or a standalone exported copy
+- **format:** validated Next.js runtime with contracts, generated token bridge, and passing starter quality gates
+- **consumed_by:** maintainers of `apps/aiox-design-starter` or any downstream repository that receives a standalone export
+
+## Supported Modes
+
+### 1. In-repo source mode
+
+Operate directly on:
+
+```bash
+apps/aiox-design-starter
+```
+
+Use this when the user wants to evolve the canonical starter.
+
+### 2. Standalone export mode
+
+Materialize a self-contained copy via:
+
+```bash
+npm --prefix apps/aiox-design-starter run export:standalone -- --target=<path>
+```
+
+Use this when the user wants the starter inside another repository or workspace.
 
 ## Prerequisites
 
-- Node.js >= 18.0.0
-- npm (included with Node.js)
-- Git
-- GitHub access to `oalanicolas/aiox-design-starter` (private repo)
+- Node.js and npm available
+- `apps/aiox-design-starter/` exists
+- If the request includes external target export, the target directory must be writable
+- If branding inputs are missing, existing presets/contracts must still be sufficient for technical bootstrap
 
 ## Workflow
 
-### Step 1: Clone
+### Step 1: Classify scope
+
+Separate the request into one of these buckets:
+
+- **technical starter bootstrap**: in scope here
+- **brandbook/runtime hardening**: in scope here
+- **variant/preset/export**: in scope here
+- **brand strategy/logo/positioning/naming**: out of scope -> handoff to `brand`
+
+### Step 2: Load canonical starter context
+
+Read the root README and package/config files listed above.
+
+Confirm the current runtime assumptions:
+
+- local-first contracts live in `starter/`
+- runtime sources are `starter` or `workspace`
+- variants inherit base and override selectively
+- `variant3` is the local AIOX preset
+- standalone export is first-class
+- editorials required for portability live in `src/vendor/`
+
+### Step 3: Resolve target mode
+
+If the user wants the canonical starter configured, stay in:
 
 ```bash
-git clone https://github.com/oalanicolas/aiox-design-starter.git
-cd aiox-design-starter
+apps/aiox-design-starter
 ```
 
-### Step 2: Setup
+If the user wants another repo bootstrapped, export first:
 
 ```bash
-npm run setup
+npm --prefix apps/aiox-design-starter run export:standalone -- --target=<target>
 ```
 
-This runs `scripts/bootstrap.cjs` which:
-1. Validates Node >= 18
-2. Validates npm is available
-3. Runs `npm install`
-4. Runs token generation (`npm run tokens:sync:write`)
-5. Verifies generated files exist
+### Step 4: Configure contracts
 
-### Step 3: Validate
+Bootstrap or harden the relevant contract layer:
+
+| Concern | Canonical file |
+|--------|-----------------|
+| Branding/chrome/SEO/navigation | `starter/site.config.yaml` |
+| Theme/tokens/apps binding | `starter/design-system.config.yaml` |
+| Brandbook content contract | `starter/content/brandbook.yaml` |
+| Variant override | `starter/variants/<slug>/...` |
+| Active runtime brand preset | generated by `scripts/sync-dtcg-tokens.cjs` |
+
+### Step 5: Sync runtime artifacts
+
+Generate the runtime artifacts before validating:
 
 ```bash
-npm run doctor
+npm --prefix apps/aiox-design-starter run tokens:sync:write
 ```
 
-Expected: 17/17 checks green, "Projeto saudavel!"
+This updates generated files such as the token bridge and active preset module.
 
-### Step 4: Run
+### Step 6: Validate source app
+
+Mandatory checks:
+
+```bash
+npm --prefix apps/aiox-design-starter run lint
+npm --prefix apps/aiox-design-starter run typecheck
+npm --prefix apps/aiox-design-starter run test:tenant-runtime
+```
+
+Stronger matrix validation:
+
+```bash
+node squads/aiox-design/scripts/validate-design-starter-matrix.cjs
+```
+
+### Step 7: Validate target export when applicable
+
+For standalone targets:
+
+1. Confirm exported files exist
+2. Confirm `README.md`, `package.json`, `starter/`, `src/`, `src/vendor/` are present
+3. If dependencies are installed in the target repo, re-run the same starter quality gates there
+
+## Commands That Matter Today
+
+The current starter uses these commands:
 
 ```bash
 npm run dev
+npm run build
+npm run lint
+npm run typecheck
+npm run test:tenant-runtime
+npm run scaffold:variant -- --slug=<slug> --name="<name>" --force
+npm run tokens:sync:write
+npm run export:standalone -- --target=<path>
 ```
 
-Opens http://localhost:3000 with the brandbook.
+Do **not** assume legacy commands such as:
 
-### Step 5 (Optional): Create Variant
+- `npm run setup`
+- `npm run doctor`
 
-To create a white-label variant for a specific client:
-
-```bash
-npm run scaffold:variant -- --slug=client-name --name="Client Name" --force
-STARTER_VARIANT=client-name npm run dev
-```
-
-### Step 6 (Optional): Connect to Workspace
-
-To import data from a business in the aiox-stage monorepo:
-
-```bash
-STARTER_SOURCE=workspace BUSINESS_SLUG=aiox WORKSPACE_ROOT=/path/to/aiox-stage npm run dev
-```
-
-## Available Commands
-
-| Command | Description |
-|---------|-------------|
-| `npm run setup` | Full bootstrap (install + tokens) |
-| `npm run dev` | Development server |
-| `npm run build` | Production build |
-| `npm run doctor` | Health check (17 checks) |
-| `npm run typecheck` | TypeScript validation |
-| `npm run lint` | ESLint check |
-| `npm run scaffold:variant` | Create new white-label variant |
-| `npm run tokens:sync:write` | Regenerate tokens manually |
-
-## Customization Points
-
-| What to change | File |
-|----------------|------|
-| Brand (name, logo, SEO) | `starter/site.config.yaml` |
-| Theme (colors, tokens) | `starter/design-system.config.yaml` |
-| Brandbook content | `starter/content/brandbook.yaml` |
-| Fonts | `starter/site.config.yaml` → `fonts.external_stylesheets` |
-
-## Troubleshooting
-
-| Issue | Fix |
-|-------|-----|
-| `npm install` fails with peer deps | `.npmrc` already has `legacy-peer-deps=true` |
-| Port 3000 in use | Next.js auto-selects next available port |
-| Tokens not generated | Run `npm run tokens:sync:write` |
-| Typecheck errors | Run `npm run doctor` for diagnostic |
+Those are not part of the current starter contract.
 
 ## Architecture Notes
 
-- **Repo:** `https://github.com/oalanicolas/aiox-design-starter`
-- **Stack:** Next.js 16, Tailwind CSS v4, shadcn/ui, Radix UI
-- **Packages:** `brandbook-primitives` and `brandbook-editorial` internalized in `packages/`
-- **Tenant system:** Supports `starter` (local-first, zero config) and `workspace` (monorepo bridge) modes
-- **Generated files:** `*.generated.css` and `*.generated.ts` are gitignored, regenerated by `npm run setup`
+- Stack: Next.js 16, Tailwind CSS v4, shadcn/ui, Radix
+- Source app: `apps/aiox-design-starter`
+- Contracts: `starter/`
+- Runtime: `src/lib/tenant/`
+- Brandbook runtime surfaces: `src/components/brandbook/`
+- Internalized editorial dependencies for portability: `src/vendor/`
+- Local AIOX preset: `starter/variants/variant3/`
+- Standalone export script: `scripts/export-standalone-app.cjs`
 
-## Related Checklists
+## Boundaries
 
-- `squads/aiox-design/checklists/ds-component-quality-checklist.md`
-- `squads/aiox-design/checklists/design-handoff-checklist.md`
+### In Scope
+
+- token/runtime configuration
+- starter contract shaping
+- theming
+- brandbook runtime shell and composition
+- variant inheritance and presets
+- export portability
+
+### Out Of Scope
+
+- new logo creation
+- naming
+- strategic positioning
+- narrative system invention
+
+If those are required, hand off to `brand`, then resume this task after assets and strategy are defined.
+
+## Success Criteria
+
+- [ ] Starter request correctly classified as technical runtime or brand work
+- [ ] Canonical starter context loaded from current root README/config
+- [ ] Contracts updated in the right layer (`starter` base or variant override)
+- [ ] Token bridge regenerated successfully
+- [ ] Starter quality gates pass
+- [ ] Standalone export works when requested
+
+## Failure Handling
+
+- **If request mixes runtime and brand invention:** split the task, hand off brand portion to `brand`
+- **If target repo lacks npm dependencies after export:** report that export succeeded but downstream install/validation is still pending
+- **If generated runtime files drift:** rerun `npm run tokens:sync:write`
+- **If request assumes old starter commands:** correct the request using current command surface
+
+## Related Assets
+
+- `squads/aiox-design/scripts/validate-design-starter-matrix.cjs`
+- `apps/aiox-design-starter/README.md`
+- `apps/aiox-design-starter/starter/variants/variant3/README.md`

@@ -239,7 +239,7 @@ workspace_domain_check:
 - Se `workspace/domains/{domain}/entities.yaml` existe -> incluir entidades como contexto nos agentes criados
 - Se `workspace/businesses/{bu}/products/` tem produtos relevantes -> alinhar use cases com produtos existentes
 - Informacao e **read-only** -- nao modifica workspace, apenas enriquece o contexto da criacao
-- Se o squad novo precisar `controlled_runtime_consumer` ou `workspace_first`, isso so e permitido quando `squads/c-level/` existir e vira handoff formal para `COO` via squad `c-level`
+- Se o squad novo precisar `controlled_runtime_consumer` ou `workspace_first`, isso so e permitido quando `squads/aiox-workspace/` existir e vira handoff formal para `COO` via squad `aiox-workspace`
 
 ### Step 0.2: Check Existing Squads
 
@@ -873,7 +873,7 @@ prepare_coo_handoff:
 
   rule: |
     squad-creator nao executa integracao real com workspace.
-    Ele prepara um handoff para COO/c-level com contrato, paths e acoes pendentes.
+    Ele prepara um handoff para COO/aiox-workspace com contrato, paths e acoes pendentes.
 
   if_c_level_exists:
     handoff_target: "@coo"
@@ -885,7 +885,7 @@ prepare_coo_handoff:
 
   if_c_level_missing:
     action: "VETO"
-    reason: "controlled_runtime_consumer/workspace_first are consulting-only levels and require squad c-level present"
+    reason: "controlled_runtime_consumer/workspace_first are consulting-only levels and require squad aiox-workspace present"
       - read_paths
       - write_paths
       - template_namespace

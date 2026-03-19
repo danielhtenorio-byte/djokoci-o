@@ -88,8 +88,8 @@ These are hard requirements. ANY failure = squad rejected.
 ### 1.1.a Workspace Governance (BLOCKING)
 
 - [ ] If `workspace_integration.level != none`, squad has explicit `workspace/` path references in tasks/workflows/config
-- [ ] If `workspace_integration.level in {controlled_runtime_consumer, workspace_first}`, integration execution is delegated to `COO`/`c-level` and not performed directly by `squad-creator`
-- [ ] If `workspace_integration.level in {controlled_runtime_consumer, workspace_first}`, `squads/c-level/` exists in the repo
+- [ ] If `workspace_integration.level in {controlled_runtime_consumer, workspace_first}`, integration execution is delegated to `COO`/`aiox-workspace` and not performed directly by `squad-creator`
+- [ ] If `workspace_integration.level in {controlled_runtime_consumer, workspace_first}`, `squads/aiox-workspace/` exists in the repo
 - [ ] If `workspace_integration.level == workspace_first`, squad has:
 - [ ] `scripts/bootstrap-*-workspace.sh`
 - [ ] `scripts/validate-*-essentials.sh`

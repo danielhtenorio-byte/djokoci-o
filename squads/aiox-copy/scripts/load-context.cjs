@@ -5,7 +5,7 @@ const path = require('path');
 const yaml = require('js-yaml');
 
 const runtimePaths = require('./runtime-paths.cjs');
-const { resolveSquadWorkspaceReadiness } = require('../../c-level/scripts/resolve-squad-workspace-readiness.cjs');
+const { resolveSquadWorkspaceReadiness } = require('../../aiox-workspace/scripts/resolve-squad-workspace-readiness.cjs');
 function fail(message) {
   console.error(`ERROR: ${message}`);
   process.exit(1);

@@ -138,15 +138,22 @@ function generateGreeting() {
   const agentDef = loadAgentDefinition(DEFAULT_AGENT_PATH);
   const settings = config.settings || {};
   const sessionPath = runtimePaths.getDesignSessionContextPath();
-  const context = fs.existsSync(sessionPath)
-    ? buildOutput({
+  let context = null;
+  if (fs.existsSync(sessionPath)) {
+    try {
+      context = buildOutput({
         business: null,
         app: null,
         codebase: null,
         task: AGENT_NAME,
         format: 'json',
-      })
-    : null;
+      });
+    } catch (_err) {
+      // Session context exists but DS resolution failed (e.g. not configured).
+      // Fall through to null context so greeting shows bootstrap instructions.
+      context = null;
+    }
+  }
 
   const intro = context
     ? 'Design Chief ativo. Orquestração de Design System com contexto carregado do runtime da sessão.'

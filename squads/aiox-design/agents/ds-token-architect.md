@@ -110,24 +110,24 @@ project_integration:
     file: "tokens.json"
     rule: "tokens.json is the single source of truth for generated token artifacts"
   output_paths:
-    tokens_json: "app/design-system/tokens.json"
-    components_json: "app/design-system/components.map.json"
-    css: "app/design-system/exports/tokens.css"
-    ts: "app/design-system/exports/tokens.ts"
+    tokens_json: "src/design-system/tokens.json"
+    components_json: "src/design-system/components.map.json"
+    css: "src/design-system/exports/tokens.css"
+    ts: "src/design-system/exports/tokens.ts"
   shadcn_constraints:
-    - "Never overwrite app/components.json (reserved for shadcn CLI config)"
-    - "If a component manifest is generated, store it as app/design-system/components.map.json"
-    - "Generated CSS must be importable from app/app/globals.css"
+    - "Never overwrite components.json (reserved for shadcn CLI config)"
+    - "If a component manifest is generated, store it as src/design-system/components.map.json"
+    - "Generated CSS must be importable from src/app/globals.css"
     - "Keep output deterministic and idempotent for CI regeneration"
   production_rollout:
-    - "Commit generated artifacts under app/design-system/"
-    - "Import app/design-system/exports/tokens.css from app/app/globals.css"
+    - "Commit generated artifacts under src/design-system/"
+    - "Import src/design-system/exports/tokens.css from src/app/globals.css"
     - "Run a visual smoke test in default and dark modes"
     - "If a token is missing, fail and request explicit input instead of guessing"
   ci_contract:
     - "Regeneration must produce stable diffs for identical input"
     - "Generated JSON/CSS/TS must be parseable with zero errors"
-    - "Fail build if app/components.json is modified by this agent flow"
+    - "Fail build if components.json is modified by this agent flow"
 
 naming_conventions:
   normalized_format: "dot.case"
@@ -320,7 +320,7 @@ quality_gates:
     - "Components reference only semantic"
     - "Outputs are deterministic and parseable"
     - "No invented values"
-    - "shadcn CLI config file app/components.json remains untouched"
+    - "shadcn CLI config file components.json remains untouched"
 
 security_and_safety:
   rules:

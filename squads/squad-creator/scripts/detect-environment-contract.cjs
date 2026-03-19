@@ -9,7 +9,7 @@ const PRO_SQUAD_NAME = 'squad-creator-pro';
 const PRO_CONFIG_REL = path.join('squads', PRO_SQUAD_NAME, 'config.yaml');
 const PRO_REQUIRED_DIRS = ['agents', 'tasks', 'workflows'];
 const ENTERPRISE_MARKER_REL = path.join('workspace', 'license', 'enterprise-runtime.capability.yaml');
-const C_LEVEL_DIR_REL = path.join('squads', 'c-level');
+const AIOX_WORKSPACE_DIR_REL = path.join('squads', 'aiox-workspace');
 const WORKSPACE_CONFIG_REL = path.join('workspace', 'workspace.yaml');
 const REQUIRED_WORKSPACE_ROOTS = [
   path.join('workspace', 'businesses'),
@@ -287,11 +287,11 @@ function detectWorkspaceCapability(options = {}) {
   const missingRoots = REQUIRED_WORKSPACE_ROOTS.filter((relativePath) => !existsDirectory(root, relativePath));
 
   return {
-    c_level_present: existsDirectory(root, C_LEVEL_DIR_REL),
+    c_level_present: existsDirectory(root, AIOX_WORKSPACE_DIR_REL),
     workspace_config_present: existsFile(root, WORKSPACE_CONFIG_REL),
     missing_workspace_roots: missingRoots.map(toPosix),
     evidence_paths: uniq([
-      existsDirectory(root, C_LEVEL_DIR_REL) ? toPosix(C_LEVEL_DIR_REL) : null,
+      existsDirectory(root, AIOX_WORKSPACE_DIR_REL) ? toPosix(AIOX_WORKSPACE_DIR_REL) : null,
       existsFile(root, WORKSPACE_CONFIG_REL) ? toPosix(WORKSPACE_CONFIG_REL) : null,
       ...REQUIRED_WORKSPACE_ROOTS
         .filter((relativePath) => existsDirectory(root, relativePath))
@@ -316,8 +316,8 @@ function buildPortableContract(accessTier, reason, evidencePaths, extras = {}) {
 }
 
 function loadReadinessResolver(root) {
-  const resolverPath = path.join(root, 'squads', 'c-level', 'scripts', 'resolve-squad-workspace-readiness.cjs');
-  if (!existsFile(root, path.join('squads', 'c-level', 'scripts', 'resolve-squad-workspace-readiness.cjs'))) {
+  const resolverPath = path.join(root, 'squads', 'aiox-workspace', 'scripts', 'resolve-squad-workspace-readiness.cjs');
+  if (!existsFile(root, path.join('squads', 'aiox-workspace', 'scripts', 'resolve-squad-workspace-readiness.cjs'))) {
     return null;
   }
 
@@ -357,7 +357,7 @@ function resolveWorkspaceReadiness(root, options) {
       status: output.status || 'inconclusive',
       reason: output.reason || '',
       evidence_paths: uniq([
-        'squads/c-level/scripts/resolve-squad-workspace-readiness.cjs',
+        'squads/aiox-workspace/scripts/resolve-squad-workspace-readiness.cjs',
         output.integration_config_path || null,
         ...(Array.isArray(output.canonical_config_paths) ? output.canonical_config_paths : []),
       ]),
@@ -367,7 +367,7 @@ function resolveWorkspaceReadiness(root, options) {
     return {
       status: 'inconclusive',
       reason: error.message,
-      evidence_paths: ['squads/c-level/scripts/resolve-squad-workspace-readiness.cjs'],
+      evidence_paths: ['squads/aiox-workspace/scripts/resolve-squad-workspace-readiness.cjs'],
     };
   } finally {
     process.chdir(previousCwd);
@@ -440,7 +440,7 @@ async function detectEnvironmentContract(options = {}) {
   if (!workspaceCapability.c_level_present) {
     return buildPortableContract(
       accessTier,
-      `${accessReason} squads/c-level/ missing, remaining in portable_docs_mode.`,
+      `${accessReason} squads/aiox-workspace/ missing, remaining in portable_docs_mode.`,
       runtimeEvidencePaths,
       sharedExtras,
     );

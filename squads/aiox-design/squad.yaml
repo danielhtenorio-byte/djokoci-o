@@ -18,9 +18,10 @@ metadata:
   license: MIT
 
 description: |
-  Squad focado exclusivamente em Design System.
+  Squad focado em Design System e no runtime tecnico do aiox-design-starter.
   Especializado em tokens, componentes, acessibilidade, registry,
-  metadata machine-readable e DesignOps.
+  metadata machine-readable, DesignOps e no boilerplate de brandbook/runtime
+  que entrega esses artefatos em modo local-first.
 
 objectives:
   - Construir e evoluir design systems de forma escalavel
@@ -28,6 +29,7 @@ objectives:
   - Garantir acessibilidade e governanca continua
   - Sincronizar registry, metadata e documentacao
   - Operar migracoes com baixo risco e alta previsibilidade
+  - Operar o boilerplate tecnico do aiox-design-starter com variantes, presets e export standalone
 
 key_capabilities:
   - Design system architecture (Atomic Design)
@@ -37,6 +39,9 @@ key_capabilities:
   - AI-readable metadata generation
   - Accessibility governance (WCAG)
   - DesignOps maturity and process optimization
+  - Starter runtime bootstrap for brandbook/design-system delivery
+  - Variant/preset management for local-first white-label flows
+  - Standalone export validation for the starter
 
 workspace_integration:
   level: controlled_runtime_consumer
@@ -48,7 +53,7 @@ workspace_integration:
     - workspace/config.yaml
     - workspace/businesses/
   write_paths: []
-  readiness_owner: coo-orchestrator
+  readiness_owner: workspace-chief
   readiness_resolver: squads/aiox-workspace/scripts/resolve-squad-workspace-readiness.cjs
 
 tier_system:
@@ -204,6 +209,11 @@ tasks:
     file: tasks/ds-audit-codebase.md
     agents: [brad-frost]
     description: "Auditar padroes e redundancias do codebase."
+
+  - id: ds-bootstrap-starter
+    file: tasks/ds-bootstrap-starter.md
+    agents: [design-chief, ds-foundations-lead]
+    description: "Bootstrap e hardening do boilerplate tecnico do aiox-design-starter."
 
   - id: ds-build-component
     file: tasks/ds-build-component.md

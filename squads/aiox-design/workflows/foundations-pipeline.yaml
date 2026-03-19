@@ -136,7 +136,7 @@ steps:
     inputs:
       token_mapping: "{{step_2_map_tokens.token_mapping}}"
     outputs:
-      globals_css: app/app/globals.css
+      globals_css: src/app/globals.css
     error_handling:
       strategy: fail
   - id: step_4_qa_foundations

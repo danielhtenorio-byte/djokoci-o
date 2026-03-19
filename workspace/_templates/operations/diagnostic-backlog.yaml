@@ -27,7 +27,7 @@ items: []
 #   score_at_detection: 45         # score quando o gap foi detectado
 #   priority: "CRÍTICO|ALTO|MÉDIO|BAIXO"
 #   gap_description: "ICP incompleto, faltam archetypes e pain stack"
-#   recommended_squad: "c-level"
+#   recommended_squad: "aiox-workspace"
 #   recommended_command: "*elicit-icp-yaml {slug}"
 #   prerequisite: null              # ou "DIAG-2026-03-18-1" (ID de outro item)
 #   status: "pending|in_progress|done|skipped"

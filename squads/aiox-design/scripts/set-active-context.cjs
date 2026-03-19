@@ -6,7 +6,7 @@ const yaml = require('js-yaml');
 
 const resolver = require('./design-system/resolve_business_design_system.cjs');
 const runtimePaths = require('./runtime-paths.cjs');
-const { resolveSquadWorkspaceReadiness } = require('../../c-level/scripts/resolve-squad-workspace-readiness.cjs');
+const { resolveSquadWorkspaceReadiness } = require('../../aiox-workspace/scripts/resolve-squad-workspace-readiness.cjs');
 
 const ROOT = process.cwd();
 

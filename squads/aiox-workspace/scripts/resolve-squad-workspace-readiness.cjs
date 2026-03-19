@@ -156,7 +156,7 @@ function resolveDesignReadiness(args, squadConfig, integrationMode) {
 
   if (!designResolver) {
     return {
-      owner: 'coo-orchestrator',
+      owner: 'workspace-chief',
       squad_slug: 'design',
       context_type: 'design_system',
       integration_mode: integrationMode.level,
@@ -215,7 +215,7 @@ function resolveDesignReadiness(args, squadConfig, integrationMode) {
     : null;
 
   return {
-    owner: 'coo-orchestrator',
+    owner: 'workspace-chief',
     squad_slug: 'design',
     context_type: 'design_system',
     integration_mode: integrationMode.level,
@@ -244,13 +244,13 @@ function resolveDesignReadiness(args, squadConfig, integrationMode) {
 }
 
 function resolveProductConsumerReadiness(args, squadConfig, integrationMode) {
-  if (!args.product) {
-    throw new Error('Product readiness requires --product=<slug>');
+  if (!args.business || !args.product) {
+    throw new Error('Product readiness requires --business=<slug> and --product=<slug>');
   }
 
   const consumer = args.squad;
   const readiness = resolveProductReadiness({
-    business: args.business || 'aiox',
+    business: args.business,
     product: args.product,
     consumer,
   });
@@ -278,7 +278,7 @@ function resolveProductConsumerReadiness(args, squadConfig, integrationMode) {
   ]);
 
   return {
-    owner: 'coo-orchestrator',
+    owner: 'workspace-chief',
     squad_slug: consumer,
     context_type: 'product',
     integration_mode: integrationMode.level,
@@ -361,7 +361,7 @@ function resolveMovementReadiness(args, squadConfig, integrationMode) {
   }
 
   return {
-    owner: 'coo-orchestrator',
+    owner: 'workspace-chief',
     squad_slug: 'movement',
     context_type: 'movement',
     integration_mode: integrationMode.level,
@@ -482,7 +482,7 @@ function resolveBrandReadiness(args, squadConfig, integrationMode) {
   }
 
   return {
-    owner: 'coo-orchestrator',
+    owner: 'workspace-chief',
     squad_slug: 'brand',
     context_type: 'brand',
     integration_mode: integrationMode.level,
@@ -572,7 +572,7 @@ function resolveFranchiseReadiness(args, squadConfig, integrationMode) {
   }
 
   return {
-    owner: 'coo-orchestrator',
+    owner: 'workspace-chief',
     squad_slug: 'franchise',
     context_type: 'franchise',
     integration_mode: integrationMode.level,
@@ -680,7 +680,7 @@ function resolveOperationsReadiness(args, squadConfig, integrationMode) {
   }
 
   return {
-    owner: 'coo-orchestrator',
+    owner: 'workspace-chief',
     squad_slug: args.squad,
     context_type: 'operations',
     integration_mode: integrationMode.level,

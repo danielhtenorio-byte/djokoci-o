@@ -33,7 +33,7 @@ workspace_integration:
   rationale: >-
     O squad-creator consome contexto do workspace para scaffolding e validacao,
     mas nao executa integracoes de workspace. Integracao
-    controlled_runtime_consumer/workspace_first e ownership do squad c-level
+    controlled_runtime_consumer/workspace_first e ownership do squad aiox-workspace
     via COO, com handoff explicito quando necessario.
   read_paths:
     - workspace/

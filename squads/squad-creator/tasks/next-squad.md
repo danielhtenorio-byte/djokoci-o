@@ -123,7 +123,7 @@ candidates:
 ```
 Domain Coverage Matrix:
 ├── Strategy      → advisory-board ✅
-├── Operations    → c-level, hormozi ✅
+├── Operations    → aiox-workspace, hormozi ✅
 ├── Marketing     → copy, storytelling, traffic-masters, movimento ✅
 ├── Brand         → brand ✅
 ├── Technical     → cybersecurity, db-sage, design, etl-ops ✅
@@ -460,7 +460,7 @@ Execute: Fix squads/cybersecurity/config.yaml line 422-423
 
 Quick Wins:
 - [ ] cybersecurity: YAML syntax error → fix config.yaml
-- [ ] c-level: Missing config.yaml → generate from template
+- [ ] aiox-workspace: Missing config.yaml → generate from template
 - [ ] deep-research: Missing README + config → generate basics
 ```
 

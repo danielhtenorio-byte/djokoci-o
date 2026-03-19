@@ -4,7 +4,7 @@
 task:
   id: resolve-squad-workspace-readiness
   name: Resolver Readiness de Workspace por Squad
-  agent: coo-orchestrator
+  agent: workspace-chief
   elicit: false
 ```
 
@@ -34,6 +34,11 @@ Executar:
 node squads/aiox-workspace/scripts/resolve-squad-workspace-readiness.cjs --squad={slug} [--business={slug}] [--product={slug}] [--app={id}] [--context-type={type}]
 ```
 
+Regra adicional:
+
+- quando `--product` for informado, `--business` também é obrigatório
+- o resolver não deve assumir um business default implícito
+
 Status válidos:
 
 - `ready`
@@ -45,7 +50,7 @@ Status válidos:
 Saída mínima:
 
 ```yaml
-owner: coo-orchestrator
+owner: workspace-chief
 squad_slug: string
 context_type: string
 status: ready|draft|blocked|read_only|not_applicable

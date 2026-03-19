@@ -123,4 +123,4 @@ Offer stack here.
 
 ## Related File
 
-Use [builder-delivery-guidelines.md](/Users/oalanicolas/Code/aiox-stage/squads/copy/data/builder-delivery-guidelines.md) for packaging and handoff rules.
+Use [builder-delivery-guidelines.md](./builder-delivery-guidelines.md) for packaging and handoff rules.

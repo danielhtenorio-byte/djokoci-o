@@ -31,7 +31,7 @@ Este repositório contém duas coisas:
 | `hormozi` | Framework Hormozi completo — ofertas, pricing, leads, escala |
 | `deep-research` | Pesquisa profunda com pipeline científico (Sackett → Cochrane → Ioannidis) |
 | `spy` | Análise competitiva, benchmarking, extração de padrões virais |
-| `c-level` | Estratégia executiva — CTO, CMO, COO, CIO, CAIO |
+| `aiox-workspace` | Estratégia executiva — CTO, CMO, COO, CIO, CAIO |
 | `data` | Analytics, health scores, CLV, community metrics, growth hacking |
 | `etl-ops` | Extração e transformação de dados (scraping, APIs, PDFs) |
 | `cybersecurity` | Pentest, blue team, red team, auditorias de segurança |

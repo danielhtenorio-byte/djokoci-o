@@ -104,7 +104,7 @@ Aplicar correções em ordem:
 4. Criar templates faltantes em `workspace/_templates/{namespace}/` (sem dados reais).
 5. Garantir scripts bootstrap/essentials para squads `workspace_first`.
 6. Atualizar README com seção de governança workspace.
-7. Verificar presença de `squads/c-level/` antes de manter `controlled_runtime_consumer` ou `workspace_first`.
+7. Verificar presença de `squads/aiox-workspace/` antes de manter `controlled_runtime_consumer` ou `workspace_first`.
 
 ---
 
@@ -123,7 +123,7 @@ python3 squads/squad-creator-pro/scripts/validate-workspace-contract.py {squad_n
 
 - [ ] `workspace_integration.level` declarado e válido.
 - [ ] Contrato workspace explícito (rationale/read_paths/write_paths/template_namespace).
-- [ ] Se `controlled_runtime_consumer` ou `workspace_first`, `squads/c-level/` existe.
+- [ ] Se `controlled_runtime_consumer` ou `workspace_first`, `squads/aiox-workspace/` existe.
 - [ ] Para todo output canônico em `workspace/businesses/{slug}/...`, existe template correspondente em `workspace/_templates/...`.
 - [ ] Se `workspace_first`, bootstrap + essentials validator existem.
 - [ ] `validate-squad` e `validate-workspace-contract.py` retornam `PASS`.

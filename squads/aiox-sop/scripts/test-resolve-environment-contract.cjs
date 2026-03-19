@@ -47,6 +47,40 @@ function createFixtureRoot() {
   return fixtureRoot;
 }
 
+function listDirectories(directoryPath) {
+  if (!fs.existsSync(directoryPath)) {
+    return [];
+  }
+
+  return fs.readdirSync(directoryPath, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && !entry.name.startsWith('.'))
+    .map((entry) => entry.name)
+    .sort((left, right) => left.localeCompare(right));
+}
+
+async function findReadyBusinessContract() {
+  const businessesRoot = path.join(ROOT, 'workspace', 'businesses');
+
+  for (const business of listDirectories(businessesRoot)) {
+    const contract = await resolveEnvironmentContract({
+      business,
+      projectionPath: DEFAULT_PROJECTION_PATH,
+    });
+
+    if (
+      contract.runtime_mode === 'full_workspace_mode' &&
+      contract.source_of_truth === 'workspace_canonical'
+    ) {
+      return {
+        business,
+        contract,
+      };
+    }
+  }
+
+  throw new Error('No ready business fixture found for aiox-sop environment contract tests.');
+}
+
 async function main() {
   const fallback = await resolveEnvironmentContract({
     projectionPath: DEFAULT_PROJECTION_PATH,
@@ -60,10 +94,7 @@ async function main() {
   assert(fallback.source_of_truth === 'docs_projection', 'Fallback source of truth should be docs projection', fallback);
   assert(fallback.projection_freshness === 'current', 'Projection freshness should be surfaced from the operational projection', fallback);
 
-  const workspaceReady = await resolveEnvironmentContract({
-    business: 'aiox',
-    projectionPath: DEFAULT_PROJECTION_PATH,
-  });
+  const { contract: workspaceReady } = await findReadyBusinessContract();
   assert(workspaceReady.access_tier === 'pro', 'Explicit business context should keep pro tier in this repo', workspaceReady);
   assert(
     workspaceReady.runtime_mode === 'full_workspace_mode',

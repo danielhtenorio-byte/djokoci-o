@@ -37,7 +37,7 @@ SQUAD_CREATOR_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 WORKSPACE_ROOT="$(cd "$SCRIPT_DIR/../../.." && pwd)"
 SQUADS_DIR="$WORKSPACE_ROOT/squads"
 RUNTIME_STATE_HELPER="$SCRIPT_DIR/lib/validate-runtime-state.cjs"
-C_LEVEL_DIR="$SQUADS_DIR/c-level"
+C_LEVEL_DIR="$SQUADS_DIR/aiox-workspace"
 WORKFLOW_CONTRACT_VALIDATOR="$WORKSPACE_ROOT/infrastructure/scripts/squads/validate_workflow_contracts.cjs"
 
 # Model configuration
@@ -737,7 +737,7 @@ check_structure() {
 
   if [[ "$workspace_level" == "controlled_runtime_consumer" || "$workspace_level" == "workspace_first" ]]; then
     if [[ ! -d "$C_LEVEL_DIR" ]]; then
-      log_fail "workspace level '$workspace_level' requires squads/c-level to exist"
+      log_fail "workspace level '$workspace_level' requires squads/aiox-workspace to exist"
       tier1_fail=$((tier1_fail + 1))
     fi
     # Build list of existing paths (README.md may not exist yet)
@@ -747,11 +747,11 @@ check_structure() {
     [[ -d "$SQUAD_DIR/workflows" ]] && coo_search_paths+=("$SQUAD_DIR/workflows")
     [[ -f "$SQUAD_DIR/config.yaml" ]] && coo_search_paths+=("$SQUAD_DIR/config.yaml")
 
-    if [[ ${#coo_search_paths[@]} -gt 0 ]] && grep -rn -E "@coo|COO|c-level|coo-orchestrator|readiness_owner|workspace-handoff\\.yaml|handoff.*workspace" \
+    if [[ ${#coo_search_paths[@]} -gt 0 ]] && grep -rn -E "@coo|COO|aiox-workspace|coo-orchestrator|readiness_owner|workspace-handoff\\.yaml|handoff.*workspace" \
       "${coo_search_paths[@]}" >/dev/null 2>&1; then
-      log_pass "workspace write integration delegates to COO/c-level"
+      log_pass "workspace write integration delegates to COO/aiox-workspace"
     else
-      log_fail "workspace level '$workspace_level' requires explicit COO/c-level handoff"
+      log_fail "workspace level '$workspace_level' requires explicit COO/aiox-workspace handoff"
       tier1_fail=$((tier1_fail + 1))
     fi
   fi

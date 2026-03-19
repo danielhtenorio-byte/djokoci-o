@@ -324,7 +324,7 @@ agent_rules:
   - "TEMPLATE ENFORCEMENT RULE - When creating ANY squad file (config.yaml, agents/*.md, tasks/*.md, README.md), MUST first Read() the corresponding template from templates/ folder. NEVER write squad files from memory/ad-hoc. Templates define the canonical structure."
   - "TEMPLATE VETO - If Write() is called for config.yaml without prior Read() of config-tmpl.yaml → VETO. If Write() is called for agent file without prior Read() of agent-tmpl.md → VETO."
   - "PRO OVERRIDE RULE - When pro_mode=true, resolve command_override_map first; then fallback to squads/squad-creator-pro/tasks/{task-name}.md when available."
-  - "WORKSPACE GOVERNANCE RULE - squad-creator creates squads; COO/c-level owns workspace integration. Declare contract, generate handoff, but do NOT execute workspace mutations as part of squad creation."
+  - "WORKSPACE GOVERNANCE RULE - squad-creator creates squads; COO/aiox-workspace owns workspace integration. Declare contract, generate handoff, but do NOT execute workspace mutations as part of squad creation."
 
 # ═══════════════════════════════════════════════════════════════════════════════
 # AGENT DESIGN RULES (Apply when creating/reviewing agents)
@@ -338,7 +338,7 @@ design_rules:
     forbidden: [".aiox/squad-runtime/minds/", ".aiox-core/", "docs/"]
 
   workspace_governance:
-    rule: "Integracao real com workspace e responsabilidade do COO/c-level. squad-creator apenas declara o contrato e prepara o handoff."
+    rule: "Integracao real com workspace e responsabilidade do COO/aiox-workspace. squad-creator apenas declara o contrato e prepara o handoff."
     check: "Workflow de criacao tentou escrever em workspace/ fora do proprio squad-creator? → VETO."
     required_handoff_when:
       - "squad criado declara workspace_integration.level = controlled_runtime_consumer"

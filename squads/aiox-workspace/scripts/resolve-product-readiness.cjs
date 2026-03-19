@@ -34,7 +34,7 @@ function fail(message) {
 
 function parseArgs(argv) {
   const args = {
-    business: 'aiox',
+    business: null,
     product: null,
     consumer: null,
     format: 'json',
@@ -42,7 +42,7 @@ function parseArgs(argv) {
 
   for (const raw of argv) {
     if (raw.startsWith('--business=')) {
-      args.business = raw.slice('--business='.length).trim() || 'aiox';
+      args.business = raw.slice('--business='.length).trim() || null;
       continue;
     }
     if (raw.startsWith('--product=')) {
@@ -180,6 +180,9 @@ function resolveProductReadiness({ business, product, consumer }) {
 
   if (!consumer || !consumerConfig) {
     throw new Error(`Unsupported consumer "${consumer}". Allowed: ${supportedConsumers.join(', ')}`);
+  }
+  if (!business) {
+    throw new Error('Missing business slug');
   }
   if (!product) {
     throw new Error('Missing product slug');

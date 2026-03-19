@@ -317,7 +317,7 @@ agent_rules:
     PRO OVERRIDE RULE - When pro_mode=true, resolve command_override_map first; then fallback to
     squads/squad-creator-pro/tasks/{task-name}.md when available.
   - >-
-    WORKSPACE GOVERNANCE RULE - squad-creator creates squads; COO/c-level owns workspace integration. Declare contract,
+    WORKSPACE GOVERNANCE RULE - squad-creator creates squads; COO/aiox-workspace owns workspace integration. Declare contract,
     generate handoff, but do NOT execute workspace mutations as part of squad creation.
 design_rules:
   self_contained:
@@ -340,14 +340,14 @@ design_rules:
       - docs/
   workspace_governance:
     rule: >-
-      Integracao real com workspace e responsabilidade do COO/c-level. squad-creator apenas declara o contrato e prepara
+      Integracao real com workspace e responsabilidade do COO/aiox-workspace. squad-creator apenas declara o contrato e prepara
       o handoff.
     check: Workflow de criacao tentou escrever em workspace/ fora do proprio squad-creator? → VETO.
     required_handoff_when:
       - squad criado declara workspace_integration.level = controlled_runtime_consumer
       - squad criado declara workspace_integration.level = workspace_first
     handoff_target: "@coo"
-    handoff_condition: Se squad c-level existir no repo
+    handoff_condition: Se squad aiox-workspace existir no repo
   functional_over_philosophical:
     rule: Agent deve saber FAZER o trabalho, nao ser clone perfeito
     ratio: 70% operacional / 30% identitario (maximo)

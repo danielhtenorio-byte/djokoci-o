@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+const fs = require('fs');
 const path = require('path');
 
 const {
@@ -11,6 +12,8 @@ const {
   'load-business-sops.cjs'
 ));
 
+const ROOT = path.resolve(__dirname, '..', '..', '..', '..');
+
 function assert(condition, message, details = {}) {
   if (!condition) {
     const error = new Error(message);
@@ -19,9 +22,61 @@ function assert(condition, message, details = {}) {
   }
 }
 
+function listDirectories(directoryPath) {
+  if (!fs.existsSync(directoryPath)) {
+    return [];
+  }
+
+  return fs.readdirSync(directoryPath, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && !entry.name.startsWith('.'))
+    .map((entry) => entry.name)
+    .sort((left, right) => left.localeCompare(right));
+}
+
+async function findBusinessFixture() {
+  const businessesRoot = path.join(ROOT, 'workspace', 'businesses');
+
+  for (const business of listDirectories(businessesRoot)) {
+    const businessRoot = path.join(businessesRoot, business);
+    const teamStructureAbs = path.join(businessRoot, 'operations', 'team-structure.yaml');
+    if (!fs.existsSync(teamStructureAbs)) {
+      continue;
+    }
+
+    const productsRoot = path.join(businessRoot, 'products');
+    for (const product of listDirectories(productsRoot)) {
+      const offerbookRel = `products/${product}/offerbook.yaml`;
+      const offerbookAbs = path.join(businessRoot, offerbookRel);
+      if (!fs.existsSync(offerbookAbs)) {
+        continue;
+      }
+
+      try {
+        await loadBusinessSops({
+          business,
+          namespaces: ['operations'],
+        });
+
+        return {
+          business,
+          product,
+          teamStructurePath: `workspace/businesses/${business}/operations/team-structure.yaml`,
+          offerbookPath: `workspace/businesses/${business}/${offerbookRel}`,
+        };
+      } catch {
+        continue;
+      }
+    }
+  }
+
+  throw new Error('No business fixture found with ready operations context and product offerbook.');
+}
+
 async function main() {
+  const fixture = await findBusinessFixture();
+
   const operationsPayload = await loadBusinessSops({
-    business: 'aiox',
+    business: fixture.business,
     namespaces: ['operations'],
   });
 
@@ -37,21 +92,21 @@ async function main() {
   );
   assert(
     operationsPayload.business_sops.loaded_sources.sops.some(
-      (source) => source.path === 'workspace/businesses/aiox/operations/team-structure.yaml'
+      (source) => source.path === fixture.teamStructurePath
     ),
     'operations package should include team-structure.yaml',
     operationsPayload
   );
 
   const mixedPayload = await loadBusinessSops({
-    business: 'aiox',
+    business: fixture.business,
     namespaces: ['operations'],
-    paths: ['products/cohort_advanced/offerbook.yaml'],
+    paths: [`products/${fixture.product}/offerbook.yaml`],
   });
 
   assert(
     mixedPayload.business_sops.loaded_sources.sops.some(
-      (source) => source.path === 'workspace/businesses/aiox/products/cohort_advanced/offerbook.yaml'
+      (source) => source.path === fixture.offerbookPath
     ),
     'mixed package should include the explicitly requested product offerbook',
     mixedPayload
@@ -59,7 +114,7 @@ async function main() {
   assert(
     mixedPayload.business_sops.loaded_sources.sops.some(
       (source) =>
-        source.path === 'workspace/businesses/aiox/products/cohort_advanced/offerbook.yaml' &&
+        source.path === fixture.offerbookPath &&
         source.selector_origin === 'explicit_path'
     ),
     'explicit product offerbook should preserve selector_origin',
@@ -67,7 +122,7 @@ async function main() {
   );
 
   const missingSelectorPayload = await buildBusinessSopContext({
-    business: 'aiox',
+    business: fixture.business,
   });
   assert(
     missingSelectorPayload.business_sops.blockers.some((item) => item.includes('At least one selector is required')),
@@ -76,7 +131,7 @@ async function main() {
   );
 
   const missingFilePayload = await buildBusinessSopContext({
-    business: 'aiox',
+    business: fixture.business,
     paths: ['operations/does-not-exist.yaml'],
   });
   assert(

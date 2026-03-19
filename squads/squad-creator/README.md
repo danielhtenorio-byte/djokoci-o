@@ -47,7 +47,7 @@ workspace_integration:
 
 Regras mínimas:
 - `read_only|controlled_runtime_consumer|workspace_first`: precisa ter referências explícitas a `workspace/`.
-- `controlled_runtime_consumer|workspace_first`: só são válidos quando `squads/c-level/` existe no repo.
+- `controlled_runtime_consumer|workspace_first`: só são válidos quando `squads/aiox-workspace/` existe no repo.
 - `workspace_first`: precisa de `scripts/bootstrap-*-workspace.sh` e `scripts/validate-*-essentials.sh`.
 
 ---

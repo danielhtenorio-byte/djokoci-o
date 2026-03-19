@@ -179,11 +179,11 @@ integration_checks:
     conditional: "workspace_integration.level in [controlled_runtime_consumer, workspace_first]"
     validation: ".aiox/squad-runtime/create-squad/{squad_slug}/workspace-handoff.yaml exists OR workflow docs reference COO handoff"
 
-  - id: c-level-presence-required-for-advanced-workspace-integration
-    check: "If workspace level is controlled_runtime_consumer or workspace_first, squads/c-level exists in repo"
+  - id: aiox-workspace-presence-required-for-advanced-workspace-integration
+    check: "If workspace level is controlled_runtime_consumer or workspace_first, squads/aiox-workspace exists in repo"
     type: blocking
     conditional: "workspace_integration.level in [controlled_runtime_consumer, workspace_first]"
-    validation: "test -d squads/c-level"
+    validation: "test -d squads/aiox-workspace"
 
   - id: workspace-first-requirements
     check: "If level is workspace_first, bootstrap + essentials validator scripts exist"

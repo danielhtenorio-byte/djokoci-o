@@ -5,7 +5,7 @@ template_metadata:
   artifact_family: "cohorts"
   owner_agent: "peter-fader"
   governance_owners:
-    - "c-level-cmo"
+    - "cmo-architect"
     - "ry-schwartz"
     - "data-chief"
   output_path: "workspace/businesses/{slug}/analytics/cohorts/segmentation-rfm.yaml"

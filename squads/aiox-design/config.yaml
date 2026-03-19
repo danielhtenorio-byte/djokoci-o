@@ -2,7 +2,7 @@ name: design
 version: 2.1.0
 slashPrefix: DS
 title: Design System Squad
-description: Squad focado exclusivamente em Design System. Especializado em tokens, componentes, acessibilidade, registry,
+description: Squad focado em Design System e no runtime tecnico do aiox-design-starter. Especializado em tokens, componentes, acessibilidade, registry,
 author: AIOX Team
 icon: 🎨
 type: specialist
@@ -46,7 +46,7 @@ workspace_integration:
     - workspace/config.yaml
     - workspace/businesses/
   write_paths: []
-  readiness_owner: coo-orchestrator
+  readiness_owner: workspace-chief
   readiness_resolver: squads/aiox-workspace/scripts/resolve-squad-workspace-readiness.cjs
 tier_system:
   tier_0_foundation:
@@ -72,6 +72,7 @@ agents:
   - storybook-expert
   - page-composer
 tasks:
+  - ds-bootstrap-starter
   - ds-audit-codebase
   - ds-build-component
   - ds-build-mcp-server
@@ -199,6 +200,9 @@ workflows:
   - critical-eye
 tags:
   - design-system
+  - brandbook-runtime
+  - starter
+  - white-label
   - tokens
   - components
   - accessibility

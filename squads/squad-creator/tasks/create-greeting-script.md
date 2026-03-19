@@ -57,7 +57,7 @@ OUTPUT: Script funcional + agent atualizado + checklist passed
 
 | Parameter | Type | Required | Description | Example |
 |-----------|------|----------|-------------|---------|
-| `squad_name` | string | Yes | Nome do squad alvo (kebab-case) | "c-level", "aiox-copy" |
+| `squad_name` | string | Yes | Nome do squad alvo (kebab-case) | "aiox-workspace", "aiox-copy" |
 | `entry_agent` | string | No | ID do agente orchestrator (default: lido do config.yaml) | "coo-orchestrator" |
 
 ---
@@ -165,7 +165,7 @@ Se existe blocker explícito, **NUNCA** sugerir CTA genérico (`*help`, `*triage
 
 ### Exemplos por Tipo de Squad
 
-**Squad com workspace integration (c-level, brand, movement):**
+**Squad com workspace integration (aiox-workspace, brand, movement):**
 ```yaml
 - signal: "no_businesses"
   check: "countBusinesses() === 0"
@@ -378,13 +378,13 @@ veto:
 
 ```bash
 # Criar greeting script para um squad
-*create-greeting-script c-level
+*create-greeting-script aiox-workspace
 
 # Criar para squad com agent específico
 *create-greeting-script aiox-copy --agent copy-chief
 
 # Audit mode (verificar se greeting existe e está correto)
-*create-greeting-script c-level --audit
+*create-greeting-script aiox-workspace --audit
 ```
 
 ---

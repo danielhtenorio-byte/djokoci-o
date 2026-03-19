@@ -3,7 +3,7 @@ workflow:
   name: Create Complete Squad
   version: "3.0"
   purpose: Orchestrate the complete creation of an AIOX squad from research to operational validation
-  description: Legacy phase-based orchestration for complete squad creation. Workspace integration ownership stays with COO/c-level.
+  description: Legacy phase-based orchestration for complete squad creation. Workspace integration ownership stays with COO/aiox-workspace.
   type: orchestration
   sequence:
     - step: phase-0

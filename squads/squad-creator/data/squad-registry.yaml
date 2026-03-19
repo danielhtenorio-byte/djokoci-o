@@ -154,8 +154,8 @@ squads:
     - 5 workflows available
     - README documented
     example_use: Use brand for brand tasks.
-  c-level:
-    path: squads/c-level/
+  aiox-workspace:
+    path: squads/aiox-workspace/
     version: 1.0.0
     score: 7.4
     maturity: DEVELOPING
@@ -182,7 +182,7 @@ squads:
     has_changelog: false
     domain: business_ops
     keywords:
-    - c-level
+    - aiox-workspace
     - cto
     - cio
     - cmo
@@ -945,7 +945,7 @@ domain_index:
   business_strategy:
   - advisory-board
   business_ops:
-  - c-level
+  - aiox-workspace
   - data
   - hormozi
   - spy
@@ -1024,9 +1024,9 @@ domain_index:
   advisory:
   - advisory-board
   executive:
-  - c-level
+  - aiox-workspace
   c-suite:
-  - c-level
+  - aiox-workspace
   competitive-intelligence:
   - spy
   benchmarking:
@@ -1067,32 +1067,32 @@ domain_index:
   - advisory-board
   hoffman:
   - advisory-board
-  c-level:
-  - c-level
+  aiox-workspace:
+  - aiox-workspace
   level:
-  - c-level
+  - aiox-workspace
   cio:
-  - c-level
+  - aiox-workspace
   engineer:
-  - c-level
+  - aiox-workspace
   coo:
-  - c-level
+  - aiox-workspace
   orchestrator:
-  - c-level
+  - aiox-workspace
   - deep-research
   - squad-creator
   cmo:
-  - c-level
+  - aiox-workspace
   architect:
-  - c-level
+  - aiox-workspace
   cto:
-  - c-level
+  - aiox-workspace
   caio:
-  - c-level
+  - aiox-workspace
   vision:
-  - c-level
+  - aiox-workspace
   chief:
-  - c-level
+  - aiox-workspace
   - cybersecurity
   - data
   - design
@@ -1409,25 +1409,25 @@ domain_index:
   mathews:
   - franchise
   executivos:
-  - c-level
+  - aiox-workspace
   estrat:
-  - c-level
+  - aiox-workspace
   gicos:
-  - c-level
+  - aiox-workspace
   que:
-  - c-level
+  - aiox-workspace
   estruturam:
-  - c-level
+  - aiox-workspace
   workspace:
-  - c-level
+  - aiox-workspace
   empresa:
-  - c-level
+  - aiox-workspace
   respons:
-  - c-level
+  - aiox-workspace
   vel:
-  - c-level
+  - aiox-workspace
   por:
-  - c-level
+  - aiox-workspace
   metadata:
   - design
   machine-readable:
@@ -1659,7 +1659,7 @@ ecosystem_health:
   config_issues:
   - name: cybersecurity
     issue: config.yaml has YAML syntax error (line 422-423)
-  - name: c-level
+  - name: aiox-workspace
     issue: No config.yaml found
   - name: deep-research
     issue: No config.yaml, no README

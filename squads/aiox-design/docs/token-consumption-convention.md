@@ -7,22 +7,22 @@ Decision: Option A — dual convention by layer
 ## Decision Summary
 - `--bb-*` CSS tokens remain the canonical source of truth.
 - `brandbook/*` component layers stay inline-`var()` first because they are documentation/showcase surfaces and already rely on the bridge layer in `tokens.css`.
-- `ui/`, `blocks/`, and `sections/` stay Tailwind-first through the `@theme inline` mapping in `apps/site-aiox/src/app/globals.css`.
+- `ui/`, `blocks/`, and `sections/` stay Tailwind-first through the `@theme inline` mapping in the target app `src/app/globals.css`.
 - `brandbook/pages` is a composition layer: Tailwind is preferred for layout, but inline `var()` is acceptable when a page is explicitly demonstrating token behavior or composing existing brandbook primitives.
 
 ## Approval
-- Owner basis: `workspace/businesses/aiox/design-system/config.yaml` declares the DS at BU level (`owner_bu: aiox`).
-- Business owner basis: `workspace/businesses/aiox/company/company-profile.yaml` and `workspace/businesses/aiox/company/founder-dna.yaml` identify `Alan Nicolas (Founder)` as owner.
+- Owner basis: `workspace/businesses/{business}/design-system/config.yaml` declares the DS at BU level for the active business.
+- Business owner basis: `workspace/businesses/{business}/company/company-profile.yaml` and related company artifacts define the local ownership context.
 - Approval record: this convention was finalized on `2026-03-16` after explicit execution request in-session via `*route executar ds-token-consumption-convention`.
 
 ## Source Of Truth
-- Canonical DS tokens live in the brandbook token files under `apps/site-aiox/src/components/brandbook/styles/`.
-- The brandbook bridge in `apps/site-aiox/src/components/brandbook/styles/tokens.css` maps legacy aliases like `--lime`, `--surface`, and `--cream` onto canonical `--bb-*` tokens.
-- Tailwind utilities are not a separate token source. They are projections of the same tokens through `@theme inline` in `apps/site-aiox/src/app/globals.css`.
+- Canonical DS tokens live in the brandbook token files under the target app `src/components/brandbook/styles/`.
+- The brandbook bridge in `src/components/brandbook/styles/tokens.css` maps legacy aliases like `--lime`, `--surface`, and `--cream` onto canonical `--bb-*` tokens.
+- Tailwind utilities are not a separate token source. They are projections of the same tokens through `@theme inline` in `src/app/globals.css`.
 
 ## Current Distribution Snapshot
 
-Method: source files only in `apps/site-aiox/src/components`, excluding `*.stories.*`, `index.ts`, and test/spec files.
+Method: source files only in the audited app `src/components`, excluding `*.stories.*`, `index.ts`, and test/spec files.
 
 | Layer | Files | Inline only | Tailwind only | Mixed | Neither | Dominant pattern |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |

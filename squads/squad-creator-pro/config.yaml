@@ -119,7 +119,7 @@ workspace_integration:
     Pro orchestration reads workspace artifacts and hardens squad contracts, but
     does not own workspace mutation. Any generated squad that requires
     controlled runtime or workspace-first integration must hand off execution to
-    the COO/c-level contract.
+    the COO/aiox-workspace contract.
   read_paths:
     - workspace/
     - workspace/_templates/

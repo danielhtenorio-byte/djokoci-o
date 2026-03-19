@@ -104,13 +104,13 @@ def main() -> int:
     config = read_yaml(squad_path / "config.yaml")
     level = get_workspace_level(config)
     template_namespace = get_template_namespace(config)
-    c_level_exists = (repo_root / "squads" / "c-level").exists()
+    c_level_exists = (repo_root / "squads" / "aiox-workspace").exists()
 
     if level not in LEVELS:
         issues.append("workspace_integration.level missing or invalid")
 
     if level in {"controlled_runtime_consumer", "workspace_first"} and not c_level_exists:
-        issues.append("controlled_runtime_consumer/workspace_first require squads/c-level to exist")
+        issues.append("controlled_runtime_consumer/workspace_first require squads/aiox-workspace to exist")
 
     text_files = collect_text_files(squad_path)
     canonical_outputs: Set[str] = set()

@@ -46,7 +46,7 @@ const DIRECTORIES = [
 const WORKSPACE_LEVELS = new Set(['none', 'read_only', 'controlled_runtime_consumer', 'workspace_first']);
 
 function hasCLevelSquad() {
-  return fs.existsSync(path.join(SQUADS_BASE, 'c-level'));
+  return fs.existsSync(path.join(SQUADS_BASE, 'aiox-workspace'));
 }
 
 // ═══════════════════════════════════════════════════════════════════════════
@@ -255,7 +255,7 @@ Creates files: README.md, config.yaml`);
   if ((workspaceLevel === 'controlled_runtime_consumer' || workspaceLevel === 'workspace_first') && !hasCLevelSquad()) {
     outputError(
       'MISSING_C_LEVEL',
-      'controlled_runtime_consumer and workspace_first require squads/c-level to exist',
+      'controlled_runtime_consumer and workspace_first require squads/aiox-workspace to exist',
       { received: workspaceLevel }
     );
     process.exit(1);

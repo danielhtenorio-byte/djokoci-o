@@ -70,7 +70,7 @@ def find_squads_root() -> Path:
 
 
 def has_c_level(squads_root: Path) -> bool:
-    return (squads_root / "c-level").exists()
+    return (squads_root / "aiox-workspace").exists()
 
 
 def count_files(directory: Path, patterns: List[str] = ["*.md", "*.yaml", "*.yml"]) -> int:
@@ -305,15 +305,15 @@ def validate_structure(squad_path: Path) -> Dict[str, Any]:
                         result["checks"].append({
                             "id": "T1-WSP-003A",
                             "status": "pass",
-                            "message": "squads/c-level exists for advanced workspace integration"
+                            "message": "squads/aiox-workspace exists for advanced workspace integration"
                         })
                     else:
                         result["checks"].append({
                             "id": "T1-WSP-003A",
                             "status": "fail",
-                            "message": f"Level '{workspace_level}' requires squads/c-level to exist"
+                            "message": f"Level '{workspace_level}' requires squads/aiox-workspace to exist"
                         })
-                        result["blocking_issues"].append("advanced workspace integration requires squads/c-level")
+                        result["blocking_issues"].append("advanced workspace integration requires squads/aiox-workspace")
                         result["passed"] = False
 
                     handoff_found = False
@@ -321,7 +321,7 @@ def validate_structure(squad_path: Path) -> Dict[str, Any]:
                         if file.suffix.lower() not in [".md", ".yaml", ".yml"]:
                             continue
                         content = file.read_text(encoding='utf-8', errors='ignore')
-                        if any(token in content for token in ["@coo", "COO", "c-level", "workspace-handoff.yaml"]):
+                        if any(token in content for token in ["@coo", "COO", "aiox-workspace", "workspace-handoff.yaml"]):
                             handoff_found = True
                             break
 
@@ -329,15 +329,15 @@ def validate_structure(squad_path: Path) -> Dict[str, Any]:
                         result["checks"].append({
                             "id": "T1-WSP-003",
                             "status": "pass",
-                            "message": "Workspace write integration delegates to COO/c-level"
+                            "message": "Workspace write integration delegates to COO/aiox-workspace"
                         })
                     else:
                         result["checks"].append({
                             "id": "T1-WSP-003",
                             "status": "fail",
-                            "message": f"Level '{workspace_level}' requires explicit COO/c-level handoff"
+                            "message": f"Level '{workspace_level}' requires explicit COO/aiox-workspace handoff"
                         })
-                        result["blocking_issues"].append("workspace write integration missing COO/c-level handoff")
+                        result["blocking_issues"].append("workspace write integration missing COO/aiox-workspace handoff")
                         result["passed"] = False
 
                 if workspace_level == "workspace_first":

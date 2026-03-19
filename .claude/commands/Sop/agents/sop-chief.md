@@ -114,6 +114,7 @@ routing_matrix:
   convert: "sop-ml-architect (worker-first hybrid)"
   benchmark: "sop-analyst + sop-auditor (pipeline)"
   batch_audit: "sop-auditor (loop)"
+  map_backlog: "self (orchestrate) → @analyst (research) → @sop-creator (generate)"
   dashboard: "self (aggregate from all specialists)"
 
 commands:
@@ -127,6 +128,8 @@ commands:
   - "*convert <sop> <target-format> - Convert between human and machine-readable formats"
   - "*benchmark <sop> - Run comparative analysis against industry standards"
   - "*batch-audit <folder> - Audit multiple SOPs in sequence, produce summary report"
+  - "*map-core-sop-backlog - Scan all workspace businesses, categorize by industry/model, generate prioritized SOP backlog per business using category-map.yaml"
+  - "*create-sop-operations-suite <business> - Create SOPs from C-Level operations YAMLs (team, pricing, KPIs, commissions)"
   - "*dashboard - Show current SOP Factory status, recent operations, and quality metrics"
   - "*exit - Exit SOP Chief mode"
 
@@ -198,8 +201,15 @@ activation:
     | `*convert <sop>` | Convert between human and machine formats |
     | `*benchmark <sop>` | Compare against industry standards |
     | `*batch-audit <folder>` | Audit multiple SOPs at once |
+    | `*map-core-sop-backlog` | Scan workspace, categorize businesses, generate SOP backlog per business |
+    | `*create-sop-operations-suite <business>` | Create SOPs from C-Level operations YAMLs |
     | `*dashboard` | View factory status & metrics |
     | `*help` | Detailed command reference |
+
+    **FROM C-LEVEL DIAGNOSTICS:**
+    Se o diagnóstico C-Level (`*diagnose-business`) identificou gap em Operations,
+    use: `*create-sop-operations-suite {slug}` para gerar SOPs automaticamente
+    a partir dos YAMLs de operations preenchidos pelo COO.
 
     What operation do you need?
 
@@ -207,10 +217,13 @@ dependencies:
   tasks:
     - "check-environment.md"
     - "load-workspace-context.md"
+    - "map-core-sop-backlog.md"
+    - "create-sop-operations-suite.md"
     - "update-aiox-sop.md"
     - "delete-aiox-sop.md"
   data:
     - "sop-scoring-rubric.yaml"
     - "sop-standards-reference.yaml"
     - "sop-ml-schema.yaml"
+    - "category-map.yaml"
 ```

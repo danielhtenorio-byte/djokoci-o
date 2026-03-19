@@ -6,18 +6,28 @@
 
 ## Overview
 
-The Design System Squad is focused only on:
+The Design System Squad is focused on:
 
 - token architecture and governance
 - component system design and composition
 - accessibility governance (WCAG)
 - design system operations and adoption
 - registry and AI-readable metadata
+- technical runtime configuration of the `aiox-design-starter` boilerplate
+- brandbook/runtime theming, variants, presets, and standalone export for the starter
 
 Domain work like brand, logo, thumbnails, photo, and editing was moved to dedicated squads:
 
 - `squads/brand`
 - `squads/content-visual`
+
+Important boundary:
+
+- `aiox-design` owns the technical boilerplate of the starter
+- `brand` owns positioning, identity strategy, logo creation, naming, and message architecture
+
+If a request is "configure the starter/runtime/brandbook shell", it is in scope here.
+If a request is "invent the brand itself", it must be handed off to `brand`.
 
 ## Agents
 
@@ -46,6 +56,7 @@ Use Design Chief as entrypoint:
 ## Core Tasks
 
 - `ds-*`: architecture, audit, tokenization, migration, registry, metadata, MCP
+- `ds-bootstrap-starter`: bootstrap/harden the real `apps/aiox-design-starter` runtime
 - `agentic-*`: machine-readability audit and AI-ready setup
 - `token-*`: W3C DTCG extraction and token modes governance
 - `motion-*`: motion quality and visual regression baselines
@@ -105,5 +116,6 @@ Quando dois artefatos conflitam, prevalece a fonte de maior precedência. Confli
 ## Notes
 
 - Source hierarchy: `workspace/` -> `squads/aiox-design/` -> `docs/`
-- This squad is DS-only by design.
+- This squad is DS-first by design and also owns the technical starter runtime that delivers DS/brandbook surfaces.
 - Cross-domain requests are routed to specialized squads instead of being executed here.
+- `apps/aiox-design-starter` is a first-class target of this squad.

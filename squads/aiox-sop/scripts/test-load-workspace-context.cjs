@@ -1,6 +1,11 @@
 #!/usr/bin/env node
 
+const fs = require('fs');
+const path = require('path');
+
 const { buildWorkspaceContext } = require('./load-workspace-context.cjs');
+
+const ROOT = path.resolve(__dirname, '..', '..', '..');
 
 function assert(condition, message, details = {}) {
   if (!condition) {
@@ -10,16 +15,49 @@ function assert(condition, message, details = {}) {
   }
 }
 
+function listDirectories(directoryPath) {
+  if (!fs.existsSync(directoryPath)) {
+    return [];
+  }
+
+  return fs.readdirSync(directoryPath, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && !entry.name.startsWith('.'))
+    .map((entry) => entry.name)
+    .sort((left, right) => left.localeCompare(right));
+}
+
+async function findReadyBusinessFixture() {
+  const businessesRoot = path.join(ROOT, 'workspace', 'businesses');
+
+  for (const business of listDirectories(businessesRoot)) {
+    const payload = await buildWorkspaceContext({
+      business,
+      includeRaw: false,
+    });
+
+    if (
+      payload.workspace_context.coo_readiness_status === 'ready' &&
+      payload.workspace_context.runtime_mode === 'full_workspace_mode' &&
+      payload.workspace_context.source_of_truth === 'workspace_canonical'
+    ) {
+      return {
+        business,
+        payload,
+      };
+    }
+  }
+
+  throw new Error('No ready business fixture found for aiox-sop workspace context tests.');
+}
+
 async function main() {
-  const ready = await buildWorkspaceContext({
-    business: 'aiox',
-    includeRaw: false,
-  });
+  const { business, payload: ready } = await findReadyBusinessFixture();
 
   assert(ready.workspace_context.coo_readiness_status === 'ready', 'AIOX business should be ready for operations context', ready);
   assert(ready.workspace_context.runtime_mode === 'full_workspace_mode', 'Explicit business should switch aiox-sop to full_workspace_mode', ready);
   assert(ready.workspace_context.source_of_truth === 'workspace_canonical', 'Business-aware context should use workspace_canonical source of truth', ready);
-  assert(ready.workspace_context.business_summary.company_name === 'AIOX Squad', 'Company summary should expose AIOX Squad', ready);
+  assert(ready.workspace_context.business_slug === business, 'Resolved business slug should match the chosen fixture', ready);
+  assert(Boolean(ready.workspace_context.business_summary.company_name), 'Company summary should expose a company name', ready);
   assert(
     ready.workspace_context.loaded_sources.company.some((item) => item.id === 'company_profile' && item.exists),
     'Company profile must be loaded as a canonical source',

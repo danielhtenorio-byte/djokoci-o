@@ -4,7 +4,7 @@ Enterprise-aware SOP creation and audit squad that remains portable when shared.
 
 ## Operating Contract
 
-- Shared default is fail-closed. The squad must not assume `enterprise` just because `workspace/`, `c-level`, or `pro` exist.
+- Shared default is fail-closed. The squad must not assume `enterprise` just because `workspace/`, `aiox-workspace`, or `pro` exist.
 - The runtime source of truth is resolved by `scripts/resolve-environment-contract.cjs`.
 - When canonical readiness is not proven, the squad stays in `portable_docs_mode` and uses `docs/squad/aiox-sop/operational-projection.yaml`.
 - When an explicit `--business=<slug>` is provided and the COO resolves `operations` readiness, the squad may enter `full_workspace_mode`.

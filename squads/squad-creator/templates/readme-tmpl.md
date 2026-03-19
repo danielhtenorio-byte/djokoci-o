@@ -187,7 +187,7 @@ sections:
       - `scripts/bootstrap-*-workspace.sh` (if `workspace_first`)
       - `scripts/validate-*-essentials.sh` (if `workspace_first`)
       - `workspace-handoff.yaml` for `COO` (if `controlled_runtime_consumer` or `workspace_first`)
-      - `squads/c-level/` present in the repo (if `controlled_runtime_consumer` or `workspace_first`)
+      - `squads/aiox-workspace/` present in the repo (if `controlled_runtime_consumer` or `workspace_first`)
 
   - id: getting-started
     title: Getting Started Guide

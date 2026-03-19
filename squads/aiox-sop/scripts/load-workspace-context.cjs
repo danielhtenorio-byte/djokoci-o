@@ -8,7 +8,7 @@ const ROOT = path.resolve(__dirname, '..', '..', '..');
 
 const {
   resolveSquadWorkspaceReadiness,
-} = require(path.join(ROOT, 'squads', 'c-level', 'scripts', 'resolve-squad-workspace-readiness.cjs'));
+} = require(path.join(ROOT, 'squads', 'aiox-workspace', 'scripts', 'resolve-squad-workspace-readiness.cjs'));
 
 const {
   resolveEnvironmentContract,

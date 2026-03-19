@@ -17,11 +17,11 @@ task:
 
 ## Objetivo
 
-Editar `app/app/globals.css` para substituir os tokens default do shadcn pelos tokens mapeados do Figma, mantendo a estrutura do arquivo intacta.
+Editar `src/app/globals.css` para substituir os tokens default do shadcn pelos tokens mapeados do Figma, mantendo a estrutura do arquivo intacta.
 
 ## Target File
 
-`app/app/globals.css`
+`src/app/globals.css`
 
 ## Estrutura Atual do globals.css
 
@@ -146,7 +146,7 @@ Verificar que o CSS resultante e valido:
 
 ## Output
 
-- `app/app/globals.css` modificado com novos tokens
+- `src/app/globals.css` modificado com novos tokens
 - Log de mudancas: quais tokens foram substituidos, quais adicionados, quais mantidos
 
 ## Related Checklists

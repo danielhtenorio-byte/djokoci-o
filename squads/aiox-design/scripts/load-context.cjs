@@ -6,7 +6,7 @@ const yaml = require('js-yaml');
 
 const resolver = require('./design-system/resolve_business_design_system.cjs');
 const runtimePaths = require('./runtime-paths.cjs');
-const { resolveSquadWorkspaceReadiness } = require('../../c-level/scripts/resolve-squad-workspace-readiness.cjs');
+const { resolveSquadWorkspaceReadiness } = require('../../aiox-workspace/scripts/resolve-squad-workspace-readiness.cjs');
 
 const ROOT = process.cwd();
 const COMMON_COMPONENT_DIR_KEYS = [
@@ -38,8 +38,11 @@ const COMMON_BLUEPRINT_PATTERNS = [
 ];
 
 function fail(message) {
-  console.error(`ERROR: ${message}`);
-  process.exit(1);
+  if (require.main === module) {
+    console.error(`ERROR: ${message}`);
+    process.exit(1);
+  }
+  throw new Error(message);
 }
 
 function parseArgs(argv) {
