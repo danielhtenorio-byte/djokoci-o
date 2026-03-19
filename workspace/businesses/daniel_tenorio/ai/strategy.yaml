@@ -1,83 +1,85 @@
----
-# AI/STRATEGY.YAML — Daniel Tenorio (Telemedicina USA)
-# ETL Deep Pass (v1) — call vendas + perfil + instalacao
 metadata:
-  version: "2.0"
-  company_name: "Marca de Telemedicina USA"
-  product_name: "daniel_tenorio"
-  status: "IN_PROGRESS"
-  last_updated: "2026-03-14"
-  owner: "Daniel Tenorio (CEO)"
-  notes: |
-    Daniel quer implementar IA desde o dia zero do novo negocio.
-    Visao: 'Nao faz sentido sair contratando loucamente se daqui 2 anos tudo muda.'
-    Meta: substituir 15-20 contratacoes por agentes de IA.
-    Quer um 'diretor de tecnologia virtual' via AIOX.
+  version: '2.0'
+  company_name: Marca de Telemedicina USA
+  product_name: daniel_tenorio
+  status: IN_PROGRESS
+  last_updated: '2026-03-14'
+  owner: Daniel Tenorio (CEO)
+  notes: 'Daniel quer implementar IA desde o dia zero do novo negocio.
 
+    Visao: ''Nao faz sentido sair contratando loucamente se daqui 2 anos tudo muda.''
+
+    Meta: substituir 15-20 contratacoes por agentes de IA.
+
+    Quer um ''diretor de tecnologia virtual'' via AIOX.
+
+    '
 strategy_scope:
   primary_objectives:
-    - "Operar telemedicina com time enxuto (IA substituindo contratacoes)"
-    - "CTO virtual — mapear e construir plataforma propria via agentes"
-    - "Automatizar processos replicaveis (spy, campanhas, paginas, copy)"
-    - "Enriquecer dados do quiz de pacientes antes da consulta medica"
+  - Operar telemedicina com time enxuto (IA substituindo contratacoes)
+  - CTO virtual — mapear e construir plataforma propria via agentes
+  - Automatizar processos replicaveis (spy, campanhas, paginas, copy)
+  - Enriquecer dados do quiz de pacientes antes da consulta medica
   target_capabilities:
-    - "Gestao de campanhas de native ads (automatizar spy, subir campanha, clonar pagina)"
-    - "Social media (area nova — 100% via IA)"
-    - "Blog/conteudo (area nova — 100% via IA)"
-    - "Atendimento ao cliente (chatbot, FAQ, triagem)"
-    - "Enriquecimento de dados de pacientes (quiz → IA → medico)"
-    - "Mapeamento de plataforma propria de telemedicina"
-  autonomy_level: "high — Daniel quer operacao 'praticamente inteira com AIOS'"
+  - Gestao de campanhas de native ads (automatizar spy, subir campanha, clonar pagina)
+  - Social media (area nova — 100% via IA)
+  - Blog/conteudo (area nova — 100% via IA)
+  - Atendimento ao cliente (chatbot, FAQ, triagem)
+  - Enriquecimento de dados de pacientes (quiz → IA → medico)
+  - Mapeamento de plataforma propria de telemedicina
+  autonomy_level: high — Daniel quer operacao 'praticamente inteira com AIOS'
   constraints:
-    budget_monthly: FILL_THIS # Caixa forte em USD — sem restricao aparente
-    risk_tolerance: "Medio-alto — pivotando, aceita risco"
+    budget_monthly: FILL_THIS
+    risk_tolerance: Medio-alto — pivotando, aceita risco
     compliance:
-      - "HIPAA (dados de saude nos EUA)"
-      - "Regulamentacao de telemedicina por estado"
-      - "FDA (medicamentos)"
-
+    - HIPAA (dados de saude nos EUA)
+    - Regulamentacao de telemedicina por estado
+    - FDA (medicamentos)
 use_cases:
   priority_1:
-    name: "Automatizar processos de afiliacao (legado — transferir para telemedicina)"
-    description: "Spy, subir campanha, clonar pagina, minerar anuncio — todos 100% replicaveis"
-    success_metric: "Processos rodando sem intervencao humana"
-    owner: "Daniel Tenorio"
+    name: Automatizar processos de afiliacao (legado — transferir para telemedicina)
+    description: Spy, subir campanha, clonar pagina, minerar anuncio — todos 100% replicaveis
+    success_metric: Processos rodando sem intervencao humana
+    owner: Daniel Tenorio
   priority_2:
-    name: "Enriquecimento de dados do quiz de pacientes"
-    description: |
-      Paciente preenche quiz de saude. IA enriquece informacoes antes da consulta.
+    name: Enriquecimento de dados do quiz de pacientes
+    description: 'Paciente preenche quiz de saude. IA enriquece informacoes antes da consulta.
+
       Medico recebe base de dados + possiveis abordagens.
+
       Resultado: consulta mais objetiva e eficiente.
-    success_metric: "Tempo de consulta reduzido, satisfacao do paciente"
-    owner: "Daniel Tenorio"
-    note: "Ideia levantada na call de vendas — vendedor confirmou viabilidade"
+
+      '
+    success_metric: Tempo de consulta reduzido, satisfacao do paciente
+    owner: Daniel Tenorio
+    note: Ideia levantada na call de vendas — vendedor confirmou viabilidade
   priority_3:
-    name: "CTO virtual — mapear plataforma propria"
-    description: |
-      Daniel quer um 'diretor de tecnologia' via IA que mapeie a plataforma
+    name: CTO virtual — mapear plataforma propria
+    description: 'Daniel quer um ''diretor de tecnologia'' via IA que mapeie a plataforma
+
       propria de telemedicina (integracao com rede de medicos, farmacia, etc.)
+
       Para ter equity, precisa de plataforma propria (nao depender de fee terceiros).
-    success_metric: "Blueprint tecnico da plataforma mapeado"
-    owner: "Daniel Tenorio"
-    daniel_quote: "Se eu tiver um diretor de tecnologia aqui, alguns agentes, talvez ele consiga mapear essa plataforma"
+
+      '
+    success_metric: Blueprint tecnico da plataforma mapeado
+    owner: Daniel Tenorio
+    daniel_quote: Se eu tiver um diretor de tecnologia aqui, alguns agentes, talvez ele consiga mapear essa plataforma
   priority_4:
-    name: "Social media + blog + atendimento (areas novas)"
-    description: "Ativar areas que nao existiam na afiliacao — 100% via IA"
-    success_metric: "Areas operacionais sem contratacoes dedicadas"
-    owner: "Daniel Tenorio"
-
+    name: Social media + blog + atendimento (areas novas)
+    description: Ativar areas que nao existiam na afiliacao — 100% via IA
+    success_metric: Areas operacionais sem contratacoes dedicadas
+    owner: Daniel Tenorio
 model_policy:
-  preferred_provider: FILL_THIS # Pos-imersao
+  preferred_provider: FILL_THIS
   default_model: FILL_THIS
-  note: "OpenRouter configurado na instalacao — acesso a multiplos providers"
-
+  note: OpenRouter configurado na instalacao — acesso a multiplos providers
 agent_topology:
-  orchestration_pattern: "AIOX (pos-imersao)"
-  specialist_squads: FILL_THIS # A definir na imersao
-  human_in_the_loop: "Daniel como revisor final — 'revisar a informacao que a IA cria'"
-
+  orchestration_pattern: AIOX (pos-imersao)
+  specialist_squads: FILL_THIS
+  human_in_the_loop: Daniel como revisor final — 'revisar a informacao que a IA cria'
 cross_references:
   related_templates:
-    - "tech/strategy.yaml"
-    - "tech/stack.yaml"
-    - "operations/team-structure.yaml"
+  - tech/strategy.yaml
+  - tech/stack.yaml
+  - operations/team-structure.yaml

@@ -1,49 +1,38 @@
----
-# BRANDSCRIPT.YAML — Telemedicina USA (Daniel Tenorio)
-# StoryBrand framework — marca em construcao
 metadata:
-  version: "1.0"
-  product_name: "telehealth_usa"
-  status: "IN_PROGRESS"
-  last_updated: "2026-03-14"
-  framework: "StoryBrand (Donald Miller)"
-
+  version: '1.0'
+  product_name: telehealth_usa
+  status: IN_PROGRESS
+  last_updated: '2026-03-14'
+  framework: StoryBrand (Donald Miller)
 character:
-  who: "Consumidor americano que precisa de tratamento medico (emagrecimento, saude)"
-  wants: "Acesso rapido e conveniente a tratamento sem burocracia do sistema tradicional"
-
+  who: Consumidor americano que precisa de tratamento medico (emagrecimento, saude)
+  wants: Acesso rapido e conveniente a tratamento sem burocracia do sistema tradicional
 problem:
-  external: "Sistema de saude americano e caro, demorado e burocratico"
-  internal: "Frustacao com a dificuldade de conseguir tratamento simples"
-  philosophical: "Todos deveriam ter acesso facil a cuidados de saude"
-  villain: "Burocracia do sistema de saude + custo proibitivo de consultas presenciais"
-
+  external: Sistema de saude americano e caro, demorado e burocratico
+  internal: Frustacao com a dificuldade de conseguir tratamento simples
+  philosophical: Todos deveriam ter acesso facil a cuidados de saude
+  villain: Burocracia do sistema de saude + custo proibitivo de consultas presenciais
 guide:
-  empathy: "Entendemos que cuidar da saude nao deveria ser complicado"
-  authority: FILL_THIS # Marca em construcao — credenciais medicas e regulatorias
-
+  empathy: Entendemos que cuidar da saude nao deveria ser complicado
+  authority: FILL_THIS
 plan:
-  step_1: "Responda o quiz de qualificacao (3-5 minutos)"
-  step_2: "Realize a consulta com medico licenciado via telemedicina"
-  step_3: "Receba prescricao e medicamento entregue na sua porta"
-
+  step_1: Responda o quiz de qualificacao (3-5 minutos)
+  step_2: Realize a consulta com medico licenciado via telemedicina
+  step_3: Receba prescricao e medicamento entregue na sua porta
 call_to_action:
-  direct: FILL_THIS # A PREENCHER NA IMERSAO
-  transitional: FILL_THIS # A PREENCHER NA IMERSAO
-
+  direct: FILL_THIS
+  transitional: FILL_THIS
 failure:
   if_they_dont_act:
-    - "Continua adiando tratamento por burocracia"
-    - "Gasta mais no longo prazo"
-    - "Saude piora sem intervencao adequada"
-
+  - Continua adiando tratamento por burocracia
+  - Gasta mais no longo prazo
+  - Saude piora sem intervencao adequada
 success:
   if_they_act:
-    - "Tratamento iniciado em horas (nao semanas)"
-    - "Medicamento entregue sem sair de casa"
-    - "Acesso continuo a medico via telemedicina"
-    - "Melhora de saude mensuravel"
-
+  - Tratamento iniciado em horas (nao semanas)
+  - Medicamento entregue sem sair de casa
+  - Acesso continuo a medico via telemedicina
+  - Melhora de saude mensuravel
 transformation:
-  from: "Pessoa frustrada com burocracia de saude, adiando tratamento"
-  to: "Pessoa em tratamento ativo, conveniente e acessivel"
+  from: Pessoa frustrada com burocracia de saude, adiando tratamento
+  to: Pessoa em tratamento ativo, conveniente e acessivel

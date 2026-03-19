@@ -1,24 +1,22 @@
----
-# IDEOLOGICAL-PERSONA.YAML — Daniel Tenorio
-# Status: SKELETON
 metadata:
-  version: "1.0"
-  status: "SKELETON"
-  updated_at: "2026-03-14"
-
+  version: '1.0'
+  status: SKELETON
+  updated_at: '2026-03-14'
 founder_ideology:
   core_beliefs:
-    - "IA vai transformar TUDO em 2-3 anos"
-    - "Construir equity e a unica coisa que importa"
-    - "Contratacao massiva nao faz sentido no mundo da IA"
-    - "Processos replicaveis devem ser automatizados"
-    - "Maturidade financeira permite decisoes melhores"
+  - IA vai transformar TUDO em 2-3 anos
+  - Construir equity e a unica coisa que importa
+  - Contratacao massiva nao faz sentido no mundo da IA
+  - Processos replicaveis devem ser automatizados
+  - Maturidade financeira permite decisoes melhores
+  worldview_summary: 'Daniel ve o mundo como pragmatico: o que nao constroi equity e areia movediça.
 
-  worldview_summary: |
-    Daniel ve o mundo como pragmatico: o que nao constroi equity e areia movediça.
     Nao tem ego sobre o modelo atual — reconhece que precisa mudar.
+
     Acredita que IA e o multiplicador que permite operar com time enxuto.
+
     Visao de longo prazo (4-5 anos) para construir e vender.
 
+    '
 brand_ideology:
-  note: "Marca em construcao. Ideologia de marca a definir na imersao."
+  note: Marca em construcao. Ideologia de marca a definir na imersao.

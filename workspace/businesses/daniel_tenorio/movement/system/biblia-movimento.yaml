@@ -1,24 +1,18 @@
----
-# BIBLIA-MOVIMENTO.YAML — Daniel Tenorio (Telemedicina USA)
-# Status: SKELETON
 metadata:
-  version: "1.0"
-  status: "SKELETON"
-  updated_at: "2026-03-14"
-  note: "Marca em construcao. Movimento a construir pos-lancamento."
-
+  version: '1.0'
+  status: SKELETON
+  updated_at: '2026-03-14'
+  note: Marca em construcao. Movimento a construir pos-lancamento.
 movement:
-  name: FILL_THIS # A PREENCHER NA IMERSAO
-  thesis: "Telemedicina como futuro do acesso a saude — rapido, acessivel, digital"
-  manifesto: FILL_THIS # A PREENCHER NA IMERSAO
-
+  name: FILL_THIS
+  thesis: Telemedicina como futuro do acesso a saude — rapido, acessivel, digital
+  manifesto: FILL_THIS
   principles:
-    - "Saude nao deveria ser burocratica"
-    - "Tecnologia a servico do paciente"
-    - "Transparencia no processo e no preco"
-    - "Medicos reais, prescricoes reais, medicamentos reais"
-
+  - Saude nao deveria ser burocratica
+  - Tecnologia a servico do paciente
+  - Transparencia no processo e no preco
+  - Medicos reais, prescricoes reais, medicamentos reais
   anti_principles:
-    - "Contra: burocracia do sistema de saude tradicional"
-    - "Contra: consultas desnecessariamente caras"
-    - "Contra: dificuldade de acesso a tratamento"
+  - 'Contra: burocracia do sistema de saude tradicional'
+  - 'Contra: consultas desnecessariamente caras'
+  - 'Contra: dificuldade de acesso a tratamento'

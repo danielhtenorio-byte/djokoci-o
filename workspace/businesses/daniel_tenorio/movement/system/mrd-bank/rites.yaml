@@ -1,12 +1,8 @@
----
-# RITES.YAML — Daniel Tenorio
-# Status: SKELETON
 metadata:
-  version: "1.0"
-  status: "SKELETON"
-  updated_at: "2026-03-14"
-
+  version: '1.0'
+  status: SKELETON
+  updated_at: '2026-03-14'
 rites:
-  note: "Marca em construcao. Ritos a definir pos-lancamento."
+  note: Marca em construcao. Ritos a definir pos-lancamento.
   patient_rites: FILL_THIS
   team_rites: FILL_THIS

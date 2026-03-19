@@ -1,50 +1,40 @@
----
-# TECH/STACK.YAML — Daniel Tenorio (Telemedicina USA)
-# ETL Deep Pass (v1) — instalacao (108 mins)
 metadata:
-  version: "2.0"
-  company_name: "Marca de Telemedicina USA"
-  product_name: "daniel_tenorio"
-  status: "IN_PROGRESS"
-  last_updated: "2026-03-14"
-  owner: "Daniel Tenorio (CEO)"
-  notes: |
-    Stack basico configurado na sessao de instalacao.
+  version: '2.0'
+  company_name: Marca de Telemedicina USA
+  product_name: daniel_tenorio
+  status: IN_PROGRESS
+  last_updated: '2026-03-14'
+  owner: Daniel Tenorio (CEO)
+  notes: 'Stack basico configurado na sessao de instalacao.
+
     Daniel e leigo em programacao. Stack de produto a definir.
 
+    '
 stack:
-  # Stack ATUAL (afiliacao — sera migrado)
   current_operations:
-    ads: "Native ads platforms (core competency)"
-    pages: "Landing pages criadas por programador do time"
-    tracking: FILL_THIS # Pixel, trackers — A PREENCHER
-    spy: "Ferramentas de spy para native ads"
-
-  # Stack INSTALADO (instalacao AIOX)
+    ads: Native ads platforms (core competency)
+    pages: Landing pages criadas por programador do time
+    tracking: FILL_THIS
+    spy: Ferramentas de spy para native ads
   aiox_infrastructure:
-    vps: "Azure (Linux, 4-8GB RAM)"
-    ai_api: "OpenRouter (basico, ~$10/mes)"
-    vpn: "Tailscale (conecta Mac local ↔ VPS)"
-    chatbot: "OpenClaw (open source, porta 19888)"
-    ide: "Claude Code (instalado, plano pago)"
-
-  # Stack NECESSARIO (telemedicina — a construir)
+    vps: Azure (Linux, 4-8GB RAM)
+    ai_api: OpenRouter (basico, ~$10/mes)
+    vpn: Tailscale (conecta Mac local ↔ VPS)
+    chatbot: OpenClaw (open source, porta 19888)
+    ide: Claude Code (instalado, plano pago)
   telehealth_needed:
-    platform: "Integracao com rede de medicos + farmacia (terceiros → propria)"
-    quiz: "Plataforma de quiz de qualificacao de pacientes"
-    payments: FILL_THIS # Processamento de pagamentos USA
-    ehr: FILL_THIS # Electronic Health Records
-    pharmacy: FILL_THIS # Integracao com farmacia para entrega
-    compliance: "HIPAA, FDA, regulamentacao por estado"
-
+    platform: Integracao com rede de medicos + farmacia (terceiros → propria)
+    quiz: Plataforma de quiz de qualificacao de pacientes
+    payments: FILL_THIS
+    ehr: FILL_THIS
+    pharmacy: FILL_THIS
+    compliance: HIPAA, FDA, regulamentacao por estado
 code_standards:
-  note: "Daniel e leigo em programacao. Standards a definir com CTO virtual (IA)."
-
+  note: Daniel e leigo em programacao. Standards a definir com CTO virtual (IA).
 infrastructure:
-  cloud_provider: "Azure (VPS atual)"
-  note: "Infraestrutura minima. Escala a definir com plataforma propria."
-
+  cloud_provider: Azure (VPS atual)
+  note: Infraestrutura minima. Escala a definir com plataforma propria.
 cross_references:
   related_templates:
-    - "tech/strategy.yaml"
-    - "ai/strategy.yaml"
+  - tech/strategy.yaml
+  - ai/strategy.yaml
