@@ -1,0 +1,79 @@
+version: 2
+language: "pt-BR"
+early_access: false
+
+reviews:
+  profile: "assertive"
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  abort_on_close: true
+
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - "main"
+      - "develop"
+
+  path_filters:
+    - "!**/node_modules/**"
+    - "!**/dist/**"
+    - "!**/build/**"
+    - "!**/coverage/**"
+    - "!**/*.min.js"
+    - "!**/package-lock.json"
+    - "!**/yarn.lock"
+
+  path_instructions:
+    - path: "workspace/businesses/**/*.yaml"
+      instructions: |
+        Business workspace YAML artifacts synced from Supabase.
+        VALIDATE:
+        - YAML structure integrity
+        - No sensitive credentials hardcoded
+        - Consistent field naming across artifacts
+        SKIP:
+        - Style preferences for YAML formatting
+
+    - path: "squads/**"
+      instructions: |
+        AIOX Squad definitions.
+        VALIDATE:
+        - Agent definitions follow AIOX schema
+        - No hardcoded secrets or tokens
+        SKIP:
+        - Internal AIOX framework conventions
+
+    - path: ".github/workflows/**"
+      instructions: |
+        GitHub Actions workflows.
+        CRITICAL:
+        - Hardcoded secrets or tokens
+        - Permissions too broad (avoid write-all)
+        HIGH:
+        - Missing timeout-minutes
+        - Pinned action versions
+
+    - path: "**/*.yaml"
+      instructions: |
+        YAML configuration files.
+        CRITICAL:
+        - Hardcoded API keys or secrets
+        HIGH:
+        - Malformed YAML structure
+        MEDIUM:
+        - Missing required fields
+
+chat:
+  auto_reply: true
+
+knowledge_base:
+  learnings:
+    scope: "auto"
+  issues:
+    scope: "auto"
+  pull_requests:
+    scope: "auto"
