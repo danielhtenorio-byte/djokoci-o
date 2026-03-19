@@ -1,8 +1,0 @@
-name: NAD+
-slug: nad
-offer_core:
-  product_name: NAD+ Injection/Nasal - Anti-Aging and Longevity
-  delivery_model: Subscription
-offer_structure:
-  front_end:
-    price: $350

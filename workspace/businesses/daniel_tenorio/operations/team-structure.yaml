@@ -1,75 +1,72 @@
+---
+# TEAM-STRUCTURE.YAML — Daniel Tenorio Org Design
+# ETL Deep Pass (v1) — perfil + call vendas + instalacao
+# Status: 65% Complete
 metadata:
-  version: '2.0'
-  product_name: daniel_tenorio
-  status: 65% Complete
-  last_updated: '2026-03-14'
-  owner: Daniel Tenorio
+  version: "2.0"
+  product_name: "daniel_tenorio"
+  status: "65% Complete"
+  last_updated: "2026-03-14"
+  owner: "Daniel Tenorio"
+
 current_team:
-  total_headcount: 6-15 pessoas (time remoto)
-  hq: Maceio, AL
-  growth_trajectory: Tinha 30-40 no Brasil, enxugou para focar em EUA. Agora 6-15 remotos.
+  total_headcount: "6-15 pessoas (time remoto)"
+  hq: "Maceio, AL"
+  growth_trajectory: "Tinha 30-40 no Brasil, enxugou para focar em EUA. Agora 6-15 remotos."
+
   leadership:
     ceo:
-      name: Daniel Tenorio
-      title: Fundador / CEO
-      role: Visao estrategica, decisao de pivo, compra de midia, operacao
-      type: Full-time / Founder
+      name: "Daniel Tenorio"
+      title: "Fundador / CEO"
+      role: "Visao estrategica, decisao de pivo, compra de midia, operacao"
+      type: "Full-time / Founder"
+
   key_roles:
     copywriters:
-      title: Copywriters
-      role: Criacao de copy para native ads e paginas
-      type: Full-time / Remoto
+      title: "Copywriters"
+      role: "Criacao de copy para native ads e paginas"
+      type: "Full-time / Remoto"
     video_editor:
-      title: Editor de Video
-      role: Edicao de video para anuncios
-      type: Full-time / Remoto
+      title: "Editor de Video"
+      role: "Edicao de video para anuncios"
+      type: "Full-time / Remoto"
     developer:
-      title: Programador
-      role: Construcao de paginas de venda e landing pages
-      type: Full-time / Remoto
+      title: "Programador"
+      role: "Construcao de paginas de venda e landing pages"
+      type: "Full-time / Remoto"
+
   locations:
-  - Maceio, AL (Daniel — HQ)
-  - Salvador, BA
-  - Sao Paulo, SP
-  - Fortaleza, CE
+    - "Maceio, AL (Daniel — HQ)"
+    - "Salvador, BA"
+    - "Sao Paulo, SP"
+    - "Fortaleza, CE"
+
   areas_to_activate_with_pivot:
-    note: 'Com o pivo para telemedicina, areas novas precisam ser ativadas.
-
+    note: |
+      Com o pivo para telemedicina, areas novas precisam ser ativadas.
       Estrategia: AIOX para substituir contratacoes de 15-20 pessoas.
-
-      '
     new_areas:
-    - area: Social Media
-      status: NAO_EXISTE
-      aiox_potential: Alto
-    - area: Blog / Conteudo / SEO
-      status: NAO_EXISTE
-      aiox_potential: Alto
-    - area: Atendimento ao Cliente
-      status: NAO_EXISTE
-      aiox_potential: Alto
-    - area: Outras Midias (alem native)
-      status: NAO_EXISTE
-      aiox_potential: Medio
-    - area: CTO / Diretor de Tecnologia
-      status: NAO_EXISTE
-      aiox_potential: Alto — CTO virtual via IA
-  founder_wearing_hats: 'Daniel: CEO + visao estrategica + compra de midia + decisao de pivo
+      - { area: "Social Media", status: "NAO_EXISTE", aiox_potential: "Alto" }
+      - { area: "Blog / Conteudo / SEO", status: "NAO_EXISTE", aiox_potential: "Alto" }
+      - { area: "Atendimento ao Cliente", status: "NAO_EXISTE", aiox_potential: "Alto" }
+      - { area: "Outras Midias (alem native)", status: "NAO_EXISTE", aiox_potential: "Medio" }
+      - { area: "CTO / Diretor de Tecnologia", status: "NAO_EXISTE", aiox_potential: "Alto — CTO virtual via IA" }
 
+  founder_wearing_hats: |
+    Daniel: CEO + visao estrategica + compra de midia + decisao de pivo
     Time: execucao de campanhas (copy, video, paginas)
-
     Gaps: CTO, Head de Produto, Social Media, Atendimento, Blog
 
-    '
 key_tools:
-  ads_platform: Native ads (plataformas de native ads)
-  automation: AIOX (pos-imersao)
-  vps: Azure (configurada na instalacao)
-  ai_api: OpenRouter (configurado)
-  vpn: Tailscale (configurado)
-  cloud_code: Instalado com plano pago
+  ads_platform: "Native ads (plataformas de native ads)"
+  automation: "AIOX (pos-imersao)"
+  vps: "Azure (configurada na instalacao)"
+  ai_api: "OpenRouter (configurado)"
+  vpn: "Tailscale (configurado)"
+  cloud_code: "Instalado com plano pago"
+
 cross_references:
   depends_on:
-  - company/company-profile.yaml
+    - "company/company-profile.yaml"
   feeds_into:
-  - operations/kpi-scorecards.yaml
+    - "operations/kpi-scorecards.yaml"

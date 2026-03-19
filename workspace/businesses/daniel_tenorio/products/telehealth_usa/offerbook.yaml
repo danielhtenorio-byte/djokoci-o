@@ -1,61 +1,63 @@
+---
+# OFFERBOOK.YAML — Telemedicina USA (Daniel Tenorio)
+# ETL Deep Pass (v1)
+# Status: SKELETON — produto em construcao
 metadata:
-  version: '1.0'
-  company_name: Marca de Telemedicina USA
-  status: SKELETON
-  last_updated: '2026-03-14'
-  source: ETL Deep Pass — call vendas
-  product_name: telehealth_usa
+  version: "1.0"
+  company_name: "Marca de Telemedicina USA"
+  status: "SKELETON"
+  last_updated: "2026-03-14"
+  source: "ETL Deep Pass — call vendas"
+  product_name: "telehealth_usa"
   completeness_percentage: 35
   etl_pass: 1
+
 posicionamento:
   oferta:
-    nome_produto: FILL_THIS
-    promessa: Acesso simplificado a tratamento medico via telemedicina
-    unique_selling_proposition: FILL_THIS
-    valor_ancoragem: FILL_THIS
+    nome_produto: FILL_THIS # Marca em registro de PI
+    promessa: "Acesso simplificado a tratamento medico via telemedicina"
+    unique_selling_proposition: FILL_THIS # A PREENCHER NA IMERSAO
+    valor_ancoragem: FILL_THIS # Preco de consulta/medicamento tradicional vs telemedicina
   autoridade:
-    especialista: Daniel Tenorio
-    titulos_qualificacoes: Um dos maiores players globais de native ads, ~R$100M em ads
-    resultados_somados: FILL_THIS
+    especialista: "Daniel Tenorio"
+    titulos_qualificacoes: "Um dos maiores players globais de native ads, ~R$100M em ads"
+    resultados_somados: FILL_THIS # Marca em construcao
+
 avatar:
-  frase_que_define_icp: FILL_THIS
+  frase_que_define_icp: FILL_THIS # A PREENCHER NA IMERSAO
   a_dor_central:
-    superficial: Quero emagrecer / cuidar da saude
-    real: Quero acesso rapido e acessivel a tratamento sem burocracia
-    profunda: FILL_THIS
+    superficial: "Quero emagrecer / cuidar da saude"
+    real: "Quero acesso rapido e acessivel a tratamento sem burocracia"
+    profunda: FILL_THIS # A PREENCHER NA IMERSAO
+
 problema_e_solucao:
-  problema_central: Sistema de saude americano e caro e burocratico para tratamentos comuns
+  problema_central: "Sistema de saude americano e caro e burocratico para tratamentos comuns"
   consequencias_se_nao_resolver:
-  - Atrasa tratamento por burocracia e custo
-  - Perde oportunidade de tratamento no momento certo
-  - Gasta mais no longo prazo por nao tratar proativamente
-  mecanismo_unico: 'Fluxo simplificado:
-
+    - "Atrasa tratamento por burocracia e custo"
+    - "Perde oportunidade de tratamento no momento certo"
+    - "Gasta mais no longo prazo por nao tratar proativamente"
+  mecanismo_unico: |
+    Fluxo simplificado:
     1. Lead chega via anuncio (native ads — core competency)
-
     2. Quiz de qualificacao (saude, condicoes, objetivos)
-
     3. Compra do medicamento
-
     4. Consulta com medico para prescricao
-
     5. Entrega do medicamento
-
     Diferencial: IA para enriquecimento do quiz antes da consulta medica
 
-    '
 proof_and_results:
-  depoimentos: FILL_THIS
+  depoimentos: FILL_THIS # Marca em construcao
   numeros:
-    founder_ad_spend: ~R$100M em native ads (2024)
-    founder_market_experience: Desde 2019 no digital
+    founder_ad_spend: "~R$100M em native ads (2024)"
+    founder_market_experience: "Desde 2019 no digital"
   beneficios_diretos:
     30_dias: FILL_THIS
     60_dias: FILL_THIS
     90_dias: FILL_THIS
   garantia:
-    tipo: FILL_THIS
+    tipo: FILL_THIS # A PREENCHER NA IMERSAO
+
 pricing:
-  ticket: FILL_THIS
-  modelo: Pagamento por tratamento (medicamento + consulta)
-  reference: 'Hims & Hers: $30-200/mes dependendo do tratamento'
+  ticket: FILL_THIS # A PREENCHER
+  modelo: "Pagamento por tratamento (medicamento + consulta)"
+  reference: "Hims & Hers: $30-200/mes dependendo do tratamento"

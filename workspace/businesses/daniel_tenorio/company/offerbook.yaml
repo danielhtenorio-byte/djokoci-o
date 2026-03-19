@@ -1,20 +1,26 @@
+---
+# OFFERBOOK INDEX — Daniel Tenorio
+# Este arquivo e um INDICE que aponta para offerbooks por produto.
+# Seguindo padrao AIOX: offerbooks canonicos ficam em products/{produto}/offerbook.yaml
 metadata:
-  version: '2.0'
-  company_name: Marca de Telemedicina USA
-  status: INDEX
-  last_updated: '2026-03-14'
-  note: Offerbook canonico esta em products/telehealth_usa/offerbook.yaml
+  version: "2.0"
+  company_name: "Marca de Telemedicina USA"
+  status: "INDEX"
+  last_updated: "2026-03-14"
+  note: "Offerbook canonico esta em products/telehealth_usa/offerbook.yaml"
   etl_pass: 1
+
 products:
   telehealth_usa:
-    name: Marca de Telemedicina USA
-    offerbook_path: products/telehealth_usa/offerbook.yaml
-    proof_path: products/telehealth_usa/proof.yaml
-    testimonials_path: products/telehealth_usa/testimonials.yaml
-    status: BUILDING
-    ticket: FILL_THIS
-    modelo: D2C Healthcare — quiz + consulta + prescricao + entrega
+    name: "Marca de Telemedicina USA"
+    offerbook_path: "products/telehealth_usa/offerbook.yaml"
+    proof_path: "products/telehealth_usa/proof.yaml"
+    testimonials_path: "products/telehealth_usa/testimonials.yaml"
+    status: "BUILDING"
+    ticket: FILL_THIS # A PREENCHER
+    modelo: "D2C Healthcare — quiz + consulta + prescricao + entrega"
+
   afiliacao_nutra:
-    name: Operacao de Afiliacao Nutra USA
-    status: SUNSETTING
-    note: Operacao em fase de encerramento — meta para bater e desligar em ~40 dias
+    name: "Operacao de Afiliacao Nutra USA"
+    status: "SUNSETTING"
+    note: "Operacao em fase de encerramento — meta para bater e desligar em ~40 dias"

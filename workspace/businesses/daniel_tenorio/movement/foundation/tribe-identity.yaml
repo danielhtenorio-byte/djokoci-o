@@ -1,43 +1,51 @@
+---
+# TRIBE-IDENTITY.YAML — Daniel Tenorio (Telemedicina USA)
+# ETL Deep Pass (v1) — inferido do mercado e call vendas
+# Status: SKELETON — marca em construcao, comunidade nao existe ainda
 metadata:
-  schema: daniel_tenorio.tribe_identity
-  version: '1.0'
-  status: SKELETON
-  updated_at: '2026-03-14'
-  note: Archetypes inferidos do mercado de telehealth USA. Validacao pendente — marca em construcao.
+  schema: "daniel_tenorio.tribe_identity"
+  version: "1.0"
+  status: "SKELETON"
+  updated_at: "2026-03-14"
+  note: "Archetypes inferidos do mercado de telehealth USA. Validacao pendente — marca em construcao."
+
 archetypes:
   archetype_1:
-    key: o_desesperado_para_emagrecer
-    label: O Desesperado para Emagrecer
+    key: "o_desesperado_para_emagrecer"
+    label: "O Desesperado para Emagrecer"
     weight: 35
-    description: Ja tentou dietas, exercicios, nada funcionou. Ouviu falar de Ozempic/Monjaro. Quer solucao medica.
-    motivation_core: Resultado rapido e comprovado — medicamento que funciona
-    main_fear: Nao conseguir acesso ao medicamento, ser enganado, efeitos colaterais
-    transformation: De frustrado com dietas para paciente em tratamento medico eficaz
-    trigger: Ver anuncio ou conteudo sobre Ozempic/Monjaro/emagrecimento via telemedicina
+    description: "Ja tentou dietas, exercicios, nada funcionou. Ouviu falar de Ozempic/Monjaro. Quer solucao medica."
+    motivation_core: "Resultado rapido e comprovado — medicamento que funciona"
+    main_fear: "Nao conseguir acesso ao medicamento, ser enganado, efeitos colaterais"
+    transformation: "De frustrado com dietas para paciente em tratamento medico eficaz"
+    trigger: "Ver anuncio ou conteudo sobre Ozempic/Monjaro/emagrecimento via telemedicina"
+
   archetype_2:
-    key: o_conveniente
-    label: O Conveniente
+    key: "o_conveniente"
+    label: "O Conveniente"
     weight: 25
-    description: Sabe que precisa de tratamento mas nao quer enfrentar sistema de saude tradicional
-    motivation_core: Resolver sem sair de casa — telemedicina como conveniencia
-    main_fear: Burocracia, tempo de espera, custo alto de consulta presencial
-    transformation: De procrastinador por burocracia para paciente em tratamento ativo
-    trigger: Frustacao com sistema de saude + ver opcao de telemedicina
+    description: "Sabe que precisa de tratamento mas nao quer enfrentar sistema de saude tradicional"
+    motivation_core: "Resolver sem sair de casa — telemedicina como conveniencia"
+    main_fear: "Burocracia, tempo de espera, custo alto de consulta presencial"
+    transformation: "De procrastinador por burocracia para paciente em tratamento ativo"
+    trigger: "Frustacao com sistema de saude + ver opcao de telemedicina"
+
   archetype_3:
-    key: o_informado
-    label: O Informado
+    key: "o_informado"
+    label: "O Informado"
     weight: 25
-    description: Pesquisou Ozempic/Monjaro, sabe o que quer, busca a marca mais confiavel
-    motivation_core: Confianca e legitimidade — quer marca seria com medicos reais
-    main_fear: Cair em scam, receber medicamento falso, marca nao confiavel
-    transformation: De pesquisador ansioso para paciente confiante com prescricao real
-    trigger: Encontrar marca que transmite confianca e profissionalismo
+    description: "Pesquisou Ozempic/Monjaro, sabe o que quer, busca a marca mais confiavel"
+    motivation_core: "Confianca e legitimidade — quer marca seria com medicos reais"
+    main_fear: "Cair em scam, receber medicamento falso, marca nao confiavel"
+    transformation: "De pesquisador ansioso para paciente confiante com prescricao real"
+    trigger: "Encontrar marca que transmite confianca e profissionalismo"
+
   archetype_4:
-    key: o_preventivo
-    label: O Preventivo
+    key: "o_preventivo"
+    label: "O Preventivo"
     weight: 15
-    description: Quer cuidar da saude proativamente antes que problemas aparecam
-    motivation_core: Prevencao — acesso facil a acompanhamento medico
-    main_fear: Negligenciar saude e pagar caro depois
-    transformation: De passivo para proativo no cuidado com saude
-    trigger: Conteudo educacional sobre saude preventiva
+    description: "Quer cuidar da saude proativamente antes que problemas aparecam"
+    motivation_core: "Prevencao — acesso facil a acompanhamento medico"
+    main_fear: "Negligenciar saude e pagar caro depois"
+    transformation: "De passivo para proativo no cuidado com saude"
+    trigger: "Conteudo educacional sobre saude preventiva"

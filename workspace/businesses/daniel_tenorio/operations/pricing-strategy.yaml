@@ -1,44 +1,48 @@
+---
+# PRICING-STRATEGY.YAML — Daniel Tenorio (Telemedicina USA)
+# ETL Deep Pass (v1) — call vendas
+# Status: SKELETON — marca em construcao, pricing nao definido
 metadata:
-  version: '2.0'
-  product_name: Marca de Telemedicina USA
-  status: SKELETON
-  last_updated: '2026-03-14'
-  owner: Daniel Tenorio
-  framework: D2C Healthcare Pricing
-  notes: 'Marca em construcao — pricing nao definido nas fontes.
-
+  version: "2.0"
+  product_name: "Marca de Telemedicina USA"
+  status: "SKELETON"
+  last_updated: "2026-03-14"
+  owner: "Daniel Tenorio"
+  framework: "D2C Healthcare Pricing"
+  notes: |
+    Marca em construcao — pricing nao definido nas fontes.
     Referencia: Hims & Hers (listada em bolsa) como benchmark.
-
     Modelo: quiz + consulta + prescricao + entrega.
-
     Fluxo de receita: paciente paga pelo medicamento (inclui consulta).
 
-    '
 pricing_foundation:
-  pricing_philosophy: FILL_THIS
-  pricing_model: D2C — paciente paga pelo medicamento + consulta via telemedicina
+  pricing_philosophy: FILL_THIS # A PREENCHER NA IMERSAO
+  pricing_model: "D2C — paciente paga pelo medicamento + consulta via telemedicina"
   reference_pricing:
     hims_and_hers:
-      model: Assinatura mensal ou pagamento unico
-      range: $30-200/mes dependendo do tratamento
-      note: Referencia principal de Daniel
+      model: "Assinatura mensal ou pagamento unico"
+      range: "$30-200/mes dependendo do tratamento"
+      note: "Referencia principal de Daniel"
+
 products:
   telehealth_usa:
-    name: Marca de Telemedicina USA
+    name: "Marca de Telemedicina USA"
     pricing_tiers:
       base:
-        price: FILL_THIS
+        price: FILL_THIS # A PREENCHER
         model: FILL_THIS
-    revenue_model: Venda de medicamento com consulta inclusa
+    revenue_model: "Venda de medicamento com consulta inclusa"
+
 competitive_position:
-  market: Telehealth USA — mercado em explosao
+  market: "Telehealth USA — mercado em explosao"
   reference_companies:
-  - Hims & Hers (listada em bolsa)
-  - Noom
-  your_position: FILL_THIS
+    - "Hims & Hers (listada em bolsa)"
+    - "Noom"
+  your_position: FILL_THIS # A PREENCHER NA IMERSAO
+
 cross_references:
   depends_on:
-  - company/company-profile.yaml
-  - company/icp.yaml
+    - "company/company-profile.yaml"
+    - "company/icp.yaml"
   feeds_into:
-  - company/offerbook.yaml
+    - "company/offerbook.yaml"

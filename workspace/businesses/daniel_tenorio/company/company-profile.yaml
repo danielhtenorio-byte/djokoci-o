@@ -1,266 +1,225 @@
+---
+# COMPANY-PROFILE.YAML — Daniel Tenorio
+# ETL Deep Pass (v1) — perfil + formulario + call vendas (161 linhas) + instalacao (108 mins)
 metadata:
-  version: '2.0'
-  company_name: Marca de Telemedicina USA (em construcao)
-  status: IN_PROGRESS
-  last_updated: '2026-03-14'
-  owner: Daniel Tenorio
-  source: ETL Deep Pass v1 — perfil + formulario + call vendas (161 linhas) + instalacao (108 mins)
-  product_name: daniel_tenorio
+  version: "2.0"
+  company_name: "Marca de Telemedicina USA (em construcao)"
+  status: "IN_PROGRESS"
+  last_updated: "2026-03-14"
+  owner: "Daniel Tenorio"
+  source: "ETL Deep Pass v1 — perfil + formulario + call vendas (161 linhas) + instalacao (108 mins)"
+  product_name: "daniel_tenorio"
   etl_pass: 1
+
 company_essence:
-  legal_name: Major Factors LLC
-  trade_name: Marca de Telemedicina USA (em construcao)
-  year_founded: 2025
-  headquarters: 'Maceio, AL (time remoto: Salvador, SP, Fortaleza)'
-  one_liner: Marca de telemedicina nos EUA — quiz de qualificacao, consulta medica, prescricao e entrega de medicamento
-  origin_story_short: 'Daniel opera no mercado digital desde a epoca do ''funil de e-mail'' do Alan Nicolas
-
+  legal_name: FILL_THIS # Em registro de propriedade intelectual — marca de telemedicina
+  trade_name: FILL_THIS # Marca em construcao — A PREENCHER NA IMERSAO
+  year_founded: 2025 # Pivotando de afiliacao nutra — marca nova em construcao
+  headquarters: "Maceio, AL (time remoto: Salvador, SP, Fortaleza)"
+  one_liner: "Marca de telemedicina nos EUA — quiz de qualificacao, consulta medica, prescricao e entrega de medicamento"
+  origin_story_short: |
+    Daniel opera no mercado digital desde a epoca do 'funil de e-mail' do Alan Nicolas
     (Funileiros, 2019). Construiu operacao de afiliacao nutra nos EUA, investindo ~R$100M
-
-    em native ads em 2024. Percebeu que afiliacao nao constroi equity — ''se desligo os
-
-    anuncios, nao tenho nada''. Decidiu pivotar para marca propria de telemedicina nos EUA,
-
+    em native ads em 2024. Percebeu que afiliacao nao constroi equity — 'se desligo os
+    anuncios, nao tenho nada'. Decidiu pivotar para marca propria de telemedicina nos EUA,
     inspirado por Hims & Hers e pela explosao do Ozempic/Monjaro.
+  brand_description: FILL_THIS # Marca em construcao — A PREENCHER NA IMERSAO
 
-    '
-  brand_description: FILL_THIS
-  industry: Consumidores B2C nos EUA — telemedicina ...
-  location: Maceió
-  team_size: 6
-  revenue_range: Acima de R$ 5.000.000
-  business_model: B2C
 contact:
-  instagram_brand: FILL_THIS
-  instagram_founder: Nao tem
-  phone: 55 82991193538
-  email: FILL_THIS
-  role: Dono / Empresario
-  site: FILL_THIS
+  instagram_brand: FILL_THIS # Marca em construcao — nao tem ainda
+  instagram_founder: "Nao tem"
+  phone: "55 82991193538"
+  email: FILL_THIS # A PREENCHER NA IMERSAO
+  role: "Dono / Empresario"
+  site: FILL_THIS # Marca em construcao — A PREENCHER NA IMERSAO
+
 mission:
-  statement: 'Develop a physician-led telehealth brand in the longevity and anti-aging space, designed to become a valuable
-    acquisition target within approximately 5 years, with an aspirational exit goal of up to $50M USD.
-
-
-    This is not intended to be a small cash-flow brand or a generic telehealth storefront. The strategic intention is to build
-    a premium, medically credible, subscription-driven longevity platform with strong unit economics, recurring revenue, clean
-    compliance, and long-term brand equity.
-
-
-    '
+  statement: FILL_THIS # A PREENCHER NA IMERSAO
   who_benefits:
-  - Consumidores finais nos EUA que precisam de telemedicina (emagrecimento, saude)
-  - Medicos parceiros que fornecem consultas e prescricoes
-  transformation: Democratizar acesso a saude via telemedicina — quiz, consulta e medicamento em fluxo unico
+    - "Consumidores finais nos EUA que precisam de telemedicina (emagrecimento, saude)"
+    - "Medicos parceiros que fornecem consultas e prescricoes"
+  transformation: "Democratizar acesso a saude via telemedicina — quiz, consulta e medicamento em fluxo unico"
+
 vision:
-  statement: FILL_THIS
+  statement: FILL_THIS # A PREENCHER NA IMERSAO
   proof_of_traction:
-  - Investiu ~R$100M em native ads em 2024 (operacao de afiliacao)
-  - Um dos maiores players globais de native ads
-  - 90-95% do caixa em conta nos EUA (Chase Bank)
-  - Registro de propriedade intelectual do projeto de telemedicina em andamento
-  - Pagou R$100K pela imersao AIOX (wire transfer em dolar)
-  - Aluno da Comunidade Lendaria e Funileiros (2019)
+    - "Investiu ~R$100M em native ads em 2024 (operacao de afiliacao)"
+    - "Um dos maiores players globais de native ads"
+    - "90-95% do caixa em conta nos EUA (Chase Bank)"
+    - "Registro de propriedade intelectual do projeto de telemedicina em andamento"
+    - "Pagou R$100K pela imersao AIOX (wire transfer em dolar)"
+    - "Aluno da Comunidade Lendaria e Funileiros (2019)"
+
 values:
   value_1:
-    name: FILL_THIS
+    name: FILL_THIS # A PREENCHER NA IMERSAO
     definition: FILL_THIS
   value_2:
-    name: FILL_THIS
+    name: FILL_THIS # A PREENCHER NA IMERSAO
     definition: FILL_THIS
+
 positioning:
-  target_market: Consumidores B2C nos EUA — telemedicina (emagrecimento, Ozempic, Monjaro, tratamentos)
-  unique_angle: Marca propria de telemedicina com plataforma propria para construir equity vendavel em 4-5 anos
-  primary_promise: Acesso simplificado a consulta medica e medicamento via quiz + telemedicina
-  credibility_foundation: Expertise em compra de midia e aquisicao de clientes (~R$100M investidos em ads)
+  target_market: "Consumidores B2C nos EUA — telemedicina (emagrecimento, Ozempic, Monjaro, tratamentos)"
+  unique_angle: "Marca propria de telemedicina com plataforma propria para construir equity vendavel em 4-5 anos"
+  primary_promise: "Acesso simplificado a consulta medica e medicamento via quiz + telemedicina"
+  credibility_foundation: "Expertise em compra de midia e aquisicao de clientes (~R$100M investidos em ads)"
+
 products:
   product_1:
-    name: Operacao de Afiliacao Nutra USA
-    type: Afiliacao B2C — Native Ads nos EUA
-    positioning: Um dos maiores players globais de native ads
-    channels: 100% native ads
-    annual_revenue_estimate: Acima de R$ 5.000.000
-    status: SUNSETTING
-    sunset_timeline: ~40 dias para bater meta e desligar (a partir de fev/2026)
-    details: '- Nutraceuticos nos EUA via afiliacao
-
+    name: "Operacao de Afiliacao Nutra USA"
+    type: "Afiliacao B2C — Native Ads nos EUA"
+    positioning: "Um dos maiores players globais de native ads"
+    channels: "100% native ads"
+    annual_revenue_estimate: "Acima de R$ 5.000.000"
+    status: "SUNSETTING"
+    sunset_timeline: "~40 dias para bater meta e desligar (a partir de fev/2026)"
+    details: |
+      - Nutraceuticos nos EUA via afiliacao
       - Time: copywriters, editor de video, programador de paginas
-
       - Processos: spy, subir campanha, clonar pagina, minerar anuncio
-
       - Todos os processos sao 100% replicaveis e repetitivos
-
       - Problema: sem equity, dependente de produtores terceiros
-
       - Risco: produtor pode desligar produto a qualquer momento
 
-      '
   product_2:
-    name: Marca de Telemedicina USA
-    type: D2C Healthcare — Telemedicina
-    positioning: Marca propria de telehealth nos EUA — modelo Hims & Hers
-    channels: Native ads (core competency) + social media + blog + atendimento + outras midias
-    annual_revenue_estimate: FILL_THIS
-    status: BUILDING
-    details: 'Fluxo completo:
-
+    name: "Marca de Telemedicina USA"
+    type: "D2C Healthcare — Telemedicina"
+    positioning: "Marca propria de telehealth nos EUA — modelo Hims & Hers"
+    channels: "Native ads (core competency) + social media + blog + atendimento + outras midias"
+    annual_revenue_estimate: FILL_THIS # Marca em construcao
+    status: "BUILDING"
+    details: |
+      Fluxo completo:
       1. Lead chega via rede social ou advertorials/anuncios
-
       2. Quiz com perguntas de saude (condicoes, historico, objetivos)
-
       3. Se qualificado, compra o medicamento
-
       4. Agenda consulta com medico para prescricao
-
       5. Recebe medicamento entregue
 
-
       Infraestrutura necessaria:
-
       - Plataformas de integracao com rede de medicos
-
       - Integracao com farmacias
-
       - Pagamento de fee para usar plataformas terceiras
-
       - VISAO: criar plataforma propria para ter equity
 
-
       Mercado:
-
       - Ozempic, Monjaro — explosao de emagrecimento via telemedicina
-
       - Hims & Hers como referencia (listada em bolsa)
-
       - Comportamento pos-pandemia favoravel a telehealth
-
       - Varios outros tipos de tratamento e solucoes
+  total_revenue_estimate: "Acima de R$ 5.000.000"
 
-      '
-  total_revenue_estimate: Acima de R$ 5.000.000
 leadership_team:
   founder_1:
-    name: Daniel Tenorio
-    title: Fundador / CEO
-    role: Visao estrategica, decisao de pivo, compra de midia, operacao completa
-    reference_file: founder-dna.yaml
+    name: "Daniel Tenorio"
+    title: "Fundador / CEO"
+    role: "Visao estrategica, decisao de pivo, compra de midia, operacao completa"
+    reference_file: "founder-dna.yaml"
+
 team_size:
-  total_headcount: 6 a 15 pessoas (time remoto)
+  total_headcount: "6 a 15 pessoas (time remoto)"
   key_roles:
-  - Daniel Tenorio — Fundador/CEO
-  - Copywriters (time de aquisicao)
-  - Editor de video
-  - Programador (construcao de paginas)
+    - "Daniel Tenorio — Fundador/CEO"
+    - "Copywriters (time de aquisicao)"
+    - "Editor de video"
+    - "Programador (construcao de paginas)"
   locations:
-  - Maceio, AL (Daniel — HQ)
-  - Salvador, BA
-  - Sao Paulo, SP
-  - Fortaleza, CE
-  note: 'Time atual focado em aquisicao (native ads).
-
+    - "Maceio, AL (Daniel — HQ)"
+    - "Salvador, BA"
+    - "Sao Paulo, SP"
+    - "Fortaleza, CE"
+  note: |
+    Time atual focado em aquisicao (native ads).
     Com o pivo, vai precisar ativar novas areas:
-
     - Social media
-
     - Blog/conteudo
-
     - Atendimento ao cliente
-
     - Outras midias alem de native
-
     - Potencialmente um CTO virtual (diretor de tecnologia via IA)
 
-    '
 market_analysis:
   competitive_landscape:
-    your_advantage: '- Expertise massiva em compra de midia (~R$100M investidos em native ads em 2024)
-
+    your_advantage: |
+      - Expertise massiva em compra de midia (~R$100M investidos em native ads em 2024)
       - Um dos maiores players globais de native ads
-
       - Conhecimento profundo do consumidor americano
-
       - Caixa forte (90-95% em conta nos EUA)
-
       - Time de aquisicao experiente pronto para realocar
-
-      '
     reference_companies:
-    - name: Hims & Hers
-      note: 'Modelo: quiz + consulta + prescricao + entrega'
-      role: Referencia principal — marca pioneira listada em bolsa
-    - name: Noom
-      role: Referencia em health tech / emagrecimento
-  competitive_moat: Expertise em aquisicao de clientes + visao de plataforma propria para equity
+      - name: "Hims & Hers"
+        role: "Referencia principal — marca pioneira listada em bolsa"
+        note: "Modelo: quiz + consulta + prescricao + entrega"
+      - name: "Noom"
+        role: "Referencia em health tech / emagrecimento"
+  competitive_moat: "Expertise em aquisicao de clientes + visao de plataforma propria para equity"
   market_timing:
-    why_now: '- Comportamento de consumo de saude mudou pos-pandemia
-
+    why_now: |
+      - Comportamento de consumo de saude mudou pos-pandemia
       - Ozempic/Monjaro explodiram mercado de emagrecimento via telemedicina
-
       - Hims & Hers validou o modelo (listada em bolsa)
-
       - Varios outros tipos de tratamento e solucoes surgindo
+      - Daniel: 'Os proximos 2-3 anos vao ser completamente diferentes'
 
-      - Daniel: ''Os proximos 2-3 anos vao ser completamente diferentes''
-
-      '
-  market_segment: 'DTC Telemedicine Brand '
 stage:
-  current_stage: PIVOT
-  phase_description: Pivotando de afiliacao nutra para marca propria de telemedicina nos EUA
+  current_stage: "PIVOT"
+  phase_description: "Pivotando de afiliacao nutra para marca propria de telemedicina nos EUA"
   key_pains:
-    pain_1: Sem equity — 'se desligo os anuncios, nao tenho nada'
-    pain_2: Dependencia de terceiros — 'produtor pode desligar produto e acabar operacao'
-    pain_3: Nao constroi ativo vendavel — como afiliado, nada para vender
-    pain_4: Precisa ativar areas novas (social media, blog, atendimento) — nao tinha como afiliado
-    pain_5: Precisa de plataforma propria (nao depender de fee para terceiros) — sem plataforma, sem equity
-  average_ticket: FILL_THIS
+    pain_1: "Sem equity — 'se desligo os anuncios, nao tenho nada'"
+    pain_2: "Dependencia de terceiros — 'produtor pode desligar produto e acabar operacao'"
+    pain_3: "Nao constroi ativo vendavel — como afiliado, nada para vender"
+    pain_4: "Precisa ativar areas novas (social media, blog, atendimento) — nao tinha como afiliado"
+    pain_5: "Precisa de plataforma propria (nao depender de fee para terceiros) — sem plataforma, sem equity"
+  average_ticket: FILL_THIS # Mercado de telemedicina USA — A PREENCHER
+
 key_metrics:
-  ad_spend_2024: ~R$ 100.000.000 (native ads — afiliacao nutra)
-  revenue_estimate: Acima de R$ 5.000.000/ano
-  team_size: 6-15 pessoas
-  market: EUA (B2C)
-  pivot_timeline: ~40 dias para bater meta e desligar afiliacao (a partir de fev/2026)
-  cash_position: 90-95% em conta nos EUA (Chase Bank)
-  growth_funding: Autofinanciado — caixa da operacao de afiliacao
-  second_chair: Nao
+  ad_spend_2024: "~R$ 100.000.000 (native ads — afiliacao nutra)"
+  revenue_estimate: "Acima de R$ 5.000.000/ano"
+  team_size: "6-15 pessoas"
+  market: "EUA (B2C)"
+  pivot_timeline: "~40 dias para bater meta e desligar afiliacao (a partir de fev/2026)"
+  cash_position: "90-95% em conta nos EUA (Chase Bank)"
+  growth_funding: "Autofinanciado — caixa da operacao de afiliacao"
+  second_chair: "Nao"
+
 company_voice:
   tone:
-    primary: FILL_THIS
-  personality_archetype: FILL_THIS
+    primary: FILL_THIS # Marca em construcao — A PREENCHER NA IMERSAO
+  personality_archetype: FILL_THIS # A PREENCHER NA IMERSAO
+
 strategic_roadmap:
   priority_1:
-    goal: Pivotar de afiliacao nutra para telemedicina com AI desde o inicio
-    timeline: 2026 Q1 — imediato (40 dias)
-    impact: Evitar contratar 15-20 pessoas — usar IA para operacao enxuta
+    goal: "Pivotar de afiliacao nutra para telemedicina com AI desde o inicio"
+    timeline: "2026 Q1 — imediato (40 dias)"
+    impact: "Evitar contratar 15-20 pessoas — usar IA para operacao enxuta"
   priority_2:
-    goal: Construir plataforma propria de telemedicina (quiz + consulta + prescricao + entrega)
-    timeline: '2026'
-    impact: Ter equity vendavel em 4-5 anos — sem plataforma propria, sem equity
+    goal: "Construir plataforma propria de telemedicina (quiz + consulta + prescricao + entrega)"
+    timeline: "2026"
+    impact: "Ter equity vendavel em 4-5 anos — sem plataforma propria, sem equity"
   priority_3:
-    goal: 'Ativar novas areas: social media, blog, atendimento, diversificar midias'
-    timeline: '2026'
-    impact: Diversificar aquisicao (sair de 100% native) e construir marca
+    goal: "Ativar novas areas: social media, blog, atendimento, diversificar midias"
+    timeline: "2026"
+    impact: "Diversificar aquisicao (sair de 100% native) e construir marca"
   priority_4:
-    goal: Implementar AIOX como 'diretor de tecnologia virtual'
-    timeline: 2026 (pos-imersao)
-    impact: Mapear plataforma propria, criar agentes para operacao, escalar sem headcount
+    goal: "Implementar AIOX como 'diretor de tecnologia virtual'"
+    timeline: "2026 (pos-imersao)"
+    impact: "Mapear plataforma propria, criar agentes para operacao, escalar sem headcount"
+
 completion_checklist:
-- '[x] Company name and basic info'
-- '[x] Revenue and team size'
-- '[x] Product/service identified (legado + novo)'
-- '[x] Stage determined (PIVOT)'
-- '[x] Key pains documented (5 dores)'
-- '[x] Leadership identified'
-- '[x] Positioning articulated'
-- '[x] Competitive landscape mapped'
-- '[x] Strategic roadmap with 4 priorities'
-- '[x] Key metrics captured'
-- '[x] Team locations mapped'
-- '[x] Market timing documented'
-- '[x] Origin story extracted'
-- '[ ] Legal name — EM REGISTRO (propriedade intelectual)'
-- '[ ] Trade name — MARCA EM CONSTRUCAO'
-- '[ ] Mission and vision statements — REQUIRES FOUNDER INPUT'
-- '[ ] Values defined — REQUIRES FOUNDER INPUT'
-- '[ ] Company voice — MARCA EM CONSTRUCAO'
-ai_maturity_level: Iniciante
+  - "[x] Company name and basic info"
+  - "[x] Revenue and team size"
+  - "[x] Product/service identified (legado + novo)"
+  - "[x] Stage determined (PIVOT)"
+  - "[x] Key pains documented (5 dores)"
+  - "[x] Leadership identified"
+  - "[x] Positioning articulated"
+  - "[x] Competitive landscape mapped"
+  - "[x] Strategic roadmap with 4 priorities"
+  - "[x] Key metrics captured"
+  - "[x] Team locations mapped"
+  - "[x] Market timing documented"
+  - "[x] Origin story extracted"
+  - "[ ] Legal name — EM REGISTRO (propriedade intelectual)"
+  - "[ ] Trade name — MARCA EM CONSTRUCAO"
+  - "[ ] Mission and vision statements — REQUIRES FOUNDER INPUT"
+  - "[ ] Values defined — REQUIRES FOUNDER INPUT"
+  - "[ ] Company voice — MARCA EM CONSTRUCAO"

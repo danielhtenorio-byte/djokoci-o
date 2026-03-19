@@ -1,15 +1,20 @@
+---
+# COSMOLOGY.YAML — Daniel Tenorio (Telemedicina USA)
+# Status: SKELETON — marca em construcao
 metadata:
-  version: '1.0'
-  status: SKELETON
-  updated_at: '2026-03-14'
-  note: Cosmologia da marca de telemedicina — a definir na imersao
+  version: "1.0"
+  status: "SKELETON"
+  updated_at: "2026-03-14"
+  note: "Cosmologia da marca de telemedicina — a definir na imersao"
+
 worldview:
-  core_belief: Saude acessivel via tecnologia e um direito, nao um privilegio
-  enemy: Burocracia e custo proibitivo do sistema de saude tradicional
-  hero: O paciente que toma controle da propria saude
-  guide: Medicos + tecnologia + IA trabalhando juntos
+  core_belief: "Saude acessivel via tecnologia e um direito, nao um privilegio"
+  enemy: "Burocracia e custo proibitivo do sistema de saude tradicional"
+  hero: "O paciente que toma controle da propria saude"
+  guide: "Medicos + tecnologia + IA trabalhando juntos"
+
 founder_worldview:
-  daniel_on_future: Os proximos 2-3 anos vao ser completamente diferentes
-  daniel_on_efficiency: Nao faz sentido sair contratando loucamente
-  daniel_on_equity: Construir algo de fato ali, poder vender daqui a 4-5 anos
-  daniel_on_ai: Acredita que e possivel rodar a operacao praticamente inteira com AIOS
+  daniel_on_future: "Os proximos 2-3 anos vao ser completamente diferentes"
+  daniel_on_efficiency: "Nao faz sentido sair contratando loucamente"
+  daniel_on_equity: "Construir algo de fato ali, poder vender daqui a 4-5 anos"
+  daniel_on_ai: "Acredita que e possivel rodar a operacao praticamente inteira com AIOS"

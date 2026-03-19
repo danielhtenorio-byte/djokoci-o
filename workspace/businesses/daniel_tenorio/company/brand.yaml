@@ -1,56 +1,69 @@
+---
+# BRAND.YAML — Daniel Tenorio (Telemedicina USA)
+# ETL Deep Pass (v1) — perfil + call vendas
+# NOTA: Marca em construcao — muitos campos pendentes
 metadata:
-  version: '2.0'
-  company_name: Marca de Telemedicina USA
-  status: IN_PROGRESS
-  last_updated: '2026-03-14'
-  source: ETL Deep Pass — perfil + call vendas
-  product_name: daniel_tenorio
+  version: "2.0"
+  company_name: "Marca de Telemedicina USA"
+  status: "IN_PROGRESS"
+  last_updated: "2026-03-14"
+  source: "ETL Deep Pass — perfil + call vendas"
+  product_name: "daniel_tenorio"
   completeness_percentage: 40
   etl_pass: 1
+
 brand_core:
-  brand_name: FILL_THIS
-  brand_tagline: FILL_THIS
-  brand_purpose: FILL_THIS
+  brand_name: FILL_THIS # Marca em construcao — registro de PI em andamento
+  brand_tagline: FILL_THIS # A PREENCHER NA IMERSAO
+  brand_purpose: FILL_THIS # A PREENCHER NA IMERSAO
+
 brand_essence:
-  core_belief: Saude acessivel via tecnologia — telemedicina como futuro do acesso medico
+  core_belief: "Saude acessivel via tecnologia — telemedicina como futuro do acesso medico"
+
 promises:
-  marketing_promise: Acesso simplificado a tratamento medico via quiz + consulta + entrega
-  actual_promise: Consulta com medico, prescricao e medicamento entregue — tudo via telemedicina
-  true_promise: FILL_THIS
+  marketing_promise: "Acesso simplificado a tratamento medico via quiz + consulta + entrega"
+  actual_promise: "Consulta com medico, prescricao e medicamento entregue — tudo via telemedicina"
+  true_promise: FILL_THIS # A PREENCHER NA IMERSAO
+
 enemies:
-  NOT_the_enemy: Medicos e sistema de saude tradicional (sao complementares)
-  THE_real_enemy: A burocracia e o custo que impedem acesso rapido a tratamento
+  NOT_the_enemy: "Medicos e sistema de saude tradicional (sao complementares)"
+  THE_real_enemy: "A burocracia e o custo que impedem acesso rapido a tratamento"
+
 personality:
-  warmth_level: 6
-  directness_level: 7
-  formality_level: 5
-  confidence_level: 7
+  warmth_level: 6 # Saude requer empatia e confianca
+  directness_level: 7 # Claro sobre o que oferece
+  formality_level: 5 # Healthcare requer profissionalismo
+  confidence_level: 7 # Experiencia com mercado USA
+
 voice_dna:
-  power_words: FILL_THIS
-  signature_phrases: []
-  forbidden_words: []
+  power_words: FILL_THIS # A PREENCHER NA IMERSAO — marca em construcao
+  signature_phrases: [] # A PREENCHER NA IMERSAO
+  forbidden_words: [] # A PREENCHER NA IMERSAO
+
 channels:
-  instagram_brand: FILL_THIS
-  instagram_founder: Nao tem
-  acquisition_primary: Native ads (core competency)
-  acquisition_secondary: Social media, blog, outras midias (a construir)
-  note: Daniel vai ativar todas as areas de aquisicao no pivo
+  instagram_brand: FILL_THIS # Marca em construcao
+  instagram_founder: "Nao tem"
+  acquisition_primary: "Native ads (core competency)"
+  acquisition_secondary: "Social media, blog, outras midias (a construir)"
+  note: "Daniel vai ativar todas as areas de aquisicao no pivo"
+
 core_values:
   value_1:
-    name: FILL_THIS
+    name: FILL_THIS # A PREENCHER NA IMERSAO
     principle: FILL_THIS
   value_2:
-    name: FILL_THIS
+    name: FILL_THIS # A PREENCHER NA IMERSAO
     principle: FILL_THIS
+
 market_context:
-  industry: Telehealth / Telemedicina
-  geography: Estados Unidos
+  industry: "Telehealth / Telemedicina"
+  geography: "Estados Unidos"
   reference_brands:
-  - name: Hims & Hers
-    positioning: Marca pioneira — listada em bolsa
-  - name: Noom
-    positioning: Health tech / emagrecimento
+    - name: "Hims & Hers"
+      positioning: "Marca pioneira — listada em bolsa"
+    - name: "Noom"
+      positioning: "Health tech / emagrecimento"
   market_trends:
-  - Ozempic/Monjaro — explosao de emagrecimento via telemedicina
-  - Pos-pandemia — comportamento de consumo de saude mudou
-  - Varios outros tipos de tratamento surgindo
+    - "Ozempic/Monjaro — explosao de emagrecimento via telemedicina"
+    - "Pos-pandemia — comportamento de consumo de saude mudou"
+    - "Varios outros tipos de tratamento surgindo"
