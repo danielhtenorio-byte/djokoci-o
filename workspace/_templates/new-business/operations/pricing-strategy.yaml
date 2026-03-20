@@ -1,0 +1,41 @@
+metadata:
+  version: '2.0'
+  product_name: SLUG_PLACEHOLDER
+  status: IN_PROGRESS
+  last_updated: 'FILL_THIS'
+  owner: FILL_THIS
+  framework: FILL_THIS               # Ex: SaaS Pricing, D2C Pricing, Infoproduto Pricing
+
+pricing_foundation:
+  pricing_philosophy: FILL_THIS      # Como a empresa pensa sobre preço (valor vs custo vs concorrência)
+  pricing_model: FILL_THIS           # Ex: Assinatura mensal, pagamento único, freemium, por uso
+
+products:
+  produto_1:
+    name: FILL_THIS
+    pricing_tiers:
+      base:
+        price: FILL_THIS             # Ex: R$ 997
+        model: FILL_THIS             # Ex: Pagamento único
+      premium:
+        price: FILL_THIS
+        model: FILL_THIS
+    revenue_model: FILL_THIS         # Como o produto gera receita
+
+competitive_position:
+  market: FILL_THIS
+  reference_companies:
+    - FILL_THIS                      # Concorrente com preço similar
+    - FILL_THIS
+  your_position: FILL_THIS           # Onde você fica vs concorrentes (premium, mid-market, acessível)
+
+unit_economics:
+  cac_estimado: FILL_THIS            # Custo de aquisição de cliente estimado
+  ltv_estimado: FILL_THIS            # Lifetime value estimado
+  margem_bruta: FILL_THIS            # Margem bruta estimada (%)
+  payback_period: FILL_THIS          # Em quantos meses recupera o CAC
+
+cross_references:
+  depends_on:
+    - company/company-profile.yaml
+    - products/produto_principal/offerbook.yaml

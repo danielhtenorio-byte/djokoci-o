@@ -1,0 +1,85 @@
+metadata:
+  name: Company Diagnosis
+  version: '2.0'
+  template_type: company-level
+  description: Eugene Schwartz 5-level framework x 5 sophistication stages
+  required_for_governance: true
+  guardian: CMO
+  status: IN_PROGRESS
+  created: 'FILL_THIS'      # YYYY-MM-DD
+  last_updated: 'FILL_THIS'
+  product_name: SLUG_PLACEHOLDER
+  source: Preenchimento manual
+
+# =============================================================================
+# NÍVEL DE CONSCIÊNCIA DO MERCADO (Eugene Schwartz)
+# Escolha UM nível:
+#   1 - Unaware: não sabe que tem o problema
+#   2 - Problem-Aware: sabe que tem o problema, não sabe que existe solução
+#   3 - Solution-Aware: sabe que existe solução, não conhece a sua
+#   4 - Product-Aware: conhece a sua, ainda não comprou
+#   5 - Most Aware: já comprou, precisa de oferta/preço
+# =============================================================================
+market_awareness_level:
+  identified_level: FILL_THIS    # número de 1 a 5
+  confidence_in_assessment: FILL_THIS  # porcentagem (ex: 70)
+  reasoning: FILL_THIS           # Por que você escolheu este nível?
+  status: IN_PROGRESS
+
+# =============================================================================
+# ESTÁGIO DE SOFISTICAÇÃO DO MERCADO
+# Escolha UM estágio:
+#   1 - Mercado novo: promessa direta funciona
+#   2 - Promessas diretas saturadas: precisa amplificar
+#   3 - Promessas amplificadas saturadas: precisa de mecanismo único
+#   4 - Mecanismos saturados: precisa identificar com o ICP
+#   5 - Mercado exausto: precisa de novidade total
+# =============================================================================
+market_sophistication_stage:
+  identified_stage: FILL_THIS    # número de 1 a 5
+  confidence_in_assessment: FILL_THIS
+  reasoning: FILL_THIS
+  status: IN_PROGRESS
+
+strategic_implications:
+  awareness_level_selected: FILL_THIS
+  sophistication_stage_selected: FILL_THIS
+  messaging_strategy: FILL_THIS  # Como comunicar dado o nível + estágio
+  headline_approach: FILL_THIS   # Tipo de headline que funciona para este mercado
+  body_copy_approach: FILL_THIS  # Abordagem do corpo do copy
+  proof_requirements: FILL_THIS  # Que tipo de prova o mercado exige
+  objection_handling: FILL_THIS  # Principais objeções a tratar
+  pricing_positioning: FILL_THIS # Como posicionar o preço
+  status: IN_PROGRESS
+
+# =============================================================================
+# DORES DO NEGÓCIO
+# Liste as dores mais urgentes — o que o founder perde sono pensando
+# =============================================================================
+dores:
+  - area: FILL_THIS              # Ex: aquisição, retenção, operacional, financeiro
+    texto: FILL_THIS             # Descrição da dor
+    urgencia: alta               # alta, média, baixa
+  - area: FILL_THIS
+    texto: FILL_THIS
+    urgencia: alta
+  - area: FILL_THIS
+    texto: FILL_THIS
+    urgencia: média
+
+quick_wins:
+  - FILL_THIS                    # Vitória rápida possível (30-90 dias)
+  - FILL_THIS
+  - FILL_THIS
+
+squad: FILL_THIS                 # Ex: EdTech Squad, E-commerce Squad
+modelo: FILL_THIS                # Ex: Infoproduto, SaaS, E-commerce, Serviço
+momento: FILL_THIS               # Ex: Crescimento, Pivot, Escala, Validação
+nivelIA: FILL_THIS               # Iniciante, Intermediário, Avançado
+faturamento: FILL_THIS           # Ex: R$ 100.000 - 500.000
+faixaFaturamento: FILL_THIS      # Mesma faixa por extenso
+
+metadata_final:
+  last_updated: 'FILL_THIS'
+  completeness_percentage: 0
+  status: IN_PROGRESS

@@ -1,0 +1,111 @@
+metadata:
+  version: '1.0'
+  company_name: FILL_THIS
+  status: IN_PROGRESS
+  last_updated: 'FILL_THIS'
+  source: Preenchimento manual
+  product_name: SLUG_PLACEHOLDER
+  completeness_percentage: 0
+  etl_pass: 1
+
+# =============================================================================
+# POSICIONAMENTO DA OFERTA
+# =============================================================================
+posicionamento:
+  oferta:
+    nome_produto: FILL_THIS
+    promessa: FILL_THIS              # Resultado principal que o produto entrega
+    unique_selling_proposition: FILL_THIS  # Por que é único no mercado
+    valor_ancoragem: FILL_THIS       # Valor percebido antes do preço real
+    preco: FILL_THIS                 # Preço real
+    formato: FILL_THIS               # Ex: Curso online, Assinatura, Produto físico, Consultoria
+
+  autoridade:
+    especialista: FILL_THIS          # Nome do expert/founder por trás do produto
+    titulos_qualificacoes: FILL_THIS # Credenciais e qualificações
+    resultados_somados: FILL_THIS    # Resultado agregado de todos os clientes
+
+# =============================================================================
+# AVATAR / ICP DO PRODUTO
+# =============================================================================
+avatar:
+  frase_que_define_icp: FILL_THIS    # "Meu produto é para [quem] que [situação]"
+  a_dor_central:
+    superficial: FILL_THIS           # O que o ICP reclama abertamente
+    real: FILL_THIS                  # O que ele realmente precisa
+    profunda: FILL_THIS              # Medo ou dor profunda por trás
+
+# =============================================================================
+# PROBLEMA E SOLUÇÃO
+# =============================================================================
+problema_e_solucao:
+  problema_central: FILL_THIS        # O problema principal que o produto resolve
+  consequencias_se_nao_resolver:
+    - FILL_THIS                      # O que acontece se não resolver (urgência)
+    - FILL_THIS
+    - FILL_THIS
+
+  mecanismo_unico: FILL_THIS         # Como o produto resolve — o processo único
+                                     # (Ex: método, framework, tecnologia proprietária)
+
+# =============================================================================
+# PROVA E RESULTADOS
+# =============================================================================
+proof_and_results:
+  depoimentos: FILL_THIS             # Onde estão / quantos existem
+  numeros:
+    clientes_atendidos: FILL_THIS
+    resultado_principal: FILL_THIS   # Ex: "87% dos alunos conseguiram X em Y dias"
+    tempo_medio_resultado: FILL_THIS
+
+# =============================================================================
+# ESTRUTURA DA OFERTA
+# =============================================================================
+estrutura:
+  entregaveis:
+    - nome: FILL_THIS
+      descricao: FILL_THIS
+      valor_percebido: FILL_THIS
+    - nome: FILL_THIS
+      descricao: FILL_THIS
+      valor_percebido: FILL_THIS
+
+  bonus:
+    - nome: FILL_THIS
+      valor_percebido: FILL_THIS
+
+  garantia:
+    tipo: FILL_THIS                  # Ex: 7 dias, 30 dias, resultado garantido
+    condicoes: FILL_THIS
+
+# =============================================================================
+# FUNIL DE VENDAS
+# =============================================================================
+funil:
+  entrada: FILL_THIS                 # Topo — como o cliente chega (ex: anúncio, SEO, indicação)
+  meio: FILL_THIS                    # Meio — como aquece (ex: VSL, webinar, sequência de e-mail)
+  conversao: FILL_THIS               # Fundo — como converte (ex: página de vendas, ligação)
+  canais_pagos: FILL_THIS            # Plataformas de anúncio (se aplicável)
+  ticket_medio: FILL_THIS
+
+# =============================================================================
+# OBJEÇÕES PRINCIPAIS
+# =============================================================================
+objecoes:
+  - objecao: FILL_THIS               # Ex: "É muito caro"
+    resposta: FILL_THIS
+  - objecao: FILL_THIS               # Ex: "Não tenho tempo"
+    resposta: FILL_THIS
+  - objecao: FILL_THIS               # Ex: "Já tentei antes e não funcionou"
+    resposta: FILL_THIS
+
+# =============================================================================
+# CONCORRENTES DIRETOS
+# =============================================================================
+concorrentes:
+  - nome: FILL_THIS
+    diferencial_deles: FILL_THIS
+    nosso_diferencial_vs_eles: FILL_THIS
+  - nome: FILL_THIS
+    diferencial_deles: FILL_THIS
+    nosso_diferencial_vs_eles: FILL_THIS

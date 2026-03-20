@@ -1,0 +1,42 @@
+metadata:
+  version: '1.0'
+  product_name: SLUG_PLACEHOLDER
+  status: IN_PROGRESS
+  last_updated: 'FILL_THIS'
+
+# =============================================================================
+# STACK TECNOLÓGICO ATUAL
+# =============================================================================
+current_stack:
+  frontend: FILL_THIS                # Ex: React, Next.js, WordPress, Webflow
+  backend: FILL_THIS                 # Ex: Node.js, Python, PHP — ou "Não tem"
+  database: FILL_THIS                # Ex: PostgreSQL, MySQL, Supabase — ou "Não tem"
+  hosting: FILL_THIS                 # Ex: AWS, Vercel, Hostinger
+  crm: FILL_THIS                     # Ex: HubSpot, ActiveCampaign, Salesforce — ou "Não tem"
+  ecommerce: FILL_THIS               # Ex: Shopify, Hotmart, Kiwify — ou "Não aplicável"
+  analytics: FILL_THIS               # Ex: Google Analytics, Mixpanel
+  ads: FILL_THIS                     # Plataformas de anúncio (Meta, Google, etc.)
+  outros: FILL_THIS                  # Outras ferramentas relevantes
+
+# =============================================================================
+# GAPS E NECESSIDADES
+# =============================================================================
+gaps:
+  - FILL_THIS                        # Tecnologia que falta e está bloqueando crescimento
+  - FILL_THIS
+  - FILL_THIS
+
+strategic_tech_priorities:
+  short_term:                        # 0-90 dias
+    - FILL_THIS
+  medium_term:                       # 90-365 dias
+    - FILL_THIS
+  long_term:                         # 1-3 anos
+    - FILL_THIS
+
+ai_tools_in_use:
+  - FILL_THIS                        # Ex: ChatGPT, Claude, Midjourney — ou "Nenhum"
+
+tech_debt:
+  level: FILL_THIS                   # Baixo, Médio, Alto
+  description: FILL_THIS             # O que está "gambiarrado" ou desatualizado

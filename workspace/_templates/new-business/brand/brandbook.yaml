@@ -1,0 +1,109 @@
+metadata:
+  schema: SLUG_PLACEHOLDER.brandbook
+  version: '2.0'
+  status: IN_PROGRESS
+  owner_role: cmo
+  last_updated: 'FILL_THIS'
+  source: Preenchimento manual
+  completeness: 0
+
+identity:
+  brand_name: FILL_THIS              # Nome oficial da marca
+  slug: SLUG_PLACEHOLDER
+  legal_name: FILL_THIS
+  abbreviation: FILL_THIS            # Sigla ou versão curta (ex: AIOX)
+  tagline: FILL_THIS                 # Slogan principal
+  category: FILL_THIS                # Categoria de mercado (ex: EdTech, HealthTech)
+  instagram_brand: FILL_THIS         # @handle da marca
+  instagram_founder: FILL_THIS       # @handle do founder
+  site: FILL_THIS
+  founded: FILL_THIS                 # Ano
+  headquarters: FILL_THIS
+  market: FILL_THIS                  # Ex: Brasil (B2C)
+
+core:
+  purpose: FILL_THIS                 # Por que a empresa existe além do lucro?
+  essence: FILL_THIS                 # A essência da marca em 5-8 palavras
+  trueline_primary: FILL_THIS        # A verdade mais profunda da marca (frase interna)
+  category: FILL_THIS
+  owned_word: FILL_THIS              # A palavra que a marca quer possuir na mente do cliente
+  vision: FILL_THIS                  # Onde a marca quer estar em 5 anos
+  origin_myth: FILL_THIS             # A história de origem que define a marca (2-4 linhas)
+
+positioning:
+  primary_audience: FILL_THIS        # Para quem é a marca
+  audience_filter: FILL_THIS         # Para quem NÃO é (e o que diferencia quem é)
+  enemy_core: FILL_THIS              # O inimigo da marca — o que ela combate
+  value_claim: FILL_THIS             # O que a marca entrega de forma única
+  onlyness: FILL_THIS                # A única marca que [faz X] para [quem] em [contexto]
+
+  message_hierarchy:
+    level_1_why: FILL_THIS           # Por quê a marca existe (propósito)
+    level_2_how: FILL_THIS           # Como ela faz (método/processo único)
+    level_3_what: FILL_THIS          # O quê ela entrega (produto/serviço concreto)
+
+  b2c_promise: FILL_THIS             # Promessa para o consumidor final (se B2C)
+  b2b_promise: FILL_THIS             # Promessa para empresas (se B2B — apague se não aplicável)
+
+  market_timing:
+    why_now: FILL_THIS               # Por que agora é o momento para esta marca existir?
+    reference_brands:
+      - name: FILL_THIS              # Marca de referência / concorrente principal
+        note: FILL_THIS              # O que aprender ou como se diferenciar dela
+
+# =============================================================================
+# VOZ E TOM
+# Como a marca fala? Como ela NÃO fala?
+# =============================================================================
+voice:
+  personality_words:
+    - FILL_THIS                      # Adjetivo 1 (ex: Direto)
+    - FILL_THIS                      # Adjetivo 2 (ex: Empático)
+    - FILL_THIS                      # Adjetivo 3 (ex: Provocador)
+
+  tone_attributes:
+    primary: FILL_THIS
+    secondary: FILL_THIS
+
+  does_sound_like: FILL_THIS         # A marca soa como... (ex: "um mentor experiente que fala reto")
+  does_not_sound_like: FILL_THIS     # A marca NÃO soa como... (ex: "corporativo ou distante")
+
+  vocabulary:
+    uses:
+      - FILL_THIS                    # Palavra ou expressão que usa
+      - FILL_THIS
+    avoids:
+      - FILL_THIS                    # Palavra ou expressão que evita
+      - FILL_THIS
+
+# =============================================================================
+# IDENTIDADE VISUAL (resumo — detalhes no design system)
+# =============================================================================
+visual:
+  primary_color: FILL_THIS           # Ex: #1A1A2E ou "Azul escuro"
+  secondary_color: FILL_THIS
+  accent_color: FILL_THIS
+  typography_primary: FILL_THIS      # Fonte principal
+  typography_secondary: FILL_THIS
+  logo_concept: FILL_THIS            # Conceito / filosofia do logo
+  visual_style: FILL_THIS            # Ex: Minimalista, Bold, Orgânico, Tech
+
+# =============================================================================
+# ARQUÉTIPO DE MARCA
+# =============================================================================
+archetype:
+  primary: FILL_THIS                 # Ex: Herói, Sábio, Criador, Rebelde, Cuidador
+  secondary: FILL_THIS
+  archetype_rationale: FILL_THIS     # Por que estes arquétipos fazem sentido para a marca?
+
+strategic_differentiators:
+  - FILL_THIS                        # Diferencial 1
+  - FILL_THIS                        # Diferencial 2
+  - FILL_THIS                        # Diferencial 3
+
+brand_proof:
+  key_results:
+    - FILL_THIS                      # Resultado / conquista que prova a marca
+    - FILL_THIS
+  social_proof_sources:
+    - FILL_THIS                      # Onde existem depoimentos / cases

@@ -1,0 +1,151 @@
+metadata:
+  version: '2.0'
+  company_name: FILL_THIS  # Nome comercial da empresa
+  status: IN_PROGRESS
+  last_updated: 'FILL_THIS'  # formato: YYYY-MM-DD
+  owner: FILL_THIS  # Nome do founder/responsável
+  source: Preenchimento manual
+  product_name: SLUG_PLACEHOLDER
+  etl_pass: 1
+
+company_essence:
+  legal_name: FILL_THIS       # Razão social / nome jurídico
+  trade_name: FILL_THIS       # Nome da marca / nome fantasia
+  year_founded: FILL_THIS     # Ano de fundação (ex: 2023)
+  headquarters: FILL_THIS     # Cidade, Estado
+  one_liner: FILL_THIS        # Descrição em uma frase do que a empresa faz
+  origin_story_short: FILL_THIS  # Como nasceu a empresa — história do founder em 3-5 linhas
+  brand_description: FILL_THIS   # Como você descreveria a marca em 2 frases
+  industry: FILL_THIS         # Setor / vertical (ex: EdTech B2C, SaaS B2B, E-commerce)
+  location: FILL_THIS         # Cidade principal
+  team_size: FILL_THIS        # Número de pessoas no time
+  revenue_range: FILL_THIS    # Faixa de faturamento (ex: R$100k-500k/ano)
+  business_model: FILL_THIS   # B2C, B2B, B2B2C, etc.
+
+contact:
+  instagram_brand: FILL_THIS     # @usuario da marca
+  instagram_founder: FILL_THIS   # @usuario do founder (ou "Não tem")
+  phone: FILL_THIS
+  email: FILL_THIS
+  role: FILL_THIS                # Cargo do contato principal
+  site: FILL_THIS                # URL do site (ou "Em construção")
+
+mission:
+  statement: FILL_THIS           # Missão formal da empresa
+  who_benefits:
+    - FILL_THIS                  # Grupo 1 que se beneficia
+    - FILL_THIS                  # Grupo 2 que se beneficia
+  transformation: FILL_THIS      # Qual transformação a empresa proporciona
+
+vision:
+  statement: FILL_THIS           # Onde a empresa quer chegar em 3-5 anos
+  proof_of_traction:
+    - FILL_THIS                  # Maior conquista até agora
+    - FILL_THIS                  # Segunda conquista relevante
+
+values:
+  value_1:
+    name: FILL_THIS
+    definition: FILL_THIS
+  value_2:
+    name: FILL_THIS
+    definition: FILL_THIS
+  value_3:
+    name: FILL_THIS
+    definition: FILL_THIS
+
+positioning:
+  target_market: FILL_THIS       # Para quem é (perfil resumido)
+  unique_angle: FILL_THIS        # O que diferencia dos concorrentes
+  primary_promise: FILL_THIS     # Promessa principal ao cliente
+  credibility_foundation: FILL_THIS  # Por que devo acreditar em vocês?
+
+products:
+  product_1:
+    name: FILL_THIS
+    type: FILL_THIS              # Ex: Curso online, SaaS, Consultoria, Produto físico
+    positioning: FILL_THIS
+    channels: FILL_THIS          # Canais de venda/distribuição
+    annual_revenue_estimate: FILL_THIS
+    status: ACTIVE               # ACTIVE, BUILDING, SUNSETTING
+    details: FILL_THIS           # Descrição detalhada do produto/serviço
+
+  total_revenue_estimate: FILL_THIS
+
+leadership_team:
+  founder_1:
+    name: FILL_THIS
+    title: Fundador / CEO
+    role: FILL_THIS              # O que o founder faz no dia a dia
+    reference_file: founder-dna.yaml
+
+team_size:
+  total_headcount: FILL_THIS
+  key_roles:
+    - FILL_THIS                  # Ex: Fundador/CEO
+    - FILL_THIS                  # Ex: Gestor de tráfego
+  locations:
+    - FILL_THIS
+
+market_analysis:
+  competitive_landscape:
+    your_advantage: FILL_THIS    # Vantagem competitiva principal
+    reference_companies:
+      - name: FILL_THIS
+        note: FILL_THIS
+        role: Concorrente / Referência
+  competitive_moat: FILL_THIS    # Fosso competitivo — o que é difícil de copiar
+  market_timing:
+    why_now: FILL_THIS           # Por que agora é o momento certo?
+  market_segment: FILL_THIS      # Nome do segmento de mercado
+
+stage:
+  current_stage: FILL_THIS      # IDEAÇÃO, VALIDAÇÃO, CRESCIMENTO, ESCALA, PIVOT
+  phase_description: FILL_THIS
+  key_pains:
+    pain_1: FILL_THIS            # Maior dor atual do negócio
+    pain_2: FILL_THIS
+    pain_3: FILL_THIS
+  average_ticket: FILL_THIS      # Ticket médio do cliente
+
+key_metrics:
+  revenue_estimate: FILL_THIS
+  team_size: FILL_THIS
+  market: FILL_THIS              # Ex: Brasil (B2C)
+  growth_funding: FILL_THIS      # Como está sendo financiado o crescimento
+  second_chair: FILL_THIS        # Tem sócio? Sim/Não
+
+company_voice:
+  tone:
+    primary: FILL_THIS           # Ex: Direto, Inspirador, Técnico, Empático
+  personality_archetype: FILL_THIS  # Ex: Herói, Sábio, Rebelde, Criador
+
+strategic_roadmap:
+  priority_1:
+    goal: FILL_THIS
+    timeline: FILL_THIS          # Ex: Q1 2026
+    impact: FILL_THIS
+  priority_2:
+    goal: FILL_THIS
+    timeline: FILL_THIS
+    impact: FILL_THIS
+  priority_3:
+    goal: FILL_THIS
+    timeline: FILL_THIS
+    impact: FILL_THIS
+
+ai_maturity_level: FILL_THIS  # Iniciante, Intermediário, Avançado
+
+completion_checklist:
+  - '[ ] Nome e info básica da empresa'
+  - '[ ] Faturamento e tamanho do time'
+  - '[ ] Produto/serviço identificado'
+  - '[ ] Estágio atual definido'
+  - '[ ] Dores documentadas'
+  - '[ ] Liderança identificada'
+  - '[ ] Posicionamento articulado'
+  - '[ ] Concorrentes mapeados'
+  - '[ ] Roadmap estratégico com prioridades'
+  - '[ ] Missão e visão definidas'
+  - '[ ] Valores definidos'
+  - '[ ] Voz da marca definida'

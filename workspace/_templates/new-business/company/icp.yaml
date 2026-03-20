@@ -1,0 +1,84 @@
+metadata:
+  version: '2.0'
+  company_name: FILL_THIS
+  status: IN_PROGRESS
+  last_updated: 'FILL_THIS'
+  source: Preenchimento manual
+  product_name: SLUG_PLACEHOLDER
+  completeness_percentage: 0
+  etl_pass: 1
+
+# =============================================================================
+# DEFINIÇÃO DO ICP (Ideal Customer Profile)
+# Quem é o cliente PERFEITO? Não o médio — o ideal.
+# =============================================================================
+core_icp:
+  one_sentence_definition: FILL_THIS  # "Meu ICP é [quem] que [problema] e quer [resultado]"
+  icp_name: FILL_THIS                 # Dê um nome ao avatar (ex: "Maria Empreendedora")
+  client_type: FILL_THIS              # B2C ou B2B — descrição do tipo de cliente
+  average_ticket: FILL_THIS
+
+demographics:
+  age:
+    primary_range: FILL_THIS          # Ex: 30-45 anos
+  gender:
+    split: FILL_THIS                  # Ex: 60% feminino, 40% masculino
+  income:
+    range: FILL_THIS                  # Ex: R$5.000-15.000/mês
+  geography:
+    primary_market: FILL_THIS         # Ex: Brasil — capitais e cidades médias
+  educacao: FILL_THIS                 # Ex: Superior completo
+  experiencia: FILL_THIS             # Ex: 3-10 anos de experiência profissional
+
+psychographics:
+  central_pain:
+    what_they_say: FILL_THIS          # O que o ICP fala quando descreve o problema
+    what_they_mean: FILL_THIS         # O que ele realmente quer dizer
+    what_they_fear: FILL_THIS         # Medo profundo — o que ele não quer que aconteça
+
+  lifestyle:
+    - FILL_THIS                       # Comportamento / hábito 1
+    - FILL_THIS                       # Comportamento / hábito 2
+    - FILL_THIS                       # Comportamento / hábito 3
+
+# =============================================================================
+# STACK DE DORES
+# Três camadas: superficial (o que ele reclama), emocional (o que ele sente),
+# existencial (o que ameaça a identidade dele)
+# =============================================================================
+pain_stack:
+  superficial: FILL_THIS             # Sintoma visível — o que ele reclama abertamente
+  emocional: FILL_THIS               # Sentimento por trás — frustração, medo, vergonha
+  existencial: FILL_THIS             # Ameaça à identidade — quem ele não quer ser
+
+archetypes:
+  - name: FILL_THIS                  # Ex: Herói, Sábio, Ruler, Caregiver
+    weight: FILL_THIS                # Porcentagem de peso (todos somam 100)
+  - name: FILL_THIS
+    weight: FILL_THIS
+
+motivations:
+  action_triggers:
+    - FILL_THIS                      # O que faz ele agir e comprar?
+    - FILL_THIS
+    - FILL_THIS
+  paralysis_triggers:
+    - FILL_THIS                      # O que o impede de comprar?
+    - FILL_THIS
+    - FILL_THIS
+
+acquisition_channels:
+  primary: FILL_THIS                 # Canal principal (Ex: Instagram, Google, Indicação)
+  secondary: FILL_THIS               # Canal secundário
+  model: FILL_THIS                   # Jornada de compra resumida
+
+flags:
+  red_flags:
+    - FILL_THIS                      # Sinal de que NÃO é o ICP ideal
+    - FILL_THIS
+  green_flags:
+    - FILL_THIS                      # Sinal de que É o ICP ideal
+    - FILL_THIS
+
+icp_name: FILL_THIS                  # Repete o nome do avatar principal
+subtitle: FILL_THIS                  # Subtítulo descritivo do ICP em uma linha

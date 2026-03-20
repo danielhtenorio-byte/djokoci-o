@@ -1,0 +1,32 @@
+metadata:
+  version: '1.0'
+  product_name: SLUG_PLACEHOLDER
+  status: IN_PROGRESS
+  last_updated: 'FILL_THIS'
+
+# =============================================================================
+# ESTRATÉGIA DE IA DO NEGÓCIO
+# =============================================================================
+maturity:
+  current_level: FILL_THIS           # Iniciante, Intermediário, Avançado
+  description: FILL_THIS             # Descreva o uso atual de IA na empresa
+
+current_ai_usage:
+  areas:
+    - area: FILL_THIS                # Ex: Marketing, Atendimento, Operações
+      ferramentas: FILL_THIS         # Ex: ChatGPT, Claude, Make.com
+      maturidade: FILL_THIS          # Pontual, Sistemático, Integrado
+
+immediate_opportunities:
+  - FILL_THIS                        # Onde IA pode gerar valor rápido (30-90 dias)
+  - FILL_THIS
+  - FILL_THIS
+
+strategic_ai_vision:
+  6_months: FILL_THIS                # O que IA deve fazer pelo negócio em 6 meses
+  12_months: FILL_THIS               # O que IA deve fazer em 12 meses
+  long_term: FILL_THIS               # Visão de longo prazo com IA
+
+aiox_squad_priorities:
+  primary_squad: FILL_THIS           # Qual squad AIOX é mais relevante agora
+  rationale: FILL_THIS               # Por que este squad primeiro
