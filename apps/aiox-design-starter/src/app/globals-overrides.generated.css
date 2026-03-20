@@ -1,0 +1,99 @@
+/* ==========================================================================
+   Globals Overrides (auto-generated for Unknown variant)
+   Overrides hardcoded AIOX gold (#DDD1BB) values in globals.css
+   with Unknown primary (#DDD1BB) using !important for cascade safety.
+   Generated: 2026-03-19T23:01:56.222Z
+   Workspace: unknown | Coverage: 0% | Theme: native-dark
+   DO NOT EDIT — regenerate via: node .aios-core/scripts/ops/token-gen-ops.mjs generate --workspace=unknown
+   ========================================================================== */
+
+/* ── :root overrides ─────────────────────────────────────────────────────── */
+:root {
+  --primary: #DDD1BB !important;
+  --accent: rgba(221, 209, 187, 0.15) !important;
+  --accent-foreground: #0a0a0a !important;
+  --ring: rgba(221, 209, 187, 0.5) !important;
+  --accent-glow: rgba(221, 209, 187, 0.25) !important;
+  --accent-glow-soft: rgba(221, 209, 187, 0.1) !important;
+}
+
+/* ── .dark overrides ─────────────────────────────────────────────────────── */
+.dark {
+  --primary: #DDD1BB !important;
+  --secondary: rgba(221, 209, 187, 0.18) !important;
+  --accent: rgba(221, 209, 187, 0.1) !important;
+  --accent-foreground: #DDD1BB !important;
+  --ring: rgba(221, 209, 187, 0.5) !important;
+  --border-subtle: rgba(221, 209, 187, 0.1) !important;
+  --border-strong: rgba(221, 209, 187, 0.2) !important;
+  --accent-glow: rgba(221, 209, 187, 0.25) !important;
+  --accent-glow-soft: rgba(221, 209, 187, 0.1) !important;
+}
+
+/* ── .brandbook-root overrides ───────────────────────────────────────────── */
+.brandbook-root {
+  --bb-accent: #DDD1BB !important;
+  --bb-dark: #0a0a0a !important;
+  --bb-canvas: #0a0a0a !important;
+  --bb-surface: #141414 !important;
+  --bb-surface-alt: #1e1e1e !important;
+  --bb-surface-deep: #070707 !important;
+  --bb-surface-overlay: rgba(20, 20, 20, 0.94) !important;
+  --bb-surface-panel: #171717 !important;
+  --bb-surface-console: #1e1e1e !important;
+  --bb-surface-hover-strong: #292929 !important;
+  --bb-cream: rgb(237, 237, 237) !important;
+  --bb-cream-alt: rgb(237, 237, 237) !important;
+  --bb-warm-white: #FFFFED !important;
+  --bb-dim: rgba(237, 237, 237, 0.45) !important;
+  --bb-flare: #d2ddbb !important;
+  --bb-border: rgba(237, 237, 237, 0.15) !important;
+  --bb-border-soft: rgba(237, 237, 237, 0.08) !important;
+  --bb-border-strong: rgba(237, 237, 237, 0.22) !important;
+  --bb-border-hover: rgba(237, 237, 237, 0.24) !important;
+  --bb-border-input: rgba(237, 237, 237, 0.15) !important;
+
+  /* Accent opacities — Unknown rgba(221, 209, 187, ...) */
+  --bb-accent-02: rgba(221, 209, 187, 0.02) !important;
+  --bb-accent-03: rgba(221, 209, 187, 0.03) !important;
+  --bb-accent-04: rgba(221, 209, 187, 0.04) !important;
+  --bb-accent-05: rgba(221, 209, 187, 0.05) !important;
+  --bb-accent-06: rgba(221, 209, 187, 0.06) !important;
+  --bb-accent-08: rgba(221, 209, 187, 0.08) !important;
+  --bb-accent-10: rgba(221, 209, 187, 0.1) !important;
+  --bb-accent-12: rgba(221, 209, 187, 0.12) !important;
+  --bb-accent-15: rgba(221, 209, 187, 0.15) !important;
+  --bb-accent-20: rgba(221, 209, 187, 0.2) !important;
+  --bb-accent-25: rgba(221, 209, 187, 0.25) !important;
+  --bb-accent-40: rgba(221, 209, 187, 0.4) !important;
+  --bb-accent-50: rgba(221, 209, 187, 0.5) !important;
+  --bb-accent-75: rgba(221, 209, 187, 0.75) !important;
+  --bb-accent-90: rgba(221, 209, 187, 0.9) !important;
+
+  /* Font stacks */
+  --font-sans: "Inter", system-ui, sans-serif !important;
+  --font-mono: "IBM Plex Mono", monospace !important;
+  --font-display: "Inter", system-ui, sans-serif !important;
+}
+
+/* ── Secondary theme override (bronze block from globals.css) ────────────── */
+.brandbook-root[data-bb-theme="secondary"],
+.brandbook-root[data-bb-theme="bronze"] {
+  --bb-accent: #c8b99d !important;
+  --bb-flare: #bac89d !important;
+  --bb-accent-02: rgba(200, 185, 157, 0.02) !important;
+  --bb-accent-03: rgba(200, 185, 157, 0.03) !important;
+  --bb-accent-04: rgba(200, 185, 157, 0.04) !important;
+  --bb-accent-05: rgba(200, 185, 157, 0.05) !important;
+  --bb-accent-06: rgba(200, 185, 157, 0.06) !important;
+  --bb-accent-08: rgba(200, 185, 157, 0.08) !important;
+  --bb-accent-10: rgba(200, 185, 157, 0.1) !important;
+  --bb-accent-12: rgba(200, 185, 157, 0.12) !important;
+  --bb-accent-15: rgba(200, 185, 157, 0.15) !important;
+  --bb-accent-20: rgba(200, 185, 157, 0.2) !important;
+  --bb-accent-25: rgba(200, 185, 157, 0.25) !important;
+  --bb-accent-40: rgba(200, 185, 157, 0.4) !important;
+  --bb-accent-50: rgba(200, 185, 157, 0.5) !important;
+  --bb-accent-75: rgba(200, 185, 157, 0.75) !important;
+  --bb-accent-90: rgba(200, 185, 157, 0.9) !important;
+}

@@ -1,0 +1,25 @@
+/* ==========================================================================
+   Tenant Tokens Bridge (auto-generated)
+   Source Label: bruno_kosminsky
+   Source: starter/variants/bruno_kosminsky/design-system.config.yaml
+   Generated: 2026-03-19
+   DO NOT EDIT — re-run: npm run tokens:sync:write
+   ========================================================================== */
+
+@import "../../starter/variants/bruno_kosminsky/tokens.css";
+@import "../components/brandbook/styles/keyframes.css";
+@import "../components/brandbook/styles/patterns.css";
+@import "../components/brandbook/styles/primitives.css";
+@import "../components/brandbook/styles/components-lib.css";
+@import "../components/brandbook/styles/editorial-lib.css";
+
+@layer tenant-tokens {
+  .brandbook-root[data-bb-theme="main"] {
+    --bb-accent: #35bd78;
+  }
+
+  .brandbook-root[data-bb-theme="secondary"] {
+    --bb-accent: #2d9e64;
+  }
+
+}

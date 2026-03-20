@@ -1,0 +1,180 @@
+# =============================================================================
+# BUSINESS PROFILE PIPELINE WORKFLOW
+# =============================================================================
+# Pipeline de 6 fases para elicitação completa do perfil de negócio.
+# Popula os 7 YAMLs core no workspace/businesses/{slug}/.
+# =============================================================================
+
+name: business-profile-pipeline
+version: "1.0.0"
+owner: workspace-chief
+squad: aiox-workspace
+
+description: |
+  Pipeline sequencial de 6 fases para elicitar e popular os 7 templates YAML
+  core de um negócio. Orquestrado pelo COO, delega para Vision Chief e CMO
+  conforme o domínio.
+
+# =============================================================================
+# TRIGGERS
+# =============================================================================
+
+triggers:
+  manual:
+    - command: "*setup-business-profile {slug}"
+      action: full_pipeline
+      task: setup-business-profile.md
+
+# =============================================================================
+# PIPELINE PHASES
+# =============================================================================
+
+phases:
+  - id: phase_0
+    name: "Pre-Flight"
+    agent: workspace-chief
+    tasks:
+      - workspace-preflight (bootstrap + essentials validation)
+      - load-workspace-context
+      - add-business (if needed)
+      - scaffold-templates
+    gate:
+      condition: "workspace preflight PASS and 16 YAML files exist in business directory"
+      type: file_check
+    outputs:
+      - evidence/workspace-context-summary.yaml (if slug provided)
+
+  - id: phase_1
+    name: "Formulário Básico"
+    agent: workspace-chief
+    method: formulario
+    tasks:
+      - elicit-company-profile (partial - phases 1-2 only)
+    gate:
+      condition: "company_essence.status == COMPLETE"
+      type: section_check
+      target: company/company-profile.yaml
+    outputs:
+      - company/company-profile.yaml (partial)
+
+  - id: phase_2
+    name: "Deep Dive Fundador"
+    agent: vision-strategist
+    method: entrevista
+    tasks:
+      - elicit-founder-dna
+      - elicit-credentials
+    gate:
+      condition: "completeness_percentage >= 85"
+      type: completeness_check
+      target: company/founder-dna.yaml
+    outputs:
+      - company/founder-dna.yaml
+      - company/credentials.yaml
+
+  - id: phase_3
+    name: "Empresa + Time"
+    agent: workspace-chief
+    method: entrevista + formulario
+    tasks:
+      - elicit-company-profile (remaining phases 3-8)
+      - elicit-team-structure
+    gate:
+      condition: "completeness_percentage >= 85"
+      type: completeness_check
+      target: company/company-profile.yaml
+    outputs:
+      - company/company-profile.yaml (complete)
+      - operations/team-structure.yaml
+
+  - id: phase_4
+    name: "ICP Completo"
+    agent: cmo-architect
+    method: entrevista
+    tasks:
+      - elicit-icp-yaml
+    gate:
+      condition: "completeness_percentage >= 85"
+      type: completeness_check
+      target: company/icp.yaml
+    outputs:
+      - company/icp.yaml
+      - company/diagnosis.yaml (if filled during gate)
+
+  - id: phase_5
+    name: "Brand + Pricing"
+    agent: cmo-architect
+    method: entrevista + formulario
+    tasks:
+      - elicit-brand-yaml
+      - elicit-pricing-strategy
+    gate:
+      condition: "completeness_percentage >= 85"
+      type: completeness_check
+      target: company/brand.yaml
+    outputs:
+      - company/brand.yaml
+      - operations/pricing-strategy.yaml
+
+  - id: phase_6
+    name: "Enriquecimento + Validação"
+    agent: workspace-chief
+    method: sintetizado
+    tasks:
+      - cross-reference validation
+      - authority-story synthesis
+      - completeness report
+    gate:
+      condition: "all 7 YAMLs >= 85%"
+      type: aggregate_check
+    outputs:
+      - company/authority-story.yaml (synthesized)
+      - completeness-report.md
+
+# =============================================================================
+# DEPENDENCIES
+# =============================================================================
+
+dependencies:
+  tasks:
+    - load-workspace-context
+    - scaffold-templates
+    - elicit-company-profile
+    - elicit-founder-dna
+    - elicit-credentials
+    - elicit-team-structure
+    - elicit-icp-yaml
+    - elicit-brand-yaml
+    - elicit-pricing-strategy
+    - setup-business-profile
+  agents:
+    - workspace-chief
+    - vision-strategist
+    - cmo-architect
+
+# =============================================================================
+# CONFIGURATION
+# =============================================================================
+
+config:
+  workspace_preflight:
+    required: true
+    bootstrap_script: squads/aiox-workspace/scripts/bootstrap-workspace.sh
+    essentials_validator: squads/aiox-workspace/scripts/validate-workspace-essentials.sh
+  completeness_gate: 85
+  pause_resume: true
+  max_questions_per_session: 50
+  estimated_total_questions: 210
+  target_templates:
+    company:
+      - founder-dna.yaml
+      - credentials.yaml
+      - company-profile.yaml
+      - brand.yaml
+      - icp.yaml
+      - diagnosis.yaml
+    operations:
+      - team-structure.yaml
+      - pricing-strategy.yaml
+    synthesized:
+      - authority-story.yaml

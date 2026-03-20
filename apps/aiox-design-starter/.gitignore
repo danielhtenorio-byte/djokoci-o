@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# storybook
+storybook-static/
+
+# vercel
+.vercel
+
+# env
+.env*.local
+
+# misc
+.DS_Store
+*.tsbuildinfo
+.vercel-brand/
+.claude/worktrees/
+.tmp/
+.next-*/
+test-results/
+tsconfig.tsbuildinfo
