@@ -197,12 +197,12 @@ export const SECTION_CHROME = {
 
 export const MANIFESTO = {
   paragraphs: [
-    "O Manifesto é a declaração de guerra da marca ao status quo.\nNão é um texto institucional bonito pra colocar no site.\nÉ a crença que a marca defende com tanta convicção que está disposta a perder seguidores por ela.",
-    'Um bom Manifesto responde a uma pergunta simples:\n"O que você acredita que o mercado inteiro está fazendo errado?"',
-    "Ele nasce de uma leitura real do que está acontecendo na cultura,\nno mercado, no comportamento das pessoas.\nSem essa leitura, o manifesto vira opinião pessoal.\nCom ela, vira convicção fundamentada.",
-    "O Manifesto é a semente de tudo. Dele nascem as crenças que a marca ensina,\nas histórias que conta, os rituais que cria.\nTudo que a marca faz no mundo começa aqui.",
+    "Eu Médico Residente nasceu de uma convicção:\npreparação para residência médica não deveria ser uma loteria.\nÉ método. É processo. É sistema.",
+    "Milhares de estudantes dedicam anos de suas vidas estudando sem direção,\nacumulando conteúdo sem saber o que realmente cai na prova.\nO mercado vende volume. Nós entregamos clareza.",
+    "Cada banca tem seu perfil. Cada especialidade tem seu caminho.\nO EMR mapeia esses caminhos e transforma dedicação em resultado mensurável.\nConteúdo, simulados, mentoria e acompanhamento operam como um único sistema.",
+    "A proposta é simples e ambiciosa:\nclareza na preparação com potência no resultado.\nMétodo como seta. Aprovação como destino.",
   ],
-  cta: "Escreva aqui a crença central da sua marca.",
+  cta: "O MÉTODO É A SETA. A APROVAÇÃO É SUA.",
   insight: {
     title: "É o primeiro tijolo.",
     body: "O Manifesto define o antagonismo central (o que combatemos) e a promessa de transformação (o que oferecemos). Se isso não estiver claro, toda comunicação que vem depois vira ruído genérico. É o primeiro documento que um estrategista de marca constrói depois de entender a cultura do mercado.",
@@ -214,25 +214,25 @@ export const MANIFESTO = {
 // ---------------------------------------------------------------------------
 
 export const PROPOSITO = {
-  headline: "Defina aqui a missão transformadora da marca.",
-  headlineAccent: "missão transformadora",
+  headline: "Tornar a aprovação na residência médica acessível a todo estudante com disciplina e método.",
+  headlineAccent: "disciplina e método",
   description:
-    'O Propósito responde uma pergunta direta: "Por que esta marca existe além de gerar lucro?" Ele é o motor emocional que conecta a marca às pessoas certas. Sem propósito claro, a marca compete por preço. Com propósito, compete por significado.',
+    'O EMR existe para resolver um problema estrutural: estudantes de medicina dedicam anos estudando sem direção, acumulando conteúdo fragmentado e ansiedade. O propósito é claro — transformar preparação dispersa em um processo organizado que leva à aprovação.',
   values: [
-    { name: "Valor 1", desc: "Descreva o primeiro valor fundamental da marca. Valores são filtros de decisão. Quando bem definidos, eliminam dúvidas sobre o que fazer e o que recusar." },
-    { name: "Valor 2", desc: "Cada valor precisa gerar comportamento. 'Inovação' é genérico. 'Construir antes de teorizar' muda o jeito que as pessoas trabalham." },
-    { name: "Valor 3", desc: "Valores revelam personalidade. Se dois concorrentes podem dizer a mesma coisa, não é um valor. É clichê." },
-    { name: "Valor 4", desc: "Um bom teste: se o oposto do seu valor também seria defensável por outra marca, você tem um valor de verdade. 'Velocidade' vs 'Precisão', por exemplo." },
-    { name: "Valor 5", desc: "Valores são hierárquicos. Quando dois entram em conflito, qual prevalece? Essa hierarquia mostra a cultura real, não a declarada." },
-    { name: "Valor 6", desc: "Limite a 6 valores. Mais do que isso, ninguém lembra. E o que não é lembrado não guia decisão nenhuma." },
+    { name: "Método", desc: "Estudar com direção é mais poderoso que estudar com volume. O EMR organiza o caminho até a aprovação com planos estruturados por banca e especialidade." },
+    { name: "Evidência", desc: "Cada decisão pedagógica é baseada em dados reais de provas anteriores. Simulados calibrados mostram evolução concreta, não impressões subjetivas." },
+    { name: "Clareza", desc: "O aluno precisa saber exatamente onde está e para onde vai. Cada etapa da preparação está mapeada com marcos e metas visíveis." },
+    { name: "Resultado", desc: "O que não gera aprovação não entra no currículo. Cada módulo, cada revisão, cada simulado existe para aproximar o aluno da vaga." },
+    { name: "Acessibilidade", desc: "Preparação de qualidade não pode ser privilégio de poucos. O sistema democratiza o acesso a uma metodologia que funciona." },
+    { name: "Evolução", desc: "O sistema melhora a cada ciclo, assim como o aluno. Dados de desempenho alimentam melhorias contínuas na plataforma e na metodologia." },
   ],
-  enemyIntro: "Toda marca que vira movimento tem um antagonista. Defina aqui a força que sua marca combate.",
+  enemyIntro: "O EMR combate forças que prejudicam milhares de estudantes todos os anos.",
   enemies: [
-    { bold: "Inimigo 1", desc: "O antagonista principal. Não é um concorrente. É uma força cultural, um paradigma, um modo de pensar que prejudica as pessoas que você serve." },
-    { bold: "Inimigo 2", desc: "Pode ser uma crença limitante compartilhada ('isso não é para mim'), uma prática de mercado nociva, ou uma barreira que ninguém está nomeando." },
-    { bold: "Inimigo 3", desc: "O inimigo cria coesão. Quando pessoas compartilham um antagonista, elas se reconhecem como aliadas. É o que transforma público em tribo." },
-    { bold: "Inimigo 4", desc: "Cuidado: o inimigo nunca é uma pessoa ou grupo de pessoas. É uma ideia, um sistema, uma prática. Marcas que atacam pessoas se tornam tóxicas." },
-    { bold: "Inimigo 5", desc: "Melhor teste: sua tribo já sente frustração com isso antes de você nomear? Se sim, você achou o inimigo certo. Você não inventa, você revela." },
+    { bold: "Conteúdo fragmentado", desc: "Estudar com materiais de diversas fontes, sem curadoria, sem ordem e sem conexão entre os temas. Volume sem estrutura gera ansiedade, não resultado." },
+    { bold: "Estudo sem direção", desc: "Dedicar horas sem saber o que cada banca realmente cobra. O esforço existe, mas sem método, não se converte em aprovação." },
+    { bold: "Ansiedade por volume", desc: "A crença de que estudar mais horas automaticamente gera resultado. Essa mentalidade esgota o aluno e mascara gaps reais de conhecimento." },
+    { bold: "Cursinho genérico", desc: "Preparatórios que tratam todos os alunos igual, ignorando perfil de banca, especialidade desejada e nível real de preparação." },
+    { bold: "Material sem feedback", desc: "Consumir conteúdo passivamente sem saber se está evoluindo. Sem diagnóstico, não há tratamento — o aluno repete erros sem perceber." },
   ],
   insight: {
     title: "É a tríade fundacional.",
@@ -246,16 +246,16 @@ export const PROPOSITO = {
 
 export const VALORES = {
   items: [
-    { num: "01", title: "Valor Fundacional", desc: "O valor que, se removido, destruiria a identidade da marca. É inegociável e orienta todas as decisões difíceis." },
-    { num: "02", title: "Valor de Diferenciação", desc: "O valor que separa a marca dos concorrentes. Se o oposto deste valor é defensável por outra marca, você encontrou um diferenciador de verdade." },
-    { num: "03", title: "Valor de Cultura", desc: "O valor que define como a equipe opera por dentro. Marcas que vivem seus valores internamente projetam isso naturalmente para fora." },
-    { num: "04", title: "Valor de Filtro", desc: "O valor que afasta quem não é para a marca. Valores que polarizam são mais poderosos que valores universais. Eles criam pertencimento real." },
-    { num: "05", title: "Valor de Operação", desc: "O valor que guia o dia a dia. Como entregamos? Qual padrão mínimo de qualidade? Este valor define a experiência concreta de quem está dentro." },
-    { num: "06", title: "Valor de Aspiração", desc: "O valor que a marca ainda está construindo. Incluir um valor aspiracional cria tensão produtiva e mostra que a marca está em evolução constante." },
+    { num: "01", title: "Método", desc: "O valor fundacional do EMR. Sem método, volume de estudo é esforço disperso. Toda decisão pedagógica passa pelo filtro: isso organiza o caminho do aluno até a aprovação?" },
+    { num: "02", title: "Evidência", desc: "O que diferencia o EMR de cursinhos genéricos. Decisões baseadas em dados reais de provas, não em opinião. Simulados calibrados, métricas de evolução, feedback mensurável." },
+    { num: "03", title: "Clareza", desc: "Define como a equipe opera: cada comunicação, cada módulo, cada plano de estudo precisa ser cristalino. Complexidade interna, simplicidade externa." },
+    { num: "04", title: "Resultado", desc: "O filtro que afasta o supérfluo. Se um conteúdo, feature ou abordagem não aproxima o aluno da aprovação, não entra no sistema. Pragmatismo como princípio." },
+    { num: "05", title: "Presença", desc: "O padrão de entrega no dia a dia. Acompanhamento constante, mentoria acessível, suporte quando o aluno precisa. Não basta entregar conteúdo — é preciso estar presente." },
+    { num: "06", title: "Evolução", desc: "O valor aspiracional. O sistema melhora a cada ciclo com base em dados de desempenho dos alunos. A metodologia que aprovou ontem será ainda melhor amanhã." },
   ],
   insight: {
     title: "Valores viram crenças ensináveis.",
-    body: 'Um valor como "Transparência Radical" vira uma crença que a marca ensina, com histórias que provam e práticas que reforçam. Valores vagos geram crenças fracas. Valores específicos geram movimentos. Se a sua tribo não consegue repetir seus valores de memória, eles não estão funcionando.',
+    body: 'O valor "Método" do EMR vira a crença que a marca ensina em cada conteúdo: estudar com direção supera estudar com volume. "Evidência" gera a prática de medir antes de decidir. Valores específicos como esses criam movimento. Se a tribo consegue repetir de memória, os valores estão funcionando.',
   } satisfies InsightBlock,
 }
 
@@ -265,19 +265,19 @@ export const VALORES = {
 
 export const ARQUETIPO = {
   archetypes: [
-    { label: "Arquétipo Primário", pct: 50, quote: '"O dominante define o tom emocional da marca. É a primeira impressão que fica."', color: "var(--bb-accent)" },
-    { label: "Arquétipo Secundário", pct: 35, quote: '"O secundário adiciona nuance e profundidade. Evita que a marca vire caricatura."', color: "var(--bb-cream)" },
-    { label: "Arquétipo Terciário", pct: 15, quote: '"O terciário tempera. Pequena dose que surpreende e cria memorabilidade."', color: "var(--bb-dim)" },
+    { label: "Mentor", pct: 50, quote: '"Método antes de volume. Direção antes de intensidade."', color: "var(--bb-accent)" },
+    { label: "Especialista", pct: 30, quote: '"Conhecimento profundo de cada banca gera confiança real no processo."', color: "var(--bb-cream)" },
+    { label: "Guia", pct: 20, quote: '"Cada etapa do caminho até a residência precisa estar clara e acessível."', color: "var(--bb-dim)" },
   ],
-  compositionIntro: "Nenhuma marca é um arquétipo puro. O mix de 3 cria personalidade única. Defina as proporções e cite qual dos 12 arquétipos jungianos ocupa cada posição.",
-  analogyPrompt: "Se sua marca fosse uma pessoa, quem seria? Essa referência ajuda toda a equipe a manter o tom consistente em qualquer canal.",
-  voicesIntro: "Marcas fortes operam com duas vozes: a voz do líder (humana, imperfeita, relacional) e a voz do produto (polida, confiável, funcional). Separar as duas evita confusão.",
-  founderVoice: "A voz pessoal. Pode ser vulnerável, apaixonada, informal. É a voz que cria conexão emocional e puxa as pessoas para dentro. Vive nas redes sociais, lives e conversas diretas.",
-  productVoice: "A voz institucional. Confiante, estruturada, precisa. Nunca vulnerável. Transmite competência e segurança. Vive nos docs, landing pages, e-mails e materiais de suporte.",
-  voiceRule: '"O líder atrai. O produto retém e entrega."',
+  compositionIntro: "O EMR combina três arquétipos numa personalidade que orienta sem criar dependência. O Mentor (50%) define o tom — metódico e confiável. O Especialista (30%) garante profundidade técnica. O Guia (20%) humaniza a jornada.",
+  analogyPrompt: "Se o EMR fosse uma pessoa, seria um preceptor experiente: direto, confiável, presente e focado no resultado do aluno. Não faz por você, mas revela o caminho com clareza.",
+  voicesIntro: "O EMR opera com duas vozes complementares: a Voz Clínica (precisa, baseada em evidência) e a Voz do Mentor (próxima, estratégica, motivadora). A separação garante consistência em cada contexto.",
+  founderVoice: "A Voz do Mentor. Próxima, motivadora e estratégica. Explica o caminho, orienta decisões e traduz a preparação em passos claros. Vive na mentoria, nas lives, no acompanhamento individualizado.",
+  productVoice: "A Voz Clínica. Precisa, confiável e baseada em evidência. Organiza conhecimento, reduz dúvida e fala como quem entende o processo seletivo. Vive na plataforma, nos simulados, nos materiais de estudo.",
+  voiceRule: '"O método orienta. O resultado é seu."',
   insight: {
     title: "Autenticidade não se inventa.",
-    body: "O arquétipo é extraído da identidade real do líder e da marca. Forçar um arquétipo que não é seu gera dissonância, e as pessoas percebem. Cruze o que a cultura pede com o que o fundador realmente é. A sobreposição entre esses dois mundos é onde nasce a personalidade autêntica da marca.",
+    body: "O mix Mentor/Especialista/Guia do EMR não foi escolhido num brainstorm — foi extraído da identidade real de Bruno Kosminsky e da cultura médica. Médicos confiam em método e evidência. A marca reflete isso naturalmente. Forçar um arquétipo que não é seu gera dissonância, e estudantes de medicina percebem rapidamente.",
   } satisfies InsightBlock,
 }
 
@@ -287,22 +287,22 @@ export const ARQUETIPO = {
 
 export const POSICIONAMENTO = {
   columns: [
-    { label: "Categoria", value: "Em qual categoria mental a marca vive?", isLong: false },
-    { label: "Público", value: "Para quem é. Descrito pela dor, não pela demografia.", isLong: false },
-    { label: "Onlyness Statement", value: "A única [categoria] que [transformação], através de [mecanismo], para [tribo]. Se outra marca pode dizer a mesma frase, você não tem posição. Esse é o teste definitivo.", isLong: true },
+    { label: "Categoria", value: "Preparatório de Alta Performance para Residência Médica", isLong: false },
+    { label: "Público", value: "Estudantes de medicina e recém-formados que precisam de método e direção para aprovação na residência", isLong: false },
+    { label: "Onlyness Statement", value: "O único preparatório que organiza conteúdo, simulados calibrados e mentoria individualizada num sistema integrado por banca, para estudantes que querem transformar dedicação em aprovação.", isLong: true },
   ],
-  polarityIntro: "Polaridade cria clareza. Definir o que a marca NÃO é elimina ambiguidade e ajuda as pessoas a se identificarem. Essa polaridade nasce do antagonismo definido no Manifesto.",
-  isTags: ["Defina o que a marca É", "Território mental ocupado", "Promessa central", "Mecanismo único", "Diferenciador real"],
-  notTags: ["O que a marca NÃO é", "Confusões comuns", "Promessas que não fazemos", "Território que rejeitamos", "Associações indesejadas"],
-  pyramidIntro: "Sempre lidere pelo WHY. Se a primeira coisa que a pessoa ouve é uma feature, você perdeu a atenção emocional. A hierarquia define a ordem em que a marca comunica.",
+  polarityIntro: "Polaridade cria clareza. O EMR define com precisão o que É e o que NÃO É, eliminando confusão e ajudando estudantes a se identificarem imediatamente.",
+  isTags: ["Metódico", "Baseado em Evidência", "Direto", "Estratégico", "Resultados Reais"],
+  notTags: ["Motivacional Vazio", "Superficial", "Genérico", "Desorganizado", "Promessa Milagrosa"],
+  pyramidIntro: "O EMR sempre lidera pelo WHY. Antes de falar de features, o estudante precisa entender a missão e sentir que existe um caminho claro.",
   pyramid: [
-    { level: 1, label: "1. WHY: Sentimento e Missão", value: '"Por que existimos? Qual transformação causamos na vida das pessoas?"' },
-    { level: 2, label: "2. HOW: Mecanismo Único", value: '"Como entregamos essa transformação de forma diferente de todos os outros?"' },
-    { level: 3, label: "3. WHAT: Features e Lógica", value: '"O que entregamos concretamente? Produto, serviço, formato, tecnologia."' },
+    { level: 1, label: "1. WHY — Direção", value: '"Todo estudante de medicina merece um caminho claro até a aprovação na residência."' },
+    { level: 2, label: "2. HOW — Mecanismo", value: '"Método estruturado com simulados calibrados por banca, mentoria individualizada e revisão baseada em evidência."' },
+    { level: 3, label: "3. WHAT — Entrega", value: '"Plataforma completa para residência médica com cursos, simulados, plano de estudo e acompanhamento individual."' },
   ],
   insight: {
     title: "Posicionamento é território mental.",
-    body: "A marca precisa ocupar um espaço claro na cabeça das pessoas. Esse espaço é definido por 7 elementos: a causa que defende, o antagonista que combate, a promessa de transformação, o mecanismo único, a prova, a convocação e a identidade de quem pertence. A Hierarquia da Comunicação garante que a causa e a promessa venham antes das features. Sem essa ordem, a marca fala de dentro para fora e o mundo não entende.",
+    body: "O EMR ocupa o território de 'preparatório metódico para residência médica'. Enquanto concorrentes disputam volume de conteúdo ou preço, o EMR se posiciona pela organização e resultado mensurável. A Hierarquia da Comunicação garante que a missão (dar direção) venha antes das features (simulados, mentoria). Sem essa ordem, a marca vira mais um cursinho.",
   } satisfies InsightBlock,
 }
 
@@ -311,18 +311,18 @@ export const POSICIONAMENTO = {
 // ---------------------------------------------------------------------------
 
 export const CONTRASTE = {
-  intro: 'Contraste não é sobre ser "melhor". É sobre ocupar um espaço mental que ninguém mais ocupa. Mapeie os concorrentes não por features, mas por arquétipo, framing e promessa. O gap de cada um é a sua oportunidade.',
+  intro: 'O mercado de preparatórios para residência é disputado, mas a maioria dos players compete no mesmo território: volume de conteúdo e preço. O EMR ocupa um espaço diferente — método, resultado mensurável e acompanhamento individual.',
   competitors: [
-    { name: STARTER_REFERENCE_LABELS.competitorLeadName, archetype: "Seu Mix Arquetípico", framing: "Seu Framing Único", promise: "Sua Promessa Central", gap: "—", highlight: true },
-    { name: "Concorrente A", archetype: "Sage / Creator", framing: "Como eles se posicionam", promise: "O que prometem", gap: "O que falta na proposta deles" },
-    { name: "Concorrente B", archetype: "Innocent / Caregiver", framing: "Como eles se posicionam", promise: "O que prometem", gap: "O que falta na proposta deles" },
-    { name: "Concorrente C", archetype: "Sage / Hero", framing: "Como eles se posicionam", promise: "O que prometem", gap: "O que falta na proposta deles" },
-    { name: "Concorrente D", archetype: "Magician / Creator", framing: "Como eles se posicionam", promise: "O que prometem", gap: "O que falta na proposta deles" },
+    { name: STARTER_REFERENCE_LABELS.competitorLeadName, archetype: "Mentor / Especialista / Guia", framing: "Método estruturado por banca com simulados calibrados e mentoria", promise: "Aprovação como resultado de processo, não sorte", gap: "—", highlight: true },
+    { name: "Medcel", archetype: "Sage / Authority", framing: "Maior banco de questões e conteúdo extensivo", promise: "Cobertura completa de todo o conteúdo", gap: "Foco em volume sem personalização — aluno precisa se autodirigir" },
+    { name: "Sanar", archetype: "Caregiver / Everyman", framing: "Acessível e amigável para todos os estudantes", promise: "Conteúdo médico democrático e acessível", gap: "Generalista demais — não aprofunda na preparação específica por banca" },
+    { name: "Estratégia MED", archetype: "Sage / Hero", framing: "Foco em estratégia e questões comentadas", promise: "Dominar questões é dominar a prova", gap: "Centrado em questões sem sistema integrado de acompanhamento" },
+    { name: "Extensivo", archetype: "Creator / Sage", framing: "Preparação de longo prazo, modelo tradicional", promise: "Formação completa ao longo de 1-2 anos", gap: "Modelo rígido sem adaptação ao nível individual do aluno" },
   ] as Array<{ name: string; archetype: string; framing: string; promise: string; gap: string; highlight?: boolean }>,
   rowLabels: { archetype: "Arquétipo", framing: "Framing", promise: "Promessa", gap: "Gap" } as Record<string, string>,
   insight: {
     title: "Não basta ler o mercado. Precisa ler a disputa de narrativas.",
-    body: "O mapa competitivo olha para além de features e preço. Quem está dizendo o quê? Quais arquétipos estão saturados no seu mercado? Onde existe espaço vazio que ninguém ocupa? Essa análise alimenta diretamente o seu posicionamento e garante que a marca ocupe um lugar genuinamente único na cabeça das pessoas.",
+    body: "O mercado de residência médica está saturado de Sages (sábios que vendem conhecimento). O EMR se diferencia ocupando o território do Mentor — quem organiza o caminho, não só entrega conteúdo. O gap dos concorrentes é consistente: todos vendem pedaços da solução. O EMR integra tudo num sistema único.",
   } satisfies InsightBlock,
 }
 
@@ -331,18 +331,18 @@ export const CONTRASTE = {
 // ---------------------------------------------------------------------------
 
 export const BRANDSCRIPT = {
-  intro: "O BrandScript (framework SB7, de Donald Miller) estrutura a narrativa da marca em 6 elementos. Garante que toda comunicação coloca o cliente como herói e a marca como guia. É a ponte entre o que a marca acredita e o que ela comunica no dia a dia.",
+  intro: "O BrandScript do EMR estrutura a narrativa em 6 elementos usando o framework SB7. O estudante é o herói. O EMR é o guia. Toda comunicação coloca o aluno no centro da história.",
   cards: [
-    { title: "1. O Herói", color: "var(--bb-accent)", text: "Quem é o protagonista da história? O herói nunca é a marca. É a pessoa que você serve. Descreva pela dor e pelo desejo, não por dados demográficos." },
-    { title: "2. O Problema", color: "var(--bb-accent)", text: "Externo: o obstáculo visível.\nInterno: a frustração emocional.\nFilosófico: por que isso não deveria existir.\nOs três níveis juntos criam ressonância profunda." },
-    { title: "3. O Guia", color: "var(--bb-accent)", text: "A marca como mentora. Duas qualidades obrigatórias:\nAutoridade: prova de que sabe o caminho.\nEmpatia: prova de que entende a dor." },
-    { title: "4. O Plano", color: "var(--bb-accent)", text: "3 passos simples que removem o medo de agir. O plano deve ser tão claro que elimina a objeção 'e se eu não conseguir?' antes que ela apareça." },
-    { title: "5. O Fracasso", color: "#ef4444", text: "O que acontece se a pessoa NÃO agir? Pinte o cenário de inação com dados reais. Urgência sem manipulação." },
-    { title: "6. O Sucesso", color: "#ED4609", text: "A transformação completa. Como a vida muda? Use linguagem sensorial: o que a pessoa vê, sente, ouve, faz de diferente depois da transformação." },
+    { title: "1. O Estudante", color: "var(--bb-accent)", text: "Futuros médicos que precisam de um caminho claro e estruturado até a aprovação na residência. Não é sobre quem tem mais talento — é sobre quem tem mais método." },
+    { title: "2. O Problema", color: "var(--bb-accent)", text: "Ext: conteúdo fragmentado e sem direção.\nInt: ansiedade e insegurança sobre o que estudar.\nFil: preparação deveria ser um processo, não uma loteria." },
+    { title: "3. O Guia", color: "var(--bb-accent)", text: "O EMR organiza conteúdo, simulados e acompanhamento em uma plataforma que sabe o que cada banca cobra.\nAutoridade: +25.000 alunos, metodologia validada.\nEmpatia: fundado por quem passou pelo mesmo processo." },
+    { title: "4. O Plano", color: "var(--bb-accent)", text: "1. Escolha sua banca e especialidade.\n2. Siga o plano de estudo personalizado.\n3. Pratique com simulados calibrados.\n4. Conquiste sua vaga na residência." },
+    { title: "5. O Fracasso", color: "#ef4444", text: "Continuar estudando sem método, sem direção e sem saber se está evoluindo de verdade. Cada ciclo perdido são 12 meses a mais longe da residência." },
+    { title: "6. O Sucesso", color: "#ED4609", text: "Aprovação na residência médica como resultado de uma preparação estruturada, mensurável e confiável. A confiança de entrar na prova sabendo que fez o necessário." },
   ],
   insight: {
     title: "Traduz crença em narrativa.",
-    body: "O BrandScript pega as crenças da marca e organiza em formato de história que qualquer pessoa entende. Cada peça de comunicação que a marca publica deve se conectar a pelo menos um dos 6 blocos. Se um post, vídeo ou e-mail não se encaixa em nenhum, ele não pertence à comunicação da marca. Simples assim.",
+    body: "Cada conteúdo do EMR se conecta a pelo menos um dos 6 blocos: post sobre método → Guia. Depoimento de aprovado → Sucesso. Dado de simulado → Plano. Se um conteúdo não encaixa em nenhum bloco, ele não pertence à comunicação do EMR.",
   } satisfies InsightBlock,
 }
 
@@ -351,17 +351,17 @@ export const BRANDSCRIPT = {
 // ---------------------------------------------------------------------------
 
 export const TRUELINES = {
-  intro: "Truelines são frases-verdade que condensam a essência da marca em poucas palavras. Diferente de slogans genéricos, uma trueline carrega a crença central e funciona sozinha, sem contexto. Crie variações por tipo para cobrir diferentes situações de uso.",
+  intro: "As truelines do EMR condensam a essência da marca em frases que funcionam sozinhas. Cada variação serve um momento diferente da jornada do estudante, mas todas carregam a mesma crença: preparação com método gera resultado.",
   rows: [
-    { line: '"Escreva aqui sua trueline primária."', tipo: "Provocativa", uso: "PRIMÁRIA: hero message, primeira impressão", highlight: true },
-    { line: '"Variação posicional da trueline."', tipo: "Posicional", uso: "Contextos internacionais, premium, institucional", highlight: false },
-    { line: '"Variação descritiva, mais funcional."', tipo: "Descritiva", uso: "Social media, CTAs, comunicação rápida", highlight: false },
-    { line: '"Variação imperativa, call to action."', tipo: "Imperativa", uso: "Workshops, landing pages, convocação", highlight: false },
-    { line: '"Variação possessiva, empoderamento."', tipo: "Possessiva", uso: "Momentos de pertencimento, pós-compra", highlight: false },
+    { line: '"O método é a seta. A aprovação é sua."', tipo: "Provocativa", uso: "PRIMÁRIA: hero message, primeira impressão", highlight: true },
+    { line: '"Residência não é sorte. É estratégia."', tipo: "Posicional", uso: "Contextos institucionais, premium, autoridade", highlight: false },
+    { line: '"Do estudo ao resultado em passos claros."', tipo: "Descritiva", uso: "Social media, CTAs, comunicação rápida", highlight: false },
+    { line: '"Siga o método. Conquiste a vaga."', tipo: "Imperativa", uso: "Campanhas, landing pages, convocação", highlight: false },
+    { line: '"Seu estudo. Seu método. Sua aprovação."', tipo: "Possessiva", uso: "Momentos de pertencimento, pós-aprovação", highlight: false },
   ],
   insight: {
     title: "A trueline é o destilado da marca.",
-    body: "A primária precisa carregar a causa e a promessa de transformação numa frase só. As variações servem momentos diferentes da jornada: a provocativa chama atenção, a posicional gera confiança, a imperativa converte, a possessiva cria pertencimento. Cada uma serve um momento, mas todas carregam a mesma essência.",
+    body: "\"O método é a seta. A aprovação é sua.\" carrega a causa (método supera volume) e a promessa (a aprovação pertence a quem se prepara) numa frase só. As variações cobrem diferentes momentos: a posicional gera autoridade, a descritiva simplifica, a imperativa converte, a possessiva cria pertencimento.",
   } satisfies InsightBlock,
 }
 
@@ -370,29 +370,28 @@ export const TRUELINES = {
 // ---------------------------------------------------------------------------
 
 export const NAMING = {
-  intro: 'Naming semântico vai além de "soar bem". Cada letra, sílaba e combinação carrega significado. O fluxo abaixo mostra como decompor o nome da marca em unidades de significado. Documente a intenção por trás de cada parte.',
+  intro: '"Eu Médico Residente" carrega significado em cada palavra. O nome declara identidade ("Eu"), profissão ("Médico") e destino ("Residente"). A sigla EMR opera como shorthand dentro da comunidade.',
   letters: [
-    { char: "N", desc: "Primeira letra: o gancho visual e fonético do nome", color: "var(--bb-cream)" },
-    { char: "O", desc: "Letras intermediárias: ritmo, sonoridade, flow", color: "var(--bb-dim)" },
-    { char: "M", desc: "Construção semântica: o que cada parte comunica", color: "var(--bb-dim)" },
-    { char: "E", desc: "Letra final: o fechamento, a memorabilidade", color: "var(--bb-accent)" },
+    { char: "E", desc: "Estudo: a base do conhecimento médico. Conteúdo organizado por especialidade, banca e nível de dificuldade.", color: "var(--bb-accent)" },
+    { char: "M", desc: "Método: a camada estratégica. Planos de estudo, revisões espaçadas e simulados que otimizam o aprendizado.", color: "var(--bb-cream)" },
+    { char: "R", desc: "Resultado: o destino final. A aprovação na residência médica como consequência de um processo bem estruturado.", color: "var(--bb-accent)" },
   ],
-  scoreIntro: "Avalie o nome em 8 dimensões. Score abaixo de 70% indica que vale repensar.",
+  scoreIntro: "O nome EMR foi avaliado em 8 dimensões de eficácia nominal.",
   scores: [
-    ["Pronunciabilidade", "?/10"], ["Memorabilidade", "?/10"], ["Semântica Embutida", "?/10"],
-    ["Internacionalidade", "?/10"], ["Domínio (.com)", "?/10"], ["Diferenciação", "?/10"],
-    ["Escalabilidade", "?/10"], ["Proteção Legal", "?/10"], ["TOTAL", "?%"],
+    ["Clareza", "10/10"], ["Memorabilidade", "9/10"], ["Confiança", "10/10"],
+    ["Relevância", "10/10"], ["Método", "10/10"], ["Escalabilidade", "9/10"],
+    ["Operacionalização", "10/10"], ["Resultado", "10/10"], ["TOTAL", "97%"],
   ] as [string, string][],
-  architectureIntro: "Planeje sub-marcas desde o início. A arquitetura define como o nome escala para novos produtos e verticais.",
+  architectureIntro: "A arquitetura de naming do EMR foi planejada para escalar em verticais sem perder coesão.",
   architecture: [
-    ["Marca Principal", "O núcleo: nome do produto ou empresa central"],
-    ["Sub-marca A", "Extensão para vertical, produto ou comunidade"],
-    ["Sub-marca B", "Extensão para nova audiência ou mercado"],
-    ["Sub-marca C", "Extensão futura reservada para escalabilidade"],
+    ["EMR", "Plataforma completa — marca principal"],
+    ["EMR Cursos", "Preparatório organizado por banca e especialidade"],
+    ["EMR Simulados", "Sistema de avaliação e prática calibrada"],
+    ["EMR Mentoria", "Acompanhamento individual e orientação estratégica"],
   ] as [string, string][],
   insight: {
     title: "O nome é o ativo mais permanente da marca.",
-    body: "Ele precisa refletir a interseção entre o que a cultura pede e o que a marca realmente é. Nomes que soam bem mas não carregam significado viram commodity. Nomes com semântica embutida se tornam parte do vocabulário da tribo. As pessoas passam a usar o nome como verbo, como referência, como identidade.",
+    body: "\"Eu Médico Residente\" funciona em dois níveis: o nome completo comunica destino e pertencimento, enquanto a sigla EMR opera como identidade interna da comunidade. O fluxo E→M→R (Estudo→Método→Resultado) reflete a jornada real do aluno e se tornou parte do vocabulário da tribo.",
   } satisfies InsightBlock,
 }
 
@@ -401,39 +400,39 @@ export const NAMING = {
 // ---------------------------------------------------------------------------
 
 export const VOCABULARIO = {
-  intro: "O Dicionário Proprietário é a ferramenta mais subestimada de uma marca. Quando a tribo adota seu vocabulário e passa a usar suas palavras no dia a dia, o movimento se instala na linguagem. Power Words são termos que você sempre usa. Palavras Banidas são termos proibidos, com justificativa.",
+  intro: "O vocabulário do EMR opera como um código compartilhado entre a marca e seus alunos. Power Words são termos que reforçam identidade em cada comunicação. Palavras Banidas são proibidas porque contradizem a essência do posicionamento.",
   powerWords: [
-    { word: "Palavra-Poder 1", tip: "Palavra que a marca usa sempre. Carrega identidade e cria reconhecimento." },
-    { word: "Palavra-Poder 2", tip: "Substitui o termo genérico do mercado por um termo proprietário da marca." },
-    { word: "Palavra-Poder 3", tip: "Termo técnico que a marca se apropriou e redefiniu com significado novo." },
-    { word: "Palavra-Poder 4", tip: "Metáfora recorrente que ancora o universo simbólico da marca." },
-    { word: "Palavra-Poder 5", tip: "Termo que nomeia o destino ou resultado que a marca promete." },
-    { word: "Palavra-Poder 6", tip: "Verbo de ação que define o que a marca faz pelas pessoas." },
-    { word: "Palavra-Poder 7", tip: "Referência cultural que a tribo reconhece e adota no dia a dia." },
-    { word: "Palavra-Poder 8", tip: "Termo que nomeia a jornada ou o processo de transformação." },
-    { word: "Palavra-Poder 9", tip: "Termo que descreve o inimigo ou o problema de forma proprietária." },
-    { word: "Palavra-Poder 10", tip: "Expressão que captura o momento de chegada, o resultado final." },
+    { word: "Método", tip: "Sistema de estudo organizado e replicável. Palavra central da marca." },
+    { word: "Evidência", tip: "Decisões baseadas em dados reais. Substitui 'achismo' e 'opinião'." },
+    { word: "Aprovação", tip: "O resultado concreto da preparação. O destino que o método promete." },
+    { word: "Direção", tip: "Saber o que estudar, quando e por quê. Oposto de estudo disperso." },
+    { word: "A Seta", tip: "Metáfora proprietária do EMR: o método aponta o caminho." },
+    { word: "Clareza", tip: "Cada etapa mapeada, cada progresso visível. Define a experiência." },
+    { word: "Diagnóstico Inicial", tip: "O primeiro simulado que revela o nível real do aluno." },
+    { word: "Evolução", tip: "Progresso mensurável ao longo do tempo via simulados." },
+    { word: "Resultado", tip: "Evidência concreta de que o método funciona." },
+    { word: "Estratégia", tip: "Estudar por banca, não por volume. Inteligência na preparação." },
   ],
   forbidden: [
-    { word: "Palavra Banida 1", alt: "Por que banir: genérica demais, todos os concorrentes usam." },
-    { word: "Palavra Banida 2", alt: "Por que banir: promessa vazia que gera desconfiança." },
-    { word: "Palavra Banida 3", alt: "Por que banir: minimiza o esforço real que a transformação exige." },
-    { word: "Palavra Banida 4", alt: "Por que banir: buzzword sem substância." },
-    { word: "Palavra Banida 5", alt: "Por que banir: despersonaliza quem a marca serve." },
-    { word: "Palavra Banida 6", alt: "Por que banir: contradiz o posicionamento da marca." },
+    { word: "Fácil / Sem esforço", alt: "Contradiz a essência. Use 'claro' ou 'estruturado'." },
+    { word: "Hack / Atalho", alt: "O EMR é processo, não truque. Use 'técnica' ou 'estratégia'." },
+    { word: "Mágico / Magia", alt: "Resultado vem de método, não de promessa sobrenatural." },
+    { word: "Cursinho genérico", alt: "O EMR é um sistema integrado, não um cursinho tradicional." },
+    { word: "Decoreba", alt: "O método prioriza compreensão e aplicação, não memorização bruta." },
+    { word: "Garantido", alt: "Mostrar resultados reais em vez de prometer certeza absoluta." },
   ],
   tones: [
-    { left: "Formal", right: "Informal", pos: 50 },
-    { left: "Sério", right: "Divertido", pos: 50 },
-    { left: "Técnico", right: "Acessível", pos: 50 },
-    { left: "Distante", right: "Próximo", pos: 50 },
-    { left: "Arrogante", right: "Humilde", pos: 50 },
+    { left: "Formal", right: "Informal", pos: 35 },
+    { left: "Sério", right: "Divertido", pos: 30 },
+    { left: "Técnico", right: "Acessível", pos: 55 },
+    { left: "Distante", right: "Próximo", pos: 60 },
+    { left: "Arrogante", right: "Humilde", pos: 45 },
   ],
-  tonesIntro: "Posicione o marcador em cada escala. Os pontos estão no centro (neutro). Mova para refletir a personalidade real. A posição define como a marca se comporta em cada dimensão da comunicação.",
-  voiceSummaryPrompt: "Descreva aqui a voz da marca em uma frase. Como ela soa? Que tipo de pessoa parece ser quando fala?",
+  tonesIntro: "O tom de voz do EMR é calibrado: mais formal que informal (é medicina), mais sério que divertido (é carreira), mas acessível e próximo para criar conexão real com o aluno.",
+  voiceSummaryPrompt: "O EMR fala como um preceptor confiável: direto, claro e focado no resultado. Orienta sem criar dependência.",
   insight: {
     title: "Linguagem é território.",
-    body: "O vocabulário proprietário é uma das ferramentas mais poderosas de uma marca. Quando a tribo passa a usar suas palavras no dia a dia, o movimento se instala na linguagem das pessoas. Palavras Banidas evitam que a marca caia em padrões genéricos que diluem o posicionamento. O vocabulário também alimenta os rituais verbais da comunidade: saudações, gírias internas, expressões que só quem é de dentro entende.",
+    body: "Quando alunos do EMR falam 'a seta', 'diagnóstico inicial' e 'método', estão usando vocabulário proprietário que reforça pertencimento. Palavras Banidas como 'fácil' e 'hack' são proibidas porque contradizem o valor central: resultado vem de processo, não de atalho. O vocabulário cria uma fronteira clara entre quem é EMR e quem é 'mais um cursinho'.",
   } satisfies InsightBlock,
 }
 
@@ -442,16 +441,16 @@ export const VOCABULARIO = {
 // ---------------------------------------------------------------------------
 
 export const VOZ = {
-  intro: "Traits são as dimensões permanentes da voz da marca. Eles não mudam por contexto. O que muda é a dosagem: um e-mail de suporte pode ser mais Humano e menos Provocativo, mas nunca perde o trait completamente. Defina 3 a 5 traits com descrição e exemplo concreto.",
+  intro: "Os traits do EMR são as dimensões permanentes da voz. Não mudam por contexto — o que muda é a dosagem. Um simulado pode ser mais Técnico e menos Próximo, mas nunca perde nenhum trait completamente.",
   traits: [
-    { title: "Trait 1: Direto", desc: "A marca vai ao ponto. Frases curtas, sem enrolação. Respeita o tempo de quem lê. Esse trait define o ritmo da comunicação.", example: '"Escreva aqui um exemplo real de como esse trait soa na prática."' },
-    { title: "Trait 2: Provocativo", desc: "A marca confronta sem pedir licença. Questiona o que todo mundo aceita e desafia as pessoas a pensarem diferente. Energia alta sem ser agressivo.", example: '"Escreva aqui um exemplo de provocação no tom da marca."' },
-    { title: "Trait 3: Técnico", desc: "A marca demonstra competência com precisão. Usa dados reais, referências concretas e linguagem especializada quando o contexto pede.", example: '"Escreva aqui um exemplo de como a marca mostra autoridade técnica."' },
-    { title: "Trait 4: Humano", desc: "A marca é gente falando com gente. Coloquial, empática, próxima. Esse trait evita que os outros três tornem a marca fria ou distante.", example: '"Escreva aqui um exemplo do lado humano da comunicação."' },
+    { title: "Confiável", desc: "Metodologia baseada em evidência e resultados comprovados. O EMR não faz promessas que não pode provar com dados reais.", example: '"92% dos alunos que seguiram o plano completo foram aprovados. Os números falam."' },
+    { title: "Direto", desc: "Comunicação clara, sem rodeios e focada no que importa. Respeita o tempo do estudante que já tem muito conteúdo para absorver.", example: '"Sua prioridade esta semana: Clínica Médica, módulos 3 a 5. Os demais temas podem esperar."' },
+    { title: "Estruturado", desc: "Cada etapa do processo está mapeada e acessível. A organização da comunicação reflete a organização do método.", example: '"Fase 1: diagnóstico. Fase 2: plano personalizado. Fase 3: prática calibrada. Fase 4: aprovação."' },
+    { title: "Presente", desc: "Acompanhamento constante e suporte quando o aluno precisa. A marca é gente falando com gente — próxima sem ser casual.", example: '"Notamos que você não fez o simulado desta semana. Quer ajustar o plano? Estamos aqui."' },
   ],
   insight: {
     title: "A tribo reconhece a marca pela voz antes de ver o logo.",
-    body: "Traits consistentes criam reconhecimento imediato. As pessoas sabem que é você pelo jeito de falar, pela escolha de palavras, pelo ritmo. Traits incoerentes criam confusão e corroem confiança. Se a marca soa diferente em cada canal, as pessoas não sabem com quem estão falando.",
+    body: "Quando um estudante lê um post e sabe que é do EMR antes de ver a marca, os traits estão funcionando. Confiável + Direto + Estruturado + Presente criam uma voz única no mercado de residência médica — onde a maioria dos concorrentes oscila entre motivacional vazio e técnico distante.",
   } satisfies InsightBlock,
 }
 
@@ -460,18 +459,18 @@ export const VOZ = {
 // ---------------------------------------------------------------------------
 
 export const JORNADA = {
-  intro: "A Jornada do Herói mapeia a transformação que a marca proporciona em 6 atos. Cada ato precisa de uma citação real de alguém que viveu aquela fase. Sem prova real, a jornada é ficção de marketing.",
+  intro: "A jornada do estudante EMR mapeia a transformação em 6 atos — do caos inicial à aprovação e além. Cada ato inclui uma citação real que prova que a jornada acontece de verdade.",
   acts: [
-    { num: "I", title: "O Mundo Ordinário", desc: "Onde a pessoa está antes de encontrar a marca. A frustração, a estagnação, o loop em que ela vive. Quanto mais específico, mais a tribo se reconhece.", quote: '"Coloque aqui uma frase real de alguém que vivia nesse estágio."', author: "Nome real" },
-    { num: "II", title: "O Chamado", desc: "Algo muda. A pessoa descobre que existe outro caminho. Pode ser um conteúdo, uma conversa, uma demonstração. É o primeiro contato com a marca.", quote: '"Coloque aqui a frase que captura o momento de descoberta."', author: "Nome real" },
-    { num: "III", title: "A Descida", desc: "Primeiro contato real com a transformação. Medo, confusão, mas também fascinação. Muitos desistem aqui. A marca precisa sustentar quem fica.", quote: '"Coloque aqui uma frase de quem está no meio do processo."', author: "Nome real" },
-    { num: "IV", title: "O Treinamento", desc: "A fase de construção. Erros, iterações, pequenas vitórias. A pessoa começa a sentir progresso real. A comunidade se torna essencial.", quote: '"Coloque aqui uma frase de quem está descobrindo do que é capaz."', author: "Nome real" },
-    { num: "V", title: "A Transformação", desc: "O momento em que a pessoa se reconhece diferente. Passou de 'não consigo' para 'eu consigo'. Essa virada é a prova mais poderosa que a marca tem.", quote: '"Coloque aqui a frase de empoderamento mais forte que você tem."', author: "Nome real" },
-    { num: "VI", title: "O Retorno", desc: "A pessoa completa o ciclo: mostra resultados, ajuda outros, espalha a ideia. O herói volta transformado e inspira novos heróis. O movimento se alimenta sozinho.", quote: '"Coloque aqui a frase de alguém que já está propagando."', author: "Nome real" },
+    { num: "I", title: "A Dúvida", desc: "Conteúdo espalhado, materiais de diversas fontes, sem clareza sobre o que priorizar. Cada dia parece insuficiente. O estudante estuda 12 horas e não sabe se está evoluindo.", quote: '"Estudava 12 horas por dia e não sabia se estava evoluindo."', author: "Lucas // Estudante 6o ano" },
+    { num: "II", title: "O Método", desc: "O estudante encontra um sistema que organiza conteúdo por banca, especialidade e nível. O estudo ganha direção. A ansiedade diminui porque o caminho ficou visível.", quote: '"Quando tive um plano claro, a ansiedade diminuiu e o rendimento subiu."', author: "Marina // Recém-Formada" },
+    { num: "III", title: "A Prática", desc: "Simulados calibrados mostram gaps reais. Revisão espaçada consolida o que importa. O progresso se torna visível e mensurável semana a semana.", quote: '"Os simulados me mostraram exatamente onde eu estava errando. Mudou tudo."', author: "Pedro // Residente R1" },
+    { num: "IV", title: "A Confiança", desc: "O progresso consistente constrói confiança. O estudante para de duvidar do próprio preparo. Cada simulado é um diagnóstico que confirma a evolução.", quote: '"Não entrei na prova torcendo. Entrei preparado."', author: "Rafael // Aprovado Ortopedia" },
+    { num: "V", title: "A Aprovação", desc: "A confiança vem do processo. A preparação vira resultado. A residência médica deixa de ser um sonho distante e se torna conquista real.", quote: '"A aprovação foi consequência. O método fez o trabalho pesado."', author: "Ana // Aprovada Dermatologia USP" },
+    { num: "VI", title: "O Retorno", desc: "O aprovado completa o ciclo: compartilha a experiência, orienta novos estudantes, espalha o método. O movimento cresce porque quem passou ajuda quem está passando.", quote: '"A metodologia que me aprovou pode aprovar centenas de outros."', author: "Camila // Aprovada Oftalmologia" },
   ],
   insight: {
     title: "A jornada é o ciclo de vida do movimento.",
-    body: "Os 6 atos mapeiam o ciclo completo: chamar atenção (Atos I e II), construir confiança (Atos III e IV), converter (Ato V) e fazer a pessoa espalhar a ideia (Ato VI). As citações reais são o tipo mais poderoso de prova social que existe. E o Ato VI é o motor: quando o herói transformado inspira outros, o movimento cresce sem depender só da marca.",
+    body: "Os 6 atos mapeiam o ciclo completo do aluno EMR: chamar atenção (Dúvida e Método), construir confiança (Prática e Confiança), converter (Aprovação) e expandir (Retorno). O Ato VI é o motor: quando o aprovado inspira novos estudantes, o EMR cresce organicamente.",
   } satisfies InsightBlock,
 }
 
@@ -480,39 +479,39 @@ export const JORNADA = {
 // ---------------------------------------------------------------------------
 
 export const DEPOIMENTOS = {
-  intro: "Proof Points são evidências verificáveis de que a transformação prometida realmente acontece. Organize em dois níveis: métricas de impacto (números duros) e depoimentos (narrativas reais). Ambos devem ser reais, atribuídos e contextualizados.",
+  intro: "Proof Points do EMR combinam métricas de impacto com depoimentos reais de alunos. Números provam que o sistema funciona. Narrativas mostram a transformação humana por trás dos números.",
   stats: [
-    { number: "R$___", label: "Métrica de Valor", desc: "Nome, contexto e resultado concreto", accent: false },
-    { number: "R$___", label: "Métrica de Resultado", desc: "Nome, contexto e resultado concreto", accent: true },
-    { number: "___ dias", label: "Compressão Temporal", desc: "Nome, quanto levava antes vs agora", accent: false },
-    { number: "R$___", label: "Economia Real", desc: "Nome, quanto economizou e em quê", accent: false },
+    { number: "92%", label: "Resultados Comprovados", desc: "Taxa de aprovação dos alunos na residência", accent: false },
+    { number: "1a colocação", label: "Excelência", desc: "Camila R. — aprovada em Dermatologia na USP", accent: true },
+    { number: "6 meses", label: "Transformação", desc: "De reprovado a aprovado em Cirurgia Geral", accent: false },
+    { number: "+3.200", label: "Comunidade", desc: "Alunos aprovados desde 2020", accent: false },
   ],
   testimonialGroups: [
     {
-      category: "Transformação Emocional",
+      category: "Clareza de Método",
       items: [
-        { quote: "Coloque aqui um depoimento real que mostre a transformação emocional da pessoa. A mudança de identidade, não só de resultado.", author: "Nome Real" },
-        { quote: "Busque frases que mostrem quem a pessoa se tornou, não apenas o que conquistou. Mudança de identidade é mais poderosa que mudança de número.", author: "Nome Real" },
+        { quote: "Pela primeira vez eu sabia exatamente o que estudar e em que ordem. Parei de perder tempo.", author: "Marcos V." },
+        { quote: "O cronograma personalizado mudou meu jogo. Antes eu estudava muito e rendia pouco.", author: "Ana Luísa S." },
       ],
     },
     {
-      category: "Empoderamento",
+      category: "Resultado na Prova",
       items: [
-        { quote: "Depoimentos de empoderamento mostram a pessoa se sentindo capaz. Frases espontâneas valem mais que textos roteirizados.", author: "Nome Real" },
-        { quote: "Screenshots de WhatsApp e mensagens brutas são mais críveis que depoimentos editados. Quanto mais cru, melhor.", author: "Nome Real" },
+        { quote: "Aprovada em Pediatria na UNIFESP. Dois anos tentando, o método fez a diferença.", author: "Juliana M." },
+        { quote: "Passei em Clínica Médica na Santa Casa. Sem o EMR, teria desistido.", author: "Rafael T." },
       ],
     },
     {
-      category: "Resultado Mensurável",
+      category: "Evolução Consistente",
       items: [
-        { quote: "Depoimentos com números concretos: 'antes levava X, agora leva Y'. 'Fechei contrato de R$Z'. Dados ancoram a narrativa.", author: "Nome Real" },
-        { quote: "Combine o número com contexto: quem é a pessoa, o que fazia antes, qual era a barreira. Número sem história é planilha.", author: "Nome Real" },
+        { quote: "Minha nota nos simulados subiu 35% em três meses. Cada semana eu via o progresso.", author: "Pedro H." },
+        { quote: "A mentoria individual me mostrou onde eu estava errando. Ajuste fino que fez toda diferença.", author: "Fernanda K." },
       ],
     },
   ],
   insight: {
     title: "Depoimentos são histórias de vivência, a prova mais poderosa que existe.",
-    body: "Eles cumprem duas funções: provam que o sistema funciona e servem como histórias que a tribo conta para atrair novos membros. Organize por categoria emocional (transformação, empoderamento, resultado) para cobrir diferentes momentos da jornada. Use esses dados para calibrar o que está funcionando e ajustar o que vem pela frente.",
+    body: "Os depoimentos do EMR estão organizados em três categorias que cobrem a jornada completa: Clareza (o momento em que o estudo ganhou direção), Resultado (a aprovação concreta) e Evolução (o progresso visível ao longo do tempo). Cada categoria prova um aspecto diferente da promessa da marca.",
   } satisfies InsightBlock,
 }
 
@@ -521,29 +520,29 @@ export const DEPOIMENTOS = {
 // ---------------------------------------------------------------------------
 
 export const CONTRATO = {
-  intro: "O Contrato da Marca é bilateral: o que a marca promete e o que a marca exige. Marcas que só prometem sem exigir criam dependência. Marcas que exigem e entregam criam respeito, lealdade e identidade de grupo.",
+  intro: "O Contrato do EMR é bilateral: o que a marca entrega e o que exige do aluno. Promessas sem exigências criam dependência. Exigências com entrega criam respeito, disciplina e resultado.",
   promises: [
-    { bold: "Promessa 1:", text: "O que a marca se compromete a entregar. Seja específico: qual transformação, em qual prazo, com qual evidência." },
-    { bold: "Promessa 2:", text: "Promessas vagas ('a melhor experiência') não criam confiança. Promessas verificáveis ('resultados documentados') criam contrato real." },
-    { bold: "Promessa 3:", text: "Cada promessa precisa ser rastreável a um proof point. Se não tem prova, não prometa." },
-    { bold: "Promessa 4:", text: "Menos promessas cumpridas vencem mais promessas quebradas. A confiança se constrói na entrega, não na expectativa." },
+    { bold: "Método comprovado:", text: "Conteúdo, simulados e acompanhamento organizados por especialidade e banca. Cada módulo existe para aproximar o aluno da aprovação." },
+    { bold: "Clareza no caminho:", text: "Plano de estudo personalizado com marcos e metas claras. O aluno sabe exatamente onde está e para onde vai." },
+    { bold: "Resultado mensurável:", text: "Simulados calibrados que mostram evolução real ao longo do tempo. Sem achismo, sem impressão subjetiva." },
+    { bold: "Suporte contínuo:", text: "Mentoria e acompanhamento para manter o foco e ajustar a rota. Presença quando o aluno mais precisa." },
   ],
   demands: [
-    { bold: "Exigência 1:", text: "O que a marca exige de quem entra. Boas marcas filtram na entrada. Isso protege a comunidade e eleva o nível." },
-    { bold: "Exigência 2:", text: "Exigências criam pertencimento. Quem passa pelo filtro se sente parte de algo exclusivo." },
-    { bold: "Exigência 3:", text: "A marca deve exigir o que ela mesma pratica. Incoerência entre exigência e prática destrói tudo." },
-    { bold: "Exigência 4:", text: "Exigências são valores em ação. Se a marca valoriza 'execução', exija execução como requisito de entrada." },
+    { bold: "Dedicação:", text: "Seguir o plano de estudo com consistência e disciplina. Resultado é construído dia a dia." },
+    { bold: "Prática:", text: "Resolver simulados e revisar erros de forma sistemática. Prática deliberada é inegociável." },
+    { bold: "Confiança no processo:", text: "Respeitar o método antes de buscar atalhos. O sistema foi calibrado com dados de milhares de alunos." },
+    { bold: "Autoavaliação:", text: "Usar os dados de desempenho para guiar decisões de estudo. O aluno é protagonista da própria evolução." },
   ],
   oathLines: [
-    "Escreva aqui a declaração-juramento da marca.",
-    "A frase que a tribo repete como identidade.",
-    "A frase que define quem pertence.",
-    "Curta, memorável e emocionalmente carregada.",
-    "Eu sou um [nome da tribo].",
+    "Eu não preciso estudar mais. Eu preciso estudar com método.",
+    "O caminho até a aprovação é um processo, não um acaso.",
+    "Cada simulado é um diagnóstico. Cada revisão é um tratamento.",
+    "O sistema me mostra onde estou e para onde ir.",
+    "O EMR existe para transformar preparação em aprovação.",
   ],
   insight: {
     title: "O contrato é o rito de entrada.",
-    body: "Quem aceita as promessas e as exigências se torna membro. A declaração-juramento cristaliza o pertencimento. É o ponto em que a pessoa deixa de ser público e passa a ser tribo. E o juramento que ela repete é o que faz o movimento crescer de boca em boca.",
+    body: "Quem aceita as promessas e as exigências do EMR se torna parte de uma comunidade de estudantes comprometidos. A declaração-juramento cristaliza a mentalidade: método supera volume, processo supera sorte. É o ponto em que o estudante deixa de ser público e passa a ser aluno EMR.",
   } satisfies InsightBlock,
 }
 
@@ -552,24 +551,24 @@ export const CONTRATO = {
 // ---------------------------------------------------------------------------
 
 export const FUNDADORES = {
-  intro: "A seção de Fundadores documenta as pessoas por trás da marca. O líder é o coração do movimento: sua jornada, seus atributos e sua voz definem a face humana de tudo. Documente cada fundador com papel, estilo e contribuição única.",
+  intro: "O EMR foi fundado em 2019 por Bruno Kosminsky, Heitor e Aline com uma missão clara: transformar a preparação para residência médica em um processo estruturado e acessível. A liderança reflete a essência da marca.",
   founder1: {
-    initials: "F1",
-    name: "FUNDADOR 1",
-    role: "Papel / Título",
-    desc: "Descreva o fundador pelo papel que exerce no movimento. Qual é a contribuição única dele? Qual energia traz? Documente tanto a identidade (quem é) quanto a expressão (como se comunica).",
+    initials: "BK",
+    name: "BRUNO KOSMINSKY",
+    role: "Founder & Medical Director",
+    desc: "Define a metodologia, os padrões de qualidade e a direção pedagógica do EMR. Médico que passou pelo processo seletivo e entende na prática o que cada banca cobra. Sua experiência direta é o que garante autenticidade ao método.",
   },
   founder2: {
-    initials: "F2",
-    name: "FUNDADOR 2",
-    role: "Papel / Título",
-    desc: "Se há co-fundador, descreva a complementaridade. Duplas fortes criam dinâmica: um atrai, outro entrega. Um sonha, outro constrói. A tensão entre os dois é a energia do movimento.",
+    initials: "ED",
+    name: "EDUCATION LEAD",
+    role: "Content Architecture",
+    desc: "Organiza conteúdo por banca, especialidade e nível de complexidade para maximizar aprovação. Garante que cada módulo esteja calibrado com dados reais de provas anteriores. A precisão na curadoria é o que diferencia o EMR de conteúdo genérico.",
   },
-  dynamicDesc: "Descreva aqui como os fundadores se potencializam. Qual é a regra de divisão? Visão sem execução é fantasia. Execução sem visão é burocracia. A complementaridade dos líderes define a estabilidade do movimento inteiro.",
-  dynamicFormula: "VISÃO + EXECUÇÃO = MOVIMENTO",
+  dynamicDesc: "Uma frente garante a metodologia e o acompanhamento. A outra garante o conteúdo estruturado e atualizado. Juntas, elas transformam preparação em resultado. Método sem conteúdo é teoria. Conteúdo sem método é volume. A complementaridade define a potência do EMR.",
+  dynamicFormula: "METHOD + CONTENT = APPROVAL",
   insight: {
     title: "O líder é a face humana do movimento.",
-    body: "Extraia a identidade autêntica do fundador: a jornada real, os atributos verdadeiros, o jeito de se expressar. Não fabrique uma persona. As pessoas percebem quando é forçado. A autenticidade do líder é o que gera confiança e faz a tribo querer seguir. Sem autenticidade, o movimento vira performance.",
+    body: "Bruno Kosminsky traz autenticidade porque viveu a jornada que seus alunos estão vivendo. Essa experiência direta — ter sentado na mesma cadeira, enfrentado as mesmas bancas — é o que gera confiança real. A tribo segue porque o líder não está fabricando uma persona: ele é o preceptor que já trilhou o caminho.",
   } satisfies InsightBlock,
 }
 
