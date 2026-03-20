@@ -57,11 +57,11 @@ export function AdvancedPage() {
               <BbAccordion
                 items={[
                   {
-                    title: "What is the starter framework?",
+                    title: "What is the EMR Design System?",
                     defaultOpen: true,
                     content: (
                       <p style={{ fontFamily: "var(--font-mono)", fontSize: "0.675rem", color: "var(--dim)", margin: 0 }}>
-                        The starter framework is a reusable brandbook foundation that gives your team a pre-wired visual system, editorial structure, and component baseline to customize faster.
+                        The EMR Design System is a complete visual and editorial system built for Eu Medico Residente, providing design tokens, components, and brand guidelines for consistent medical education interfaces.
                       </p>
                     ),
                   },

@@ -588,7 +588,7 @@ export function SlideTimelineV2() {
    ═══════════════════════════════════════════════════════════════════════════ */
 export function SlideCodeV2() {
   const codeLines = [
-    { indent: 0, text: 'import { Agent } from "@aiox/core"' },
+    { indent: 0, text: 'import { StudyPlan } from "@emr/core"' },
     { indent: 0, text: "" },
     { indent: 0, text: "const architect = new Agent({" },
     { indent: 1, text: 'name: "architect",' },

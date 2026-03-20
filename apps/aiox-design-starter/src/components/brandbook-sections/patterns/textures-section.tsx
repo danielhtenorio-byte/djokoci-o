@@ -23,7 +23,7 @@ const patterns = [
     name: "Data Rain",
     className: "pattern-data-rain",
     description:
-      "Vertical 40px column lines with top-bottom neon gradient wash. Matrix-inspired data stream background.",
+      "Vertical 40px column lines with top-bottom neon gradient wash. Data stream-inspired background.",
   },
   {
     name: "Industrial Surface",

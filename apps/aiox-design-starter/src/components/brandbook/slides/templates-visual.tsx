@@ -282,7 +282,7 @@ export function SlideSpeakerHero() {
       <div className="flex h-full">
         <div className="flex flex-1 flex-col justify-end px-[100px] pb-[162px]">
           <motion.span className="font-bb-mono text-[14px] uppercase tracking-[0.3em] text-bb-dim" style={FONT_MONO} {...fadeUp(0.1)}>
-            {`ALAN NICOLAS, CEO | ${STARTER_BRAND_ASSETS.brandName.toUpperCase()}`}
+            {`BRUNO KOSMINSKY, FOUNDER | ${STARTER_BRAND_ASSETS.brandName.toUpperCase()}`}
           </motion.span>
           <motion.h1 className="mt-4 font-bb-sans text-[140px] font-black uppercase leading-[0.85] tracking-[-4px]" style={FONT_SANS} {...fadeUp(0.3)}>
             AGENTES

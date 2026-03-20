@@ -107,7 +107,7 @@ export const SECTION_CHROME = {
     subtitle: "06. Truelines",
     title: "Truelines & Taglines",
     footerLeft: "Messaging",
-    footerCenter: "Trueline Matrix",
+    footerCenter: "Trueline Framework",
   },
   naming: {
     id: "naming",
