@@ -203,7 +203,7 @@ export const GUIDELINES_PAGE_CONTENT = {
       },
       {
         label: "CATEGORY",
-        title: "AI ORCHESTRATION EXPERIENCE.",
+        title: "PREPARATORIO PARA RESIDENCIA MEDICA.",
         description:
           "Acesso direto a IA raiz empacotada com metodologia pesada de Engenharia de Software.",
         variant: "surface",
@@ -362,7 +362,7 @@ export const GUIDELINES_PAGE_CONTENT = {
     header: { label: "PERSONALITY", concept: "Traits", num: "13" },
     intro: {
       lead: "Se o EMR fosse uma pessoa, seria",
-      highlight: "Morpheus",
+      highlight: "Preceptor",
       description:
         "digital, profundo, direto, que não faz por você, mas revela o caminho.",
     },

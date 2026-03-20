@@ -22,7 +22,7 @@ const columns = [
 const rows = [
   { id: "001", name: "Neo", role: "Developer", status: <BbBadge variant="accent">Active</BbBadge>, score: "98" },
   { id: "002", name: "Trinity", role: "QA Architect", status: <BbBadge variant="accent">Active</BbBadge>, score: "95" },
-  { id: "003", name: "Morpheus", role: "Strategist", status: <BbBadge variant="blue">Review</BbBadge>, score: "91" },
+  { id: "003", name: "Dr. Marcos", role: "Strategist", status: <BbBadge variant="blue">Review</BbBadge>, score: "91" },
   { id: "004", name: "Oracle", role: "Advisor", status: <BbBadge variant="surface">Idle</BbBadge>, score: "87" },
   { id: "005", name: "Smith", role: "Antagonist", status: <BbBadge variant="error">Blocked</BbBadge>, score: "42" },
 ]
@@ -43,7 +43,7 @@ const compactRows = [
 function UserDropdownPreview() {
   return (
     <BbUserDropdown
-      user={{ name: "Alan Nicolas", email: STARTER_RUNTIME_LABELS.sampleUserEmail }}
+      user={{ name: "Bruno Kosminsky", email: STARTER_RUNTIME_LABELS.sampleUserEmail }}
       menuItems={[
         { label: "Profile", onClick: () => {} },
         { label: "Settings", onClick: () => {} },

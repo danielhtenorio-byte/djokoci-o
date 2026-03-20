@@ -8,8 +8,8 @@ import {
 import { FounderPhoto } from "./founder-photo"
 
 /* ═══════════════════════════════════════════════════════════════════════════
-   FOUNDERS SPREAD // Alan Nicolas & Pedro Valério
-   Server component. Left page shows Alan, right page shows Pedro.
+   FOUNDERS SPREAD // Bruno Kosminsky & Equipe EMR
+   Server component. Left page shows Bruno, right page shows the team.
    Photos have grayscale → color on hover effect.
    ═══════════════════════════════════════════════════════════════════════════ */
 
@@ -20,9 +20,9 @@ interface FoundersSpreadProps {
 export function FoundersSpread({ className }: FoundersSpreadProps) {
   return (
     <SpreadSection className={cn(className)}>
-      {/* LEFT PAGE // Alan Nicolas */}
+      {/* LEFT PAGE // Bruno Kosminsky */}
       <Page side="left" pageNumber={17} sectionName="Founders">
-        <SectionNumber>18. OS FUNDADORES.</SectionNumber>
+        <SectionNumber>18. O FUNDADOR.</SectionNumber>
 
         <div
           style={{
@@ -34,10 +34,10 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
             marginBottom: "1rem",
           }}
         >
-          FACE 1 // VISÃO E CHAMADA
+          VISAO E METODO
         </div>
 
-        {/* Alan Header */}
+        {/* Bruno Header */}
         <div
           style={{
             display: "flex",
@@ -48,7 +48,7 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
         >
           <FounderPhoto
             src="/starter/portrait-creative.svg"
-            alt="Alan Nicolas"
+            alt="Bruno Kosminsky"
             size={140}
           />
           <div>
@@ -62,7 +62,7 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
                 textTransform: "uppercase",
               }}
             >
-              ALAN NICOLAS
+              BRUNO KOSMINSKY
             </h3>
             <p
               style={{
@@ -73,7 +73,7 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
                 marginBottom: "0.5rem",
               }}
             >
-              O CONSTRUTOR-RADICAL
+              FUNDADOR E DIRETOR ACADEMICO
             </p>
             <p
               style={{
@@ -83,9 +83,9 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
                 color: "rgba(5, 5, 5, 0.7)",
               }}
             >
-              De Guajuviras pra linha de frente da revolução da IA.
+              Medico, professor e mentor.
               <br />
-              Não ensina o que leu... ensina o que construiu.
+              Nao ensina o que leu... ensina o que viveu na pratica clinica.
             </p>
           </div>
         </div>
@@ -118,11 +118,10 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
               color: "var(--bb-dark)",
             }}
           >
-            Cresceu em Guajuviras, RS. Bairro onde a energia e a água eram cortadas.
-            Trabalhou 8 anos a 15h/dia, 7 dias/semana. Declarou: &ldquo;Vou trabalhar
-            até sangrar, mas nunca voltar à vida que tínhamos antes.&rdquo;
-            Antes dos 30, independência financeira. CEO de uma das empresas de marketing
-            direto mais premiadas do Brasil. Faturamento de múltiplos 9 dígitos.
+            Formado em Medicina com experiencia em ensino e preparacao para residencia.
+            Entendeu que o problema nao era falta de estudo — era falta de metodo.
+            Viu colegas brilhantes reprovando por nao terem direcionamento claro.
+            Decidiu: &ldquo;Vou criar o sistema que eu queria ter tido.&rdquo;
           </p>
           <p
             style={{
@@ -133,9 +132,9 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
               marginTop: "0.75rem",
             }}
           >
-            Criou o Movimento Lendário e Fundou a Academia
-            Lendár<span style={{ color: "var(--bb-accent)", background: "var(--bb-dark)", padding: "0 0.15em" }}>[IA]</span>.
-            Agora constrói o que o mercado ainda está tentando entender.
+            Fundou o <span style={{ color: "var(--bb-accent)", fontWeight: 700 }}>Eu Medico Residente</span> com
+            uma missao: transformar a preparacao para residencia em um processo claro,
+            baseado em evidencia e focado no resultado.
           </p>
         </div>
 
@@ -150,10 +149,10 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
           }}
         >
           {[
-            { value: "R$200M+", label: "Faturados" },
-            { value: "20.000+", label: "Alunos" },
-            { value: "200+", label: "Clones IA Criados" },
-            { value: "600+", label: "Livros Lidos" },
+            { value: "78%", label: "Taxa de Aprovacao" },
+            { value: "1000+", label: "Alunos Ativos" },
+            { value: "50+", label: "Bancas Cobertas" },
+            { value: "4", label: "Meses de Preparacao" },
           ].map((stat) => (
             <div
               key={stat.label}
@@ -203,10 +202,10 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
             {[
-              "Honre o conhecimento com a prática.",
-              "Clareza gera ação.",
-              "Menos é mais.",
-              "Não contrate. Crie seus colaboradores.",
+              "O metodo e a seta. A aprovacao e sua.",
+              "Clareza gera resultado.",
+              "Cada simulado e um diagnostico.",
+              "Estudar com direcao supera estudar com volume.",
             ].map((phrase) => (
               <div
                 key={phrase}
@@ -226,7 +225,7 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
         </div>
       </Page>
 
-      {/* RIGHT PAGE // Pedro Valério */}
+      {/* RIGHT PAGE // Equipe EMR */}
       <Page side="right" pageNumber={18} sectionName="Founders">
         <HugeNumber>09</HugeNumber>
 
@@ -250,10 +249,10 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
             marginBottom: "1rem",
           }}
         >
-          FACE 2 // SISTEMA E EXECUÇÃO
+          A EQUIPE // CONTEUDO E OPERACAO
         </div>
 
-        {/* Pedro Header */}
+        {/* Team Header */}
         <div
           style={{
             display: "flex",
@@ -264,7 +263,7 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
         >
           <FounderPhoto
             src="/starter/portrait-systems.svg"
-            alt="Pedro Valerio"
+            alt="Equipe EMR"
             size={140}
           />
           <div>
@@ -278,7 +277,7 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
                 textTransform: "uppercase",
               }}
             >
-              PEDRO VALÉRIO
+              EQUIPE EMR
             </h3>
             <p
               style={{
@@ -289,7 +288,7 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
                 marginBottom: "0.5rem",
               }}
             >
-              O ARQUITETO DE PROCESSOS
+              CORPO DOCENTE E PEDAGOGICO
             </p>
             <p
               style={{
@@ -299,13 +298,13 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
                 color: "rgba(5, 5, 5, 0.7)",
               }}
             >
-              CEO da Alfluence (#6 global, #1 LATAM no TikTok Creative Exchange).
-              Faz 45 pessoas operarem como 200.
+              Medicos especialistas, preceptores e educadores.
+              Cada membro traz experiencia clinica real para o metodo.
             </p>
           </div>
         </div>
 
-        {/* Origin Story */}
+        {/* Team Mission */}
         <div
           style={{
             background: "var(--bb-dark)",
@@ -324,7 +323,7 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
               marginBottom: "0.75rem",
             }}
           >
-            ORIGEM
+            MISSAO DA EQUIPE
           </div>
           <p
             style={{
@@ -333,10 +332,10 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
               lineHeight: 1.6,
             }}
           >
-            De Maricá, RJ. Era do Teatro. Estrelou Dzi Croquettes, Rock in Rio Musical,
-            Ayrton Senna Musical. Neurodivergente (Autismo Nível 1) que transformou
-            o &ldquo;bug&rdquo; em superpoder de gestão sistêmica. Escolheu
-            responsabilidade sobre paixão. Resultado: <span style={{ color: "var(--bb-accent)" }}>#6 global</span>, 70+ clientes enterprise.
+            Professores que passaram pelas mesmas provas. Preceptores que vivem a rotina
+            hospitalar. Pedagogos que entendem como o cerebro aprende sob pressao.
+            O EMR nao terceiriza conteudo — cada aula, simulado e revisao e criada
+            por quem <span style={{ color: "var(--bb-accent)" }}>ja esteve na cadeira do aluno</span>.
           </p>
         </div>
 
@@ -351,10 +350,10 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
           }}
         >
           {[
-            { value: "#6", label: "Global TikTok" },
-            { value: "#1", label: "LATAM" },
-            { value: "45→200", label: "Eficiência" },
-            { value: "70+", label: "Clientes Enterprise" },
+            { value: "97%", label: "Satisfacao" },
+            { value: "50+", label: "Especialidades" },
+            { value: "1000+", label: "Questoes Proprias" },
+            { value: "100%", label: "Medicos Docentes" },
           ].map((stat) => (
             <div
               key={stat.label}
@@ -388,7 +387,7 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
           ))}
         </div>
 
-        {/* Signature Phrases */}
+        {/* Principles */}
         <div>
           <div
             style={{
@@ -400,14 +399,14 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
               marginBottom: "0.75rem",
             }}
           >
-            MANTRAS
+            PRINCIPIOS
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
             {[
-              "A melhor coisa é impossibilitar caminhos.",
-              "Se não está no ClickUp, não aconteceu.",
-              "Automação antes de delegação.",
-              "Propósito sem sistema é agonia.",
+              "Quem ensina, ja passou pela prova.",
+              "Simulado sem correcao e tempo perdido.",
+              "O aluno e o protagonista do processo.",
+              "Evidencia antes de opiniao.",
             ].map((phrase) => (
               <div
                 key={phrase}
@@ -443,7 +442,7 @@ export function FoundersSpread({ className }: FoundersSpreadProps) {
               textTransform: "uppercase",
             }}
           >
-            JUNTOS: VISÃO + SISTEMA = QUALQUER COISA MATERIALIZADA.
+            METODO + DEDICACAO = APROVACAO.
           </p>
         </div>
       </Page>

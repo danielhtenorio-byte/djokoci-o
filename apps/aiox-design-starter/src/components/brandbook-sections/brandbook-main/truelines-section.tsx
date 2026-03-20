@@ -9,31 +9,31 @@ import { FooterBar } from "@/components/brandbook/chrome/footer-bar"
 
 const truelines = [
   {
-    line: "A IA e a seta. O X e seu.",
+    line: "O método é a seta. A aprovação é sua.",
     type: "Provocativa",
-    usage: "PRIMARIA",
+    usage: "PRIMÁRIA",
     primary: true,
   },
   {
-    line: "X marks the spot.",
-    type: "Posicional",
-    usage: "Internacional",
-    primary: false,
-  },
-  {
-    line: "Do A ao X.",
+    line: "Do estudo ao resultado em passos claros.",
     type: "Descritiva",
     usage: "Social media",
     primary: false,
   },
   {
-    line: "Comande a IA. Chegue ao X.",
+    line: "Siga o método. Conquiste a vaga.",
     type: "Imperativa",
-    usage: "Workshops",
+    usage: "Campanhas",
     primary: false,
   },
   {
-    line: "Seu poder. Sua seta. Seu X.",
+    line: "Residência não é sorte. É estratégia.",
+    type: "Posicional",
+    usage: "Institucional",
+    primary: false,
+  },
+  {
+    line: "Seu estudo. Seu método. Sua aprovação.",
     type: "Possessiva",
     usage: "Empoderamento",
     primary: false,

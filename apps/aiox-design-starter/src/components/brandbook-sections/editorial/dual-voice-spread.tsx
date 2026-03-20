@@ -65,7 +65,7 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
                 marginBottom: "0.75rem",
               }}
             >
-              O MORPHEUS DIGITAL
+              O PRECEPTOR DIGITAL
             </div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.25rem", marginBottom: "1rem" }}>
               {["Confiante", "Claro", "Estruturado"].map((trait) => (
@@ -94,9 +94,9 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
                 margin: 0,
               }}
             >
-              <li>Nao tenta convencer, fornece o ferramental.</li>
-              <li>Design utilitario, moderno, developer-centric.</li>
-              <li>Tom empoderador, acessivel globalmente.</li>
+              <li>Nao promete facilidade, entrega metodo.</li>
+              <li>Design limpo, clinico, focado no conteudo.</li>
+              <li>Tom confiavel, direto e baseado em evidencia.</li>
             </ul>
             <div
               style={{
@@ -107,11 +107,11 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
                 marginTop: "1rem",
               }}
             >
-              Onde: Site, docs, onboarding, README
+              Onde: Site, plataforma, materiais, e-mails
             </div>
           </div>
 
-          {/* Alan Voice */}
+          {/* Bruno Voice */}
           <div
             style={{
               flex: 1,
@@ -129,7 +129,7 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
                 textTransform: "uppercase",
               }}
             >
-              ALAN
+              BRUNO
             </h3>
             <div
               style={{
@@ -141,10 +141,10 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
                 marginBottom: "0.75rem",
               }}
             >
-              O MORPHEUS HUMANO
+              O MENTOR CLINICO
             </div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.25rem", marginBottom: "1rem" }}>
-              {["Apaixonado", "Direto", "Provocador"].map((trait) => (
+              {["Motivador", "Direto", "Experiente"].map((trait) => (
                 <span
                   key={trait}
                   style={{
@@ -170,9 +170,9 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
                 margin: 0,
               }}
             >
-              <li>Vende a visao. Destroi o mindset velho.</li>
-              <li>Conversacional, BR coloquial, energia alta.</li>
-              <li>Pode ser vulneravel (&ldquo;Essa porra ate me emocionou&rdquo;).</li>
+              <li>Inspira confianca. Mostra o caminho com clareza.</li>
+              <li>Conversacional, proximo, tom de mentor.</li>
+              <li>Pode ser vulneravel (&ldquo;Eu tambem errei essa questao&rdquo;).</li>
             </ul>
             <div
               style={{
@@ -208,7 +208,7 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
               marginBottom: "0.75rem",
             }}
           >
-            FRAME DO CRIADOR
+            FRAME DO FUTURO RESIDENTE
           </div>
           <p
             style={{
@@ -218,13 +218,13 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
               fontStyle: "italic",
             }}
           >
-            Eu nao preciso ser programador para criar.
+            Eu nao preciso estudar sem direcao para ser aprovado.
             <br />
-            A complexidade nao me define. <span style={{ color: "var(--bb-accent)" }}>Minha visao me define.</span>
+            O volume nao me define. <span style={{ color: "var(--bb-accent)" }}>Meu metodo me define.</span>
             <br />
-            O poder de criar sempre esteve em mim.
+            A capacidade de passar sempre esteve em mim.
             <br />
-            <strong style={{ color: "var(--bb-accent)" }}>Agora o controle e meu.</strong>
+            <strong style={{ color: "var(--bb-accent)" }}>Agora a direcao e minha.</strong>
           </p>
         </div>
       </Page>
@@ -273,7 +273,7 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
                   marginBottom: "0.5rem",
                 }}
               >
-                FUNDADORES
+                FUNDADOR
               </div>
               <div
                 style={{
@@ -283,7 +283,7 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
                   color: "var(--bb-cream)",
                 }}
               >
-                Alan Nicolas & Pedro Valerio
+                Bruno Kosminsky
               </div>
             </div>
             <div>
@@ -379,7 +379,7 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
                 textAlign: "center",
               }}
             >
-              AI ORCHESTRATION EXPERIENCE // CLI FIRST
+              EDTECH MEDICA // METODO FIRST
             </p>
             <p
               style={{
@@ -392,7 +392,7 @@ export function DualVoiceSpread({ className }: DualVoiceSpreadProps) {
                 textTransform: "uppercase",
               }}
             >
-              AGORA O CONTROLE E SEU.
+              O METODO E A SETA. A APROVACAO E SUA.
             </p>
           </div>
         </div>

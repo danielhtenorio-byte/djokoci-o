@@ -8,8 +8,8 @@ import {
 } from "./spread-section"
 
 /* ═══════════════════════════════════════════════════════════════════════════
-   APPLICATION SPREAD // Terminal mockup + brand touchpoints
-   Server component. Dark variant. Left page shows terminal CSS art,
+   APPLICATION SPREAD // Platform mockup + brand touchpoints
+   Server component. Dark variant. Left page shows platform interface CSS art,
    right page shows brand usage contexts and file formats.
    ═══════════════════════════════════════════════════════════════════════════ */
 
@@ -18,14 +18,14 @@ interface ApplicationSpreadProps {
 }
 
 const touchpoints = [
-  { icon: ">_", name: "CLI", desc: "Terminal interface" },
-  { icon: "DOC", name: "Docs", desc: "Documentation site" },
-  { icon: "@", name: "Agent Personas", desc: "AI agent identities" },
-  { icon: "[]", name: "Stories", desc: "Dev story templates" },
-  { icon: "//", name: "VS Code", desc: "Editor integration" },
-  { icon: "##", name: "Dashboard", desc: "Analytics & status" },
-  { icon: ">>", name: "Presentations", desc: "Pitch & keynote" },
-  { icon: "\u25FB", name: "Social", desc: "Social media assets" },
+  { icon: ">_", name: "Plataforma", desc: "Sistema de estudo" },
+  { icon: "DOC", name: "Conteudo", desc: "Material didatico" },
+  { icon: "@", name: "Mentoria", desc: "Acompanhamento direto" },
+  { icon: "[]", name: "Simulados", desc: "Provas por banca" },
+  { icon: "//", name: "Revisao", desc: "Flashcards e resumos" },
+  { icon: "##", name: "Dashboard", desc: "Progresso do aluno" },
+  { icon: ">>", name: "Aulas", desc: "Video e ao vivo" },
+  { icon: "\u25FB", name: "Social", desc: "Redes e comunidade" },
 ]
 
 const fileFormats = [
@@ -42,11 +42,11 @@ const fileFormats = [
 export function ApplicationSpread({ className }: ApplicationSpreadProps) {
   return (
     <SpreadSection className={cn(className)} variant="dark">
-      {/* LEFT PAGE // Terminal Mockup */}
+      {/* LEFT PAGE // Platform Mockup */}
       <Page side="left" pageNumber={23} variant="dark" sectionName="Application">
-        <SectionNumber variant="dark">23. TERMINAL INTERFACE.</SectionNumber>
+        <SectionNumber variant="dark">23. PLATAFORMA EMR.</SectionNumber>
 
-        {/* Terminal Window */}
+        {/* Platform Window */}
         <div
           style={{
             background: "#1E1E1E",
@@ -76,11 +76,11 @@ export function ApplicationSpread({ className }: ApplicationSpreadProps) {
                 marginLeft: "0.5rem",
               }}
             >
-              Terminal — emr
+              Plataforma — emr
             </span>
           </div>
 
-          {/* Terminal Content */}
+          {/* Platform Content */}
           <div
             style={{
               padding: "1.25rem",
@@ -99,16 +99,16 @@ export function ApplicationSpread({ className }: ApplicationSpreadProps) {
             </div>
             <div style={{ height: "0.5rem" }} />
 
-            {/* aiox create-story */}
+            {/* emr create-plan */}
             <div>
               <span style={{ color: "var(--bb-accent)" }}>$ </span>
               <span style={{ color: "var(--bb-cream)" }}>emr create-plan --especialidade clinica</span>
             </div>
             <div style={{ color: "rgba(244, 244, 232, 0.4)" }}>
-              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"→"}</span> Story 3.1 created: <span style={{ color: "var(--bb-accent)" }}>&ldquo;User Authentication Flow&rdquo;</span>
+              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"→"}</span> Plano criado: <span style={{ color: "var(--bb-accent)" }}>&ldquo;Clinica Medica — USP 2026&rdquo;</span>
             </div>
             <div style={{ color: "rgba(244, 244, 232, 0.4)" }}>
-              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"→"}</span> Status: <span style={{ color: "var(--bb-accent)" }}>Draft</span> {"→"} <span style={{ color: "var(--bb-accent)" }}>Ready</span>
+              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"→"}</span> Status: <span style={{ color: "var(--bb-accent)" }}>Rascunho</span> {"→"} <span style={{ color: "var(--bb-accent)" }}>Ativo</span>
             </div>
             <div style={{ height: "0.5rem" }} />
 
@@ -118,19 +118,19 @@ export function ApplicationSpread({ className }: ApplicationSpreadProps) {
               <span style={{ color: "var(--bb-cream)" }}>emr study --mode intensivo</span>
             </div>
             <div style={{ color: "rgba(244, 244, 232, 0.4)" }}>
-              {"  "}<span style={{ color: "var(--bb-accent)" }}>[YOLO]</span> Autonomous mode activated
+              {"  "}<span style={{ color: "var(--bb-accent)" }}>[FOCO]</span> Modo intensivo ativado
             </div>
             <div style={{ color: "rgba(244, 244, 232, 0.4)" }}>
-              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"✓"}</span> Reading story 3.1...
+              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"✓"}</span> Carregando modulo: Cardiologia...
             </div>
             <div style={{ color: "rgba(244, 244, 232, 0.4)" }}>
-              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"✓"}</span> Implementing auth flow...
+              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"✓"}</span> Revisao ativa: 42 questoes...
             </div>
             <div style={{ color: "rgba(244, 244, 232, 0.4)" }}>
-              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"✓"}</span> Tests passing (14/14)
+              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"✓"}</span> Desempenho: 38/42 (90%)
             </div>
             <div style={{ color: "rgba(244, 244, 232, 0.4)" }}>
-              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"✓"}</span> Story complete {"→"} <span style={{ color: "var(--bb-accent)" }}>InReview</span>
+              {"  "}<span style={{ color: "var(--bb-accent)" }}>{"✓"}</span> Modulo concluido {"→"} <span style={{ color: "var(--bb-accent)" }}>Revisao</span>
             </div>
             <div style={{ height: "0.5rem" }} />
 
@@ -140,7 +140,7 @@ export function ApplicationSpread({ className }: ApplicationSpreadProps) {
               <span style={{ color: "var(--bb-cream)" }}>emr simulado --banca usp</span>
             </div>
             <div style={{ color: "rgba(244, 244, 232, 0.4)" }}>
-              {"  VERDICT: "}<span style={{ color: "var(--bb-accent)" }}>PASS</span>{" "}<span style={{ color: "var(--bb-accent)" }}>{"████████████"}</span>{" 7/7"}
+              {"  RESULTADO: "}<span style={{ color: "var(--bb-accent)" }}>APROVADO</span>{" "}<span style={{ color: "var(--bb-accent)" }}>{"████████████"}</span>{" 78%"}
             </div>
           </div>
         </div>

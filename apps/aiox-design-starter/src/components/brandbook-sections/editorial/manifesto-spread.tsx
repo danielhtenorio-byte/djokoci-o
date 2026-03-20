@@ -19,24 +19,24 @@ interface ManifestoSpreadProps {
 const positioningCards = [
   {
     label: "O INIMIGO",
-    title: "A COMPLEXIDADE QUE ROUBA",
-    desc: "O sistema invisivel que convenceu o mundo de que criar e 'dificil demais para voce'. Ferramentas visuais que PARECEM faceis mas quebram. A narrativa de que 'programar e assustador'.",
+    title: "O CAOS QUE PARALISA",
+    desc: "O sistema invisivel que convenceu estudantes de que residencia e 'dificil demais para voce'. Apostilas genericas que PARECEM completas mas deixam lacunas. A narrativa de que 'so genio passa'.",
     style: { border: "2px solid var(--bb-accent)" } as React.CSSProperties,
     titleColor: "var(--bb-cream)",
     labelColor: "var(--bb-dim)",
   },
   {
     label: "AUDIENCIA",
-    title: "OS LEGENDARIOS",
-    desc: "Criadores que reconhecem que o poder de construir nunca saiu deles. So estava escondido atras de complexidade desnecessaria. E escolheram tomar a pilula vermelha.",
+    title: "OS FUTUROS RESIDENTES",
+    desc: "Estudantes que reconhecem que a capacidade de ser aprovado sempre esteve neles. So estava escondida atras de estudo sem direcao. E escolheram seguir um metodo.",
     style: { background: "var(--bb-accent)", color: "var(--bb-dark)" } as React.CSSProperties,
     titleColor: "var(--bb-dark)",
     labelColor: "rgba(0,0,0,0.5)",
   },
   {
     label: "CATEGORIA",
-    title: "AI ORCHESTRATION EXPERIENCE",
-    desc: "CLI First. A CLI e a fonte da verdade. Dashboards apenas observam. Funcionalidades novas devem funcionar 100% via CLI antes de ter UI.",
+    title: "EDTECH MEDICA DE ALTO DESEMPENHO",
+    desc: "Metodo First. O metodo e a fonte da verdade. Simulados validam. Cada etapa do plano de estudo e desenhada com evidencia e foco no resultado.",
     style: { background: "var(--bb-surface)", color: "var(--bb-cream)" } as React.CSSProperties,
     titleColor: "var(--bb-accent)",
     labelColor: "var(--bb-dim)",
@@ -68,10 +68,10 @@ export function ManifestoSpread({ className }: ManifestoSpreadProps) {
               letterSpacing: "-0.5px",
             }}
           >
-            &ldquo;TODO MUNDO ESTA VENDENDO IA.
+            &ldquo;TODO MUNDO ESTA VENDENDO PREPARATORIO.
             <br />
             <span style={{ color: "var(--bb-dark)", background: "var(--bb-accent)", padding: "0.1em 0.3em" }}>
-              E VOCE? CADE VOCE NESSA HISTORIA?
+              E VOCE? ONDE ESTA SEU METODO?
             </span>&rdquo;
           </p>
         </div>
@@ -86,18 +86,18 @@ export function ManifestoSpread({ className }: ManifestoSpreadProps) {
           }}
         >
           <p style={{ marginBottom: "1rem" }}>
-            Enquanto o mercado te vende promessas de facilidade que entregam frustracao.
-            Plataformas visuais que quebram, workflows que engessam,
-            drag-and-drops que te deixam mais longe do que perto.
-            <strong style={{ color: "var(--bb-accent)" }}>Nos te entregamos uma coisa diferente: O controle.</strong>
+            Enquanto o mercado te vende promessas de aprovacao facil que entregam frustracao.
+            Apostilas genericas que confundem, cronogramas rigidos que engessam,
+            auloes que te deixam mais perdido do que preparado.
+            <strong style={{ color: "var(--bb-accent)" }}>Nos te entregamos uma coisa diferente: O metodo.</strong>
           </p>
           <p style={{ marginBottom: "1rem" }}>
-            Nos acreditamos que <strong style={{ color: "var(--bb-accent)" }}>a IA nao e o heroi. Voce e.</strong> Acreditamos que hackear nao e destruir. E saber quais regras
-            quebrar, quais manter e quais reforcar.
+            Nos acreditamos que <strong style={{ color: "var(--bb-accent)" }}>o preparatorio nao e o heroi. Voce e.</strong> Acreditamos que estudar com metodo nao e decorar. E saber o que dominar,
+            o que revisar e o que priorizar.
           </p>
           <p>
-            A pessoa mais poderosa na sala nao e a que tem a melhor ferramenta.
-            <strong style={{ color: "var(--bb-accent)" }}>E a que tem coragem de fazer diferente.</strong>
+            O medico mais preparado na prova nao e o que estudou mais horas.
+            <strong style={{ color: "var(--bb-accent)" }}>E o que estudou com clareza e direcao.</strong>
           </p>
         </div>
 
@@ -110,12 +110,12 @@ export function ManifestoSpread({ className }: ManifestoSpreadProps) {
           }}
         >
           {[
-            { name: "EMPODERAMENTO", desc: "Devolver poder, nunca fazer por." },
-            { name: "PROFUNDIDADE", desc: "Terminal, nao drag-and-drop." },
-            { name: "AUTENTICIDADE", desc: "Resultados reais, sem hype." },
-            { name: "CLAREZA", desc: "Cortar a barulheira. Revelar, nao complicar." },
-            { name: "PAIXAO", desc: "A energia de quem nao quer mais dormir." },
-            { name: "CORAGEM", desc: "Hackear barreiras. Soberania." },
+            { name: "METODO", desc: "Saber o que estudar, quando e por que." },
+            { name: "CLAREZA", desc: "Direcionamento, nao volume." },
+            { name: "EVIDENCIA", desc: "Resultados reais, sem promessa vazia." },
+            { name: "RESULTADO", desc: "Foco na aprovacao. Sem rodeios." },
+            { name: "DEDICACAO", desc: "A energia de quem escolheu a medicina." },
+            { name: "CONFIANCA", desc: "Construida prova a prova." },
           ].map((value) => (
             <div
               key={value.name}
@@ -234,15 +234,15 @@ export function ManifestoSpread({ className }: ManifestoSpreadProps) {
           <div style={{ display: "flex", gap: "0.5rem" }}>
             <div style={{ flex: 1, background: "var(--bb-surface)", padding: "0.5rem", textAlign: "center" }}>
               <span style={{ fontFamily: "var(--font-bb-display)", fontSize: "1.25rem", fontWeight: 800, color: "var(--bb-accent)" }}>50%</span>
-              <span style={{ display: "block", fontFamily: "var(--font-bb-mono)", fontSize: "0.5rem", color: "var(--bb-dim)", textTransform: "uppercase" }}>Outlaw</span>
+              <span style={{ display: "block", fontFamily: "var(--font-bb-mono)", fontSize: "0.5rem", color: "var(--bb-dim)", textTransform: "uppercase" }}>Sage</span>
             </div>
             <div style={{ flex: 1, background: "var(--bb-accent)", padding: "0.5rem", textAlign: "center" }}>
               <span style={{ fontFamily: "var(--font-bb-display)", fontSize: "1.25rem", fontWeight: 800, color: "var(--bb-dark)" }}>35%</span>
-              <span style={{ display: "block", fontFamily: "var(--font-bb-mono)", fontSize: "0.5rem", color: "rgba(5,5,5,0.6)", textTransform: "uppercase" }}>Magician</span>
+              <span style={{ display: "block", fontFamily: "var(--font-bb-mono)", fontSize: "0.5rem", color: "rgba(5,5,5,0.6)", textTransform: "uppercase" }}>Hero</span>
             </div>
             <div style={{ flex: 1, border: "1px solid rgba(244, 244, 232, 0.2)", padding: "0.5rem", textAlign: "center" }}>
               <span style={{ fontFamily: "var(--font-bb-display)", fontSize: "1.25rem", fontWeight: 800, color: "var(--bb-cream)" }}>15%</span>
-              <span style={{ display: "block", fontFamily: "var(--font-bb-mono)", fontSize: "0.5rem", color: "var(--bb-dim)", textTransform: "uppercase" }}>Explorer</span>
+              <span style={{ display: "block", fontFamily: "var(--font-bb-mono)", fontSize: "0.5rem", color: "var(--bb-dim)", textTransform: "uppercase" }}>Caregiver</span>
             </div>
           </div>
         </div>

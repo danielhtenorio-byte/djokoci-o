@@ -8,36 +8,36 @@ import { FooterBar } from "@/components/brandbook/chrome/footer-bar"
    ═══════════════════════════════════════════════════════════════════════════ */
 
 const powerWords = [
-  "Criar/Criador",
-  "Poder",
-  "Terminal",
+  "Método",
+  "Evidência",
+  "Aprovação",
+  "Direção",
   "A Seta",
-  "O X/Destino",
   "Clareza",
-  "Pilula Vermelha",
-  "Despertar",
-  "A Toca",
-  "Semente",
-  "Barulheira",
-  "X marks the spot",
+  "Diagnóstico Inicial",
+  "Evolução",
+  "Resultado",
+  "Estratégia",
+  "Rotina",
+  "Consistência",
 ]
 
 const forbiddenWords = [
-  "Magico/Magia",
+  "Fácil/Sem esforço",
   "Hack/Atalho",
-  "Facil/Sem esforco",
-  "Disruptivo",
-  "AI-Powered",
-  "Usuario/Cliente",
-  "Automatico",
+  "Mágico/Magia",
+  "Cursinho genérico",
+  "Decoreba",
+  "Sorte",
+  "Garantido",
 ]
 
 const toneSliders = [
-  { left: "Formal", right: "Informal", pct: 50 },
-  { left: "Serio", right: "Divertido", pct: 60 },
-  { left: "Tecnico", right: "Acessivel", pct: 50 },
-  { left: "Distante", right: "Proximo", pct: 40 },
-  { left: "Arrogante", right: "Humilde", pct: 40 },
+  { left: "Formal", right: "Informal", pct: 35 },
+  { left: "Sério", right: "Divertido", pct: 30 },
+  { left: "Técnico", right: "Acessível", pct: 55 },
+  { left: "Distante", right: "Próximo", pct: 60 },
+  { left: "Arrogante", right: "Humilde", pct: 45 },
 ]
 
 interface VocabularioSectionProps {

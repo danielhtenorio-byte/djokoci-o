@@ -10,48 +10,48 @@ import { FooterBar } from "@/components/brandbook/chrome/footer-bar"
 const infoColumns = [
   {
     label: "Categoria",
-    value: "AI Orchestration Experience",
+    value: "Preparatório de Alta Performance para Residência Médica",
   },
   {
     label: "Público",
-    value: "Criadores e empreendedores com visão que bateram no teto do no-code",
+    value: "Estudantes de medicina e recém-formados que precisam de método e direção para aprovação",
   },
   {
     label: "Onlyness",
-    value: "O único sistema que transforma leigos em operadores de IA com resultados profissionais em dias, não meses",
+    value: "O sistema que organiza conteúdo, simulados e mentoria para maximizar a aprovação na residência",
   },
 ]
 
 const polarityE = [
-  "Empoderador",
-  "Profundo",
-  "Provocativo",
-  "Sistêmico",
-  "Real",
+  "Metódico",
+  "Baseado em Evidência",
+  "Direto",
+  "Estratégico",
+  "Resultados Reais",
 ]
 
 const polarityNaoE = [
-  "Paternalista",
+  "Motivacional Vazio",
   "Superficial",
-  "Agressivo",
-  "Fragmentado",
-  "Teatral",
+  "Genérico",
+  "Desorganizado",
+  "Promessa Milagrosa",
 ]
 
 const pyramid = [
   {
     level: "WHY",
-    text: "Libertar o potencial criativo humano das barreiras técnicas",
+    text: "Todo estudante de medicina merece um caminho claro até a aprovação",
     color: "var(--bb-accent)",
   },
   {
     level: "HOW",
-    text: "Sistema orquestrado de IA que comprime meses em dias",
+    text: "Método estruturado com simulados, mentoria e revisão baseada em evidência",
     color: "var(--bb-blue)",
   },
   {
     level: "WHAT",
-    text: "AI Orchestration Experience para criadores e empreendedores",
+    text: "Preparatório completo para residência médica com acompanhamento individualizado",
     color: "var(--bb-cream)",
   },
 ]

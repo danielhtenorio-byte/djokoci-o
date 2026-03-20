@@ -244,7 +244,7 @@ export function EvidenceSpread({ className }: EvidenceSpreadProps) {
           </div>
         </div>
 
-        {/* Morpheus reference */}
+        {/* Brand persona reference */}
         <div
           style={{
             background: "var(--bb-dark)",

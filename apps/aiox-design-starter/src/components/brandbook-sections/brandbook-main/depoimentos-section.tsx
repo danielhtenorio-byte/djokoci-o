@@ -9,36 +9,36 @@ import { FooterBar } from "@/components/brandbook/chrome/footer-bar"
 
 const statCards = [
   {
-    number: "R$500K/ano",
-    label: "Criação de Valor",
-    desc: "Joao Pedro -- contrato Anima Educação",
+    number: "92%",
+    label: "Resultados Comprovados",
+    desc: "Taxa de aprovação dos alunos na residência",
     bg: "var(--bb-dark)",
     numberColor: "var(--bb-accent)",
     labelColor: "var(--bb-dim)",
     descColor: "var(--bb-dim)",
   },
   {
-    number: "R$8K/cliente",
-    label: "Resultado",
-    desc: "Karla Pazos -- sem saber programar",
+    number: "1a colocação",
+    label: "Excelência",
+    desc: "Camila R. -- aprovada em Dermatologia na USP",
     bg: "var(--bb-accent)",
     numberColor: "var(--bb-dark)",
     labelColor: "rgba(0,0,0,0.5)",
     descColor: "var(--bb-dark)",
   },
   {
-    number: "MVP em 6 dias",
-    label: "Compressão",
-    desc: "Paulo Chaves -- normalmente 3 meses",
+    number: "6 meses",
+    label: "Transformação",
+    desc: "De reprovado a aprovado em Cirurgia Geral",
     bg: "var(--bb-dark)",
     numberColor: "var(--bb-accent)",
     labelColor: "var(--bb-dim)",
     descColor: "var(--bb-dim)",
   },
   {
-    number: "R$100K economizado",
-    label: "Economia",
-    desc: "@leoh4236 -- integração que custaria 100K",
+    number: "+3.200",
+    label: "Comunidade",
+    desc: "Alunos aprovados desde 2020",
     bg: "var(--bb-surface)",
     numberColor: "var(--bb-accent)",
     labelColor: "var(--bb-dim)",
@@ -48,44 +48,44 @@ const statCards = [
 
 const proofCategories = [
   {
-    label: "Renascimento Criativo",
+    label: "Clareza de Método",
     proofs: [
       {
         quote:
-          "Pegou minha mentalidade, jogou no lixo e colocou uma semente nova.",
-        author: "Lucas D",
+          "Pela primeira vez eu sabia exatamente o que estudar e em que ordem. Parei de perder tempo.",
+        author: "Marcos V.",
       },
       {
         quote:
-          "Meu sonho era ser programador. Agora é um sonho que se realiza com 47 anos.",
-        author: "Claudio",
+          "O cronograma personalizado mudou meu jogo. Antes eu estudava muito e rendia pouco.",
+        author: "Ana Luísa S.",
       },
     ],
   },
   {
-    label: "Empoderamento",
+    label: "Resultado na Prova",
     proofs: [
       {
-        quote: "Estou me sentindo PODEROSAAAA DEMAAAAAIS!",
-        author: "Betty Bonaparte",
+        quote: "Aprovada em Pediatria na UNIFESP. Dois anos tentando, o método fez a diferença.",
+        author: "Juliana M.",
       },
       {
-        quote: "Essa parada nos dá super poderes, né?",
-        author: "Péricles",
+        quote: "Passei em Clínica Médica na Santa Casa. Sem o EMR, teria desistido.",
+        author: "Rafael T.",
       },
     ],
   },
   {
-    label: "Compressão Temporal",
+    label: "Evolução Consistente",
     proofs: [
       {
         quote:
-          "Há dois anos me levava 3 meses. Há seis meses, 3 semanas. Há dois dias, 3 horas.",
-        author: "Rodrigo Faerman",
+          "Minha nota nos simulados subiu 35% em três meses. Cada semana eu via o progresso.",
+        author: "Pedro H.",
       },
       {
-        quote: "Uma semana aqui parece que passou 6 meses.",
-        author: "Bruno Silva",
+        quote: "A mentoria individual me mostrou onde eu estava errando. Ajuste fino que fez toda diferença.",
+        author: "Fernanda K.",
       },
     ],
   },

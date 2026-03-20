@@ -44,8 +44,8 @@ export function SlideQuote() {
 
 export function SlideTeam() {
   const members = [
-    { name: "Alan Nicolas", role: "CEO & ARQUITETO IA", initials: "AN" },
-    { name: "Pedro Valerio", role: "CTO & AUTOMAÇÃO", initials: "PV" },
+    { name: "Bruno Kosminsky", role: "Founder CEO & ARQUITETO IA Medical Director", initials: "BK" },
+    { name: "Equipe EMR", role: "Education Lead", initials: "EM" },
     { name: "Thiago Finch", role: "LÍDER DE CRESCIMENTO", initials: "TF" },
     { name: "Carolina Rache", role: "DIRETORA CRIATIVA", initials: "CR" },
   ]

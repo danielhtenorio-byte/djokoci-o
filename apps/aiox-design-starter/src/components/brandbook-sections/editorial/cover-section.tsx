@@ -136,7 +136,7 @@ export function CoverSection({ className }: CoverSectionProps) {
         }}
       >
         <span style={{ color: "var(--bb-dim)" }}>EDITORIAL EDITION</span>
-        <span style={{ color: "var(--bb-accent)" }}>AI ORCHESTRATION EXPERIENCE</span>
+        <span style={{ color: "var(--bb-accent)" }}>EDTECH MEDICA DE ALTO DESEMPENHO</span>
         <span style={{ color: "var(--bb-dim)" }}>TERMINAL REAL PARA LEIGOS</span>
       </div>
     </section>
